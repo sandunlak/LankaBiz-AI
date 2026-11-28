@@ -1,0 +1,11 @@
+supplier_id,supplier_name,products_supplied,typical_lead_time_days,payment_terms_days
+S01,Pettah Grain Traders,"Rice, pulses, flour, sugar",2,7
+S02,Lanka Dairy Distributors,"Milk powder, fresh dairy, cheese, butter",2,7
+S03,Island Spice & Oil Company,"Oils, spices, jaggery, treacle",3,14
+S04,Colombo FMCG Wholesale,"Canned and packaged goods, baking items",3,14
+S05,Ceylon Biscuit & Snack Agency,"Biscuits, snacks, confectionery",2,14
+S06,Town Bakery Supplies,Daily bread and buns,1,0
+S07,Dambulla Produce Agents,"Vegetables, fruits, coconut",1,0
+S08,Beverage Distributors Lanka,"Tea, coffee, soft drinks, water",2,14
+S09,Kurunegala Egg Farm Supply,Eggs,1,7
+S10,Home & Personal Care Distributors,Household and personal-care products,4,30

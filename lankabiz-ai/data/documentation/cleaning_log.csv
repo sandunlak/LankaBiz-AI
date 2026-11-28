@@ -1,0 +1,2480 @@
+sale_line_id,issue,action,detail
+L0000081,date_format,reformatted,28/11/2025 08:48
+L0000341,date_format,reformatted,28/11/2025 19:32
+L0000600,date_format,reformatted,29/11/2025 13:36
+L0000608,date_format,reformatted,29/11/2025 13:50
+L0000751,date_format,reformatted,29/11/2025 18:34
+L0000827,date_format,reformatted,29/11/2025 20:06
+L0000949,date_format,reformatted,30/11/2025 09:19
+L0000995,date_format,reformatted,30/11/2025 11:18
+L0001215,date_format,reformatted,30/11/2025 19:44
+L0001234,date_format,reformatted,01/12/2025 06:52
+L0001258,date_format,reformatted,01/12/2025 07:27
+L0001262,date_format,reformatted,01/12/2025 07:42
+L0001290,date_format,reformatted,01/12/2025 08:25
+L0001450,date_format,reformatted,01/12/2025 13:49
+L0001652,date_format,reformatted,01/12/2025 20:26
+L0001917,date_format,reformatted,02/12/2025 17:19
+L0002107,date_format,reformatted,03/12/2025 08:22
+L0002377,date_format,reformatted,03/12/2025 18:20
+L0002420,date_format,reformatted,03/12/2025 19:13
+L0002506,date_format,reformatted,04/12/2025 07:44
+L0002982,date_format,reformatted,05/12/2025 12:19
+L0003012,date_format,reformatted,05/12/2025 12:51
+L0003237,date_format,reformatted,05/12/2025 19:04
+L0003267,date_format,reformatted,05/12/2025 19:29
+L0003689,date_format,reformatted,06/12/2025 17:09
+L0003693,date_format,reformatted,06/12/2025 17:24
+L0004164,date_format,reformatted,07/12/2025 15:46
+L0004485,date_format,reformatted,08/12/2025 10:28
+L0005111,date_format,reformatted,10/12/2025 08:05
+L0005463,date_format,reformatted,11/12/2025 07:12
+L0005922,date_format,reformatted,12/12/2025 08:09
+L0006229,date_format,reformatted,12/12/2025 19:17
+L0006323,date_format,reformatted,13/12/2025 07:24
+L0006441,date_format,reformatted,13/12/2025 10:42
+L0006516,date_format,reformatted,13/12/2025 12:42
+L0006517,date_format,reformatted,13/12/2025 12:42
+L0006626,date_format,reformatted,13/12/2025 17:09
+L0006961,date_format,reformatted,14/12/2025 09:46
+L0007224,date_format,reformatted,14/12/2025 17:48
+L0007253,date_format,reformatted,14/12/2025 18:40
+L0007376,date_format,reformatted,15/12/2025 07:38
+L0007454,date_format,reformatted,15/12/2025 10:19
+L0007709,date_format,reformatted,15/12/2025 21:07
+L0007789,date_format,reformatted,16/12/2025 10:09
+L0007822,date_format,reformatted,16/12/2025 13:18
+L0007861,date_format,reformatted,16/12/2025 15:33
+L0007957,date_format,reformatted,16/12/2025 17:47
+L0008135,date_format,reformatted,17/12/2025 08:55
+L0008154,date_format,reformatted,17/12/2025 09:59
+L0008314,date_format,reformatted,17/12/2025 17:25
+L0008364,date_format,reformatted,17/12/2025 18:51
+L0008466,date_format,reformatted,18/12/2025 07:31
+L0008799,date_format,reformatted,18/12/2025 19:00
+L0008879,date_format,reformatted,19/12/2025 07:37
+L0009066,date_format,reformatted,19/12/2025 13:10
+L0009247,date_format,reformatted,19/12/2025 19:06
+L0009262,date_format,reformatted,19/12/2025 19:14
+L0009313,date_format,reformatted,19/12/2025 20:11
+L0010000,date_format,reformatted,21/12/2025 08:50
+L0010221,date_format,reformatted,21/12/2025 17:14
+L0010223,date_format,reformatted,21/12/2025 17:17
+L0010355,date_format,reformatted,21/12/2025 20:58
+L0010625,date_format,reformatted,22/12/2025 17:31
+L0011105,date_format,reformatted,23/12/2025 20:25
+L0011111,date_format,reformatted,23/12/2025 20:39
+L0011438,date_format,reformatted,24/12/2025 18:25
+L0011501,date_format,reformatted,24/12/2025 19:30
+L0011525,date_format,reformatted,24/12/2025 20:19
+L0011886,date_format,reformatted,26/12/2025 07:30
+L0011920,date_format,reformatted,26/12/2025 08:45
+L0011974,date_format,reformatted,26/12/2025 10:31
+L0011980,date_format,reformatted,26/12/2025 11:03
+L0012051,date_format,reformatted,26/12/2025 14:05
+L0012074,date_format,reformatted,26/12/2025 15:45
+L0012523,date_format,reformatted,27/12/2025 16:38
+L0012875,date_format,reformatted,28/12/2025 10:50
+L0012902,date_format,reformatted,28/12/2025 12:04
+L0013193,date_format,reformatted,28/12/2025 20:45
+L0013586,date_format,reformatted,30/12/2025 09:42
+L0013736,date_format,reformatted,30/12/2025 17:21
+L0013845,date_format,reformatted,30/12/2025 20:37
+L0013905,date_format,reformatted,31/12/2025 07:38
+L0014146,date_format,reformatted,31/12/2025 18:51
+L0014170,date_format,reformatted,31/12/2025 19:16
+L0014288,date_format,reformatted,01/01/2026 08:18
+L0014338,date_format,reformatted,01/01/2026 10:20
+L0014412,date_format,reformatted,01/01/2026 12:26
+L0014559,date_format,reformatted,01/01/2026 17:34
+L0014590,date_format,reformatted,01/01/2026 18:10
+L0014636,date_format,reformatted,01/01/2026 19:45
+L0014886,date_format,reformatted,02/01/2026 11:58
+L0015278,date_format,reformatted,03/01/2026 07:40
+L0015775,date_format,reformatted,04/01/2026 08:05
+L0015926,date_format,reformatted,04/01/2026 12:37
+L0015929,date_format,reformatted,04/01/2026 12:40
+L0015965,date_format,reformatted,04/01/2026 13:30
+L0016276,date_format,reformatted,05/01/2026 07:39
+L0016566,date_format,reformatted,05/01/2026 18:08
+L0016638,date_format,reformatted,05/01/2026 19:35
+L0016653,date_format,reformatted,05/01/2026 19:46
+L0016758,date_format,reformatted,06/01/2026 09:38
+L0016777,date_format,reformatted,06/01/2026 10:29
+L0016934,date_format,reformatted,06/01/2026 17:05
+L0016992,date_format,reformatted,06/01/2026 18:56
+L0018337,date_format,reformatted,10/01/2026 07:39
+L0018588,date_format,reformatted,10/01/2026 15:24
+L0018619,date_format,reformatted,10/01/2026 17:00
+L0018790,date_format,reformatted,10/01/2026 20:47
+L0018795,date_format,reformatted,10/01/2026 20:54
+L0019293,date_format,reformatted,11/01/2026 20:58
+L0019448,date_format,reformatted,12/01/2026 12:14
+L0019509,date_format,reformatted,12/01/2026 14:50
+L0019823,date_format,reformatted,13/01/2026 11:20
+L0020111,date_format,reformatted,13/01/2026 20:31
+L0020416,date_format,reformatted,14/01/2026 19:16
+L0020626,date_format,reformatted,15/01/2026 13:14
+L0020676,date_format,reformatted,15/01/2026 17:08
+L0020856,date_format,reformatted,16/01/2026 07:55
+L0020870,date_format,reformatted,16/01/2026 08:10
+L0020961,date_format,reformatted,16/01/2026 11:26
+L0021009,date_format,reformatted,16/01/2026 15:19
+L0021078,date_format,reformatted,16/01/2026 17:11
+L0021173,date_format,reformatted,16/01/2026 19:07
+L0021669,date_format,reformatted,18/01/2026 06:45
+L0021673,date_format,reformatted,18/01/2026 06:46
+L0021928,date_format,reformatted,18/01/2026 16:29
+L0022097,date_format,reformatted,19/01/2026 07:21
+L0022130,date_format,reformatted,19/01/2026 08:37
+L0022163,date_format,reformatted,19/01/2026 10:12
+L0022203,date_format,reformatted,19/01/2026 12:10
+L0022760,date_format,reformatted,20/01/2026 19:19
+L0022947,date_format,reformatted,21/01/2026 10:48
+L0023266,date_format,reformatted,22/01/2026 09:59
+L0023380,date_format,reformatted,22/01/2026 14:21
+L0023657,date_format,reformatted,23/01/2026 10:58
+L0023868,date_format,reformatted,23/01/2026 19:16
+L0024300,date_format,reformatted,24/01/2026 18:16
+L0024393,date_format,reformatted,24/01/2026 19:50
+L0024521,date_format,reformatted,25/01/2026 09:23
+L0024541,date_format,reformatted,25/01/2026 09:51
+L0024750,date_format,reformatted,25/01/2026 18:13
+L0024875,date_format,reformatted,26/01/2026 07:32
+L0024914,date_format,reformatted,26/01/2026 09:29
+L0025180,date_format,reformatted,26/01/2026 20:11
+L0025383,date_format,reformatted,27/01/2026 16:08
+L0025429,date_format,reformatted,27/01/2026 18:50
+L0025583,date_format,reformatted,28/01/2026 10:00
+L0025752,date_format,reformatted,28/01/2026 18:11
+L0026034,date_format,reformatted,29/01/2026 12:56
+L0026178,date_format,reformatted,29/01/2026 20:18
+L0026354,date_format,reformatted,30/01/2026 11:25
+L0026362,date_format,reformatted,30/01/2026 11:39
+L0026436,date_format,reformatted,30/01/2026 14:13
+L0027141,date_format,reformatted,01/02/2026 07:43
+L0027652,date_format,reformatted,02/02/2026 08:16
+L0027769,date_format,reformatted,02/02/2026 13:09
+L0028150,date_format,reformatted,03/02/2026 11:07
+L0028286,date_format,reformatted,03/02/2026 16:00
+L0028413,date_format,reformatted,03/02/2026 19:24
+L0028621,date_format,reformatted,04/02/2026 15:00
+L0028662,date_format,reformatted,04/02/2026 17:13
+L0028865,date_format,reformatted,05/02/2026 07:44
+L0028956,date_format,reformatted,05/02/2026 11:22
+L0029189,date_format,reformatted,05/02/2026 19:21
+L0029267,date_format,reformatted,06/02/2026 07:08
+L0029450,date_format,reformatted,06/02/2026 13:12
+L0029495,date_format,reformatted,06/02/2026 13:58
+L0029584,date_format,reformatted,06/02/2026 17:31
+L0029764,date_format,reformatted,07/02/2026 07:39
+L0029799,date_format,reformatted,07/02/2026 08:16
+L0029902,date_format,reformatted,07/02/2026 11:15
+L0030482,date_format,reformatted,08/02/2026 14:49
+L0031124,date_format,reformatted,10/02/2026 09:56
+L0031288,date_format,reformatted,10/02/2026 17:42
+L0031310,date_format,reformatted,10/02/2026 18:36
+L0031490,date_format,reformatted,11/02/2026 12:40
+L0031593,date_format,reformatted,11/02/2026 17:22
+L0031858,date_format,reformatted,12/02/2026 12:05
+L0031866,date_format,reformatted,12/02/2026 12:22
+L0032145,date_format,reformatted,13/02/2026 07:33
+L0032292,date_format,reformatted,13/02/2026 12:53
+L0032317,date_format,reformatted,13/02/2026 13:53
+L0032481,date_format,reformatted,13/02/2026 19:44
+L0032879,date_format,reformatted,14/02/2026 17:20
+L0032921,date_format,reformatted,14/02/2026 17:54
+L0032926,date_format,reformatted,14/02/2026 18:12
+L0032960,date_format,reformatted,14/02/2026 18:28
+L0032966,date_format,reformatted,14/02/2026 18:31
+L0033094,date_format,reformatted,15/02/2026 07:35
+L0033121,date_format,reformatted,15/02/2026 08:42
+L0033136,date_format,reformatted,15/02/2026 09:25
+L0033383,date_format,reformatted,15/02/2026 18:14
+L0033699,date_format,reformatted,16/02/2026 17:01
+L0034405,date_format,reformatted,18/02/2026 14:49
+L0034445,date_format,reformatted,18/02/2026 16:18
+L0034477,date_format,reformatted,18/02/2026 17:36
+L0034655,date_format,reformatted,19/02/2026 11:47
+L0034961,date_format,reformatted,20/02/2026 08:23
+L0034991,date_format,reformatted,20/02/2026 09:25
+L0035190,date_format,reformatted,20/02/2026 17:29
+L0035196,date_format,reformatted,20/02/2026 17:31
+L0035443,date_format,reformatted,21/02/2026 09:26
+L0035513,date_format,reformatted,21/02/2026 11:20
+L0035540,date_format,reformatted,21/02/2026 12:13
+L0035782,date_format,reformatted,21/02/2026 19:25
+L0035989,date_format,reformatted,22/02/2026 11:08
+L0036241,date_format,reformatted,22/02/2026 19:56
+L0036693,date_format,reformatted,24/02/2026 09:05
+L0036800,date_format,reformatted,24/02/2026 15:47
+L0036871,date_format,reformatted,24/02/2026 18:06
+L0037004,date_format,reformatted,25/02/2026 08:30
+L0037088,date_format,reformatted,25/02/2026 12:42
+L0037459,date_format,reformatted,26/02/2026 13:37
+L0037546,date_format,reformatted,26/02/2026 17:49
+L0037600,date_format,reformatted,26/02/2026 19:12
+L0037646,date_format,reformatted,26/02/2026 20:54
+L0037671,date_format,reformatted,27/02/2026 07:02
+L0037738,date_format,reformatted,27/02/2026 08:11
+L0037917,date_format,reformatted,27/02/2026 17:34
+L0038103,date_format,reformatted,28/02/2026 08:49
+L0038300,date_format,reformatted,28/02/2026 16:38
+L0038341,date_format,reformatted,28/02/2026 18:00
+L0038554,date_format,reformatted,01/03/2026 08:23
+L0038611,date_format,reformatted,01/03/2026 09:31
+L0039340,date_format,reformatted,02/03/2026 19:45
+L0039371,date_format,reformatted,02/03/2026 21:11
+L0039540,date_format,reformatted,03/03/2026 13:20
+L0039715,date_format,reformatted,03/03/2026 19:29
+L0039717,date_format,reformatted,03/03/2026 19:42
+L0039733,date_format,reformatted,03/03/2026 19:54
+L0039841,date_format,reformatted,04/03/2026 09:36
+L0039851,date_format,reformatted,04/03/2026 09:58
+L0039916,date_format,reformatted,04/03/2026 13:07
+L0040026,date_format,reformatted,04/03/2026 18:04
+L0040443,date_format,reformatted,05/03/2026 18:47
+L0040561,date_format,reformatted,06/03/2026 07:36
+L0040794,date_format,reformatted,06/03/2026 14:10
+L0041712,date_format,reformatted,08/03/2026 08:49
+L0042067,date_format,reformatted,08/03/2026 20:47
+L0042523,date_format,reformatted,10/03/2026 08:01
+L0042609,date_format,reformatted,10/03/2026 12:49
+L0043144,date_format,reformatted,11/03/2026 19:47
+L0043402,date_format,reformatted,12/03/2026 17:24
+L0043613,date_format,reformatted,13/03/2026 07:42
+L0043688,date_format,reformatted,13/03/2026 11:10
+L0043697,date_format,reformatted,13/03/2026 11:28
+L0043842,date_format,reformatted,13/03/2026 17:05
+L0043886,date_format,reformatted,13/03/2026 18:34
+L0044042,date_format,reformatted,14/03/2026 07:51
+L0044157,date_format,reformatted,14/03/2026 10:17
+L0044177,date_format,reformatted,14/03/2026 11:43
+L0044194,date_format,reformatted,14/03/2026 13:07
+L0044534,date_format,reformatted,15/03/2026 07:48
+L0044667,date_format,reformatted,15/03/2026 12:59
+L0044881,date_format,reformatted,15/03/2026 19:37
+L0045033,date_format,reformatted,16/03/2026 10:24
+L0045103,date_format,reformatted,16/03/2026 12:52
+L0045127,date_format,reformatted,16/03/2026 15:02
+L0045219,date_format,reformatted,16/03/2026 19:32
+L0045263,date_format,reformatted,16/03/2026 21:16
+L0045370,date_format,reformatted,17/03/2026 09:24
+L0045517,date_format,reformatted,17/03/2026 16:39
+L0045622,date_format,reformatted,17/03/2026 19:38
+L0045735,date_format,reformatted,18/03/2026 11:23
+L0046066,date_format,reformatted,19/03/2026 09:37
+L0046263,date_format,reformatted,19/03/2026 18:10
+L0046709,date_format,reformatted,20/03/2026 19:32
+L0046738,date_format,reformatted,20/03/2026 20:49
+L0046827,date_format,reformatted,21/03/2026 08:29
+L0046866,date_format,reformatted,21/03/2026 09:31
+L0047057,date_format,reformatted,21/03/2026 16:09
+L0047078,date_format,reformatted,21/03/2026 16:53
+L0047197,date_format,reformatted,21/03/2026 19:25
+L0047465,date_format,reformatted,22/03/2026 13:03
+L0047666,date_format,reformatted,22/03/2026 19:07
+L0047933,date_format,reformatted,23/03/2026 16:59
+L0048308,date_format,reformatted,24/03/2026 15:18
+L0048377,date_format,reformatted,24/03/2026 19:03
+L0048430,date_format,reformatted,24/03/2026 20:50
+L0048921,date_format,reformatted,26/03/2026 12:34
+L0049721,date_format,reformatted,28/03/2026 10:46
+L0049766,date_format,reformatted,28/03/2026 12:23
+L0050739,date_format,reformatted,30/03/2026 18:18
+L0051295,date_format,reformatted,01/04/2026 10:34
+L0051419,date_format,reformatted,01/04/2026 17:09
+L0051623,date_format,reformatted,02/04/2026 08:26
+L0051680,date_format,reformatted,02/04/2026 12:10
+L0051720,date_format,reformatted,02/04/2026 13:17
+L0051938,date_format,reformatted,02/04/2026 20:25
+L0051986,date_format,reformatted,03/04/2026 07:28
+L0052011,date_format,reformatted,03/04/2026 08:22
+L0052061,date_format,reformatted,03/04/2026 10:19
+L0052330,date_format,reformatted,03/04/2026 18:14
+L0052682,date_format,reformatted,04/04/2026 11:22
+L0052809,date_format,reformatted,04/04/2026 14:41
+L0052854,date_format,reformatted,04/04/2026 16:45
+L0052861,date_format,reformatted,04/04/2026 16:46
+L0053138,date_format,reformatted,05/04/2026 07:23
+L0053186,date_format,reformatted,05/04/2026 08:35
+L0053211,date_format,reformatted,05/04/2026 09:19
+L0053373,date_format,reformatted,05/04/2026 14:43
+L0053417,date_format,reformatted,05/04/2026 16:14
+L0053422,date_format,reformatted,05/04/2026 16:25
+L0053715,date_format,reformatted,06/04/2026 10:31
+L0053919,date_format,reformatted,06/04/2026 17:12
+L0053943,date_format,reformatted,06/04/2026 18:01
+L0054129,date_format,reformatted,06/04/2026 20:50
+L0054326,date_format,reformatted,07/04/2026 12:00
+L0054436,date_format,reformatted,07/04/2026 15:29
+L0054476,date_format,reformatted,07/04/2026 16:48
+L0054568,date_format,reformatted,07/04/2026 19:25
+L0054836,date_format,reformatted,08/04/2026 12:25
+L0054886,date_format,reformatted,08/04/2026 14:06
+L0054906,date_format,reformatted,08/04/2026 14:59
+L0054999,date_format,reformatted,08/04/2026 18:39
+L0055246,date_format,reformatted,09/04/2026 11:35
+L0055623,date_format,reformatted,10/04/2026 07:40
+L0055646,date_format,reformatted,10/04/2026 08:36
+L0055812,date_format,reformatted,10/04/2026 14:23
+L0056047,date_format,reformatted,10/04/2026 18:44
+L0056459,date_format,reformatted,11/04/2026 11:05
+L0056562,date_format,reformatted,11/04/2026 13:41
+L0056681,date_format,reformatted,11/04/2026 17:07
+L0056709,date_format,reformatted,11/04/2026 17:56
+L0056800,date_format,reformatted,11/04/2026 18:56
+L0056839,date_format,reformatted,11/04/2026 19:36
+L0056989,date_format,reformatted,12/04/2026 07:43
+L0057268,date_format,reformatted,12/04/2026 16:36
+L0057370,date_format,reformatted,12/04/2026 18:33
+L0057373,date_format,reformatted,12/04/2026 18:33
+L0058185,date_format,reformatted,17/04/2026 09:52
+L0058260,date_format,reformatted,17/04/2026 12:28
+L0058646,date_format,reformatted,18/04/2026 13:34
+L0058802,date_format,reformatted,18/04/2026 19:22
+L0058823,date_format,reformatted,18/04/2026 19:30
+L0059086,date_format,reformatted,19/04/2026 15:19
+L0059197,date_format,reformatted,19/04/2026 18:27
+L0059295,date_format,reformatted,19/04/2026 20:29
+L0059306,date_format,reformatted,19/04/2026 20:54
+L0059768,date_format,reformatted,21/04/2026 07:32
+L0060055,date_format,reformatted,21/04/2026 19:55
+L0060416,date_format,reformatted,22/04/2026 21:03
+L0060731,date_format,reformatted,23/04/2026 19:18
+L0060808,date_format,reformatted,24/04/2026 07:15
+L0060981,date_format,reformatted,24/04/2026 13:07
+L0060982,date_format,reformatted,24/04/2026 13:07
+L0061107,date_format,reformatted,24/04/2026 17:50
+L0061115,date_format,reformatted,24/04/2026 17:54
+L0061695,date_format,reformatted,25/04/2026 20:06
+L0061748,date_format,reformatted,26/04/2026 07:27
+L0061818,date_format,reformatted,26/04/2026 09:07
+L0061993,date_format,reformatted,26/04/2026 14:54
+L0061994,date_format,reformatted,26/04/2026 15:12
+L0062036,date_format,reformatted,26/04/2026 16:29
+L0062389,date_format,reformatted,27/04/2026 12:31
+L0062495,date_format,reformatted,27/04/2026 18:10
+L0062512,date_format,reformatted,27/04/2026 18:34
+L0062518,date_format,reformatted,27/04/2026 19:00
+L0062765,date_format,reformatted,28/04/2026 16:30
+L0062900,date_format,reformatted,28/04/2026 20:41
+L0063171,date_format,reformatted,29/04/2026 18:53
+L0063523,date_format,reformatted,30/04/2026 18:00
+L0063548,date_format,reformatted,30/04/2026 18:39
+L0063847,date_format,reformatted,01/05/2026 12:47
+L0064064,date_format,reformatted,01/05/2026 19:49
+L0064467,date_format,reformatted,02/05/2026 15:54
+L0064514,date_format,reformatted,02/05/2026 17:14
+L0064542,date_format,reformatted,02/05/2026 17:57
+L0064811,date_format,reformatted,03/05/2026 08:39
+L0065077,date_format,reformatted,03/05/2026 18:34
+L0065179,date_format,reformatted,03/05/2026 21:21
+L0065218,date_format,reformatted,04/05/2026 08:05
+L0065466,date_format,reformatted,04/05/2026 16:13
+L0065632,date_format,reformatted,05/05/2026 07:00
+L0065698,date_format,reformatted,05/05/2026 09:25
+L0065840,date_format,reformatted,05/05/2026 16:43
+L0065974,date_format,reformatted,05/05/2026 19:38
+L0066070,date_format,reformatted,06/05/2026 08:01
+L0066405,date_format,reformatted,06/05/2026 19:33
+L0066430,date_format,reformatted,06/05/2026 20:40
+L0066499,date_format,reformatted,07/05/2026 07:40
+L0066525,date_format,reformatted,07/05/2026 08:24
+L0066790,date_format,reformatted,07/05/2026 19:40
+L0066955,date_format,reformatted,08/05/2026 09:20
+L0067349,date_format,reformatted,09/05/2026 10:53
+L0067418,date_format,reformatted,09/05/2026 13:22
+L0067924,date_format,reformatted,10/05/2026 12:54
+L0068105,date_format,reformatted,10/05/2026 18:54
+L0068480,date_format,reformatted,11/05/2026 17:45
+L0069366,date_format,reformatted,14/05/2026 08:22
+L0069433,date_format,reformatted,14/05/2026 11:29
+L0069685,date_format,reformatted,15/05/2026 06:42
+L0069951,date_format,reformatted,15/05/2026 14:15
+L0069972,date_format,reformatted,15/05/2026 16:03
+L0070218,date_format,reformatted,16/05/2026 08:00
+L0070346,date_format,reformatted,16/05/2026 12:01
+L0070420,date_format,reformatted,16/05/2026 14:34
+L0070492,date_format,reformatted,16/05/2026 17:05
+L0070741,date_format,reformatted,17/05/2026 07:28
+L0070952,date_format,reformatted,17/05/2026 14:00
+L0071046,date_format,reformatted,17/05/2026 17:59
+L0071358,date_format,reformatted,18/05/2026 17:16
+L0071386,date_format,reformatted,18/05/2026 18:12
+L0071398,date_format,reformatted,18/05/2026 18:20
+L0071452,date_format,reformatted,18/05/2026 19:13
+L0071724,date_format,reformatted,19/05/2026 16:58
+L0071812,date_format,reformatted,19/05/2026 19:24
+L0071816,date_format,reformatted,19/05/2026 19:25
+L0071843,date_format,reformatted,19/05/2026 20:04
+L0072127,date_format,reformatted,20/05/2026 17:12
+L0072427,date_format,reformatted,21/05/2026 15:33
+L0072772,date_format,reformatted,22/05/2026 12:01
+L0072912,date_format,reformatted,22/05/2026 17:07
+L0073015,date_format,reformatted,22/05/2026 19:26
+L0073057,date_format,reformatted,23/05/2026 06:54
+L0073058,date_format,reformatted,23/05/2026 06:54
+L0073136,date_format,reformatted,23/05/2026 08:15
+L0073414,date_format,reformatted,23/05/2026 16:07
+L0073421,date_format,reformatted,23/05/2026 16:15
+L0073556,date_format,reformatted,23/05/2026 19:08
+L0073731,date_format,reformatted,24/05/2026 10:10
+L0073760,date_format,reformatted,24/05/2026 11:08
+L0073780,date_format,reformatted,24/05/2026 12:20
+L0073784,date_format,reformatted,24/05/2026 12:29
+L0073869,date_format,reformatted,24/05/2026 16:53
+L0074061,date_format,reformatted,25/05/2026 06:59
+L0074280,date_format,reformatted,25/05/2026 17:10
+L0074306,date_format,reformatted,25/05/2026 17:42
+L0074408,date_format,reformatted,25/05/2026 20:24
+L0074410,date_format,reformatted,25/05/2026 20:24
+L0074670,date_format,reformatted,26/05/2026 16:36
+L0074877,date_format,reformatted,27/05/2026 09:06
+L0074901,date_format,reformatted,27/05/2026 09:59
+L0074941,date_format,reformatted,27/05/2026 13:46
+L0075018,date_format,reformatted,27/05/2026 17:50
+L0075281,date_format,reformatted,28/05/2026 12:21
+L0075381,date_format,reformatted,28/05/2026 17:39
+L0075412,date_format,reformatted,28/05/2026 18:09
+L0075640,date_format,reformatted,29/05/2026 13:50
+L0075705,date_format,reformatted,29/05/2026 16:40
+L0075725,date_format,reformatted,29/05/2026 17:14
+L0076317,date_format,reformatted,30/05/2026 19:31
+L0076366,date_format,reformatted,30/05/2026 21:08
+L0076394,date_format,reformatted,31/05/2026 07:21
+L0076588,date_format,reformatted,31/05/2026 13:42
+L0076649,date_format,reformatted,31/05/2026 17:09
+L0076703,date_format,reformatted,31/05/2026 19:05
+L0076962,date_format,reformatted,01/06/2026 12:07
+L0077024,date_format,reformatted,01/06/2026 14:07
+L0077029,date_format,reformatted,01/06/2026 14:11
+L0077092,date_format,reformatted,01/06/2026 17:29
+L0077098,date_format,reformatted,01/06/2026 17:33
+L0077239,date_format,reformatted,02/06/2026 07:02
+L0077285,date_format,reformatted,02/06/2026 07:59
+L0077570,date_format,reformatted,02/06/2026 19:35
+L0077883,date_format,reformatted,03/06/2026 17:42
+L0077988,date_format,reformatted,03/06/2026 20:21
+L0078065,date_format,reformatted,04/06/2026 08:08
+L0078081,date_format,reformatted,04/06/2026 08:35
+L0078213,date_format,reformatted,04/06/2026 13:31
+L0078281,date_format,reformatted,04/06/2026 16:19
+L0078286,date_format,reformatted,04/06/2026 16:21
+L0078471,date_format,reformatted,04/06/2026 20:34
+L0078475,date_format,reformatted,04/06/2026 20:39
+L0078510,date_format,reformatted,04/06/2026 20:58
+L0078621,date_format,reformatted,05/06/2026 08:51
+L0078685,date_format,reformatted,05/06/2026 10:14
+L0078967,date_format,reformatted,05/06/2026 17:51
+L0079057,date_format,reformatted,05/06/2026 19:44
+L0079527,date_format,reformatted,06/06/2026 18:12
+L0079643,date_format,reformatted,06/06/2026 19:50
+L0079903,date_format,reformatted,07/06/2026 12:36
+L0080427,date_format,reformatted,08/06/2026 17:02
+L0080938,date_format,reformatted,10/06/2026 07:42
+L0080981,date_format,reformatted,10/06/2026 08:50
+L0081424,date_format,reformatted,11/06/2026 11:03
+L0081472,date_format,reformatted,11/06/2026 13:07
+L0081563,date_format,reformatted,11/06/2026 17:30
+L0081914,date_format,reformatted,12/06/2026 13:23
+L0082109,date_format,reformatted,12/06/2026 19:27
+L0082464,date_format,reformatted,13/06/2026 15:49
+L0082628,date_format,reformatted,13/06/2026 19:53
+L0082746,date_format,reformatted,14/06/2026 08:26
+L0082802,date_format,reformatted,14/06/2026 10:08
+L0082857,date_format,reformatted,14/06/2026 12:19
+L0083135,date_format,reformatted,14/06/2026 20:32
+L0083218,date_format,reformatted,15/06/2026 08:08
+L0083712,date_format,reformatted,16/06/2026 12:20
+L0083937,date_format,reformatted,17/06/2026 07:09
+L0083961,date_format,reformatted,17/06/2026 07:45
+L0084032,date_format,reformatted,17/06/2026 11:03
+L0084267,date_format,reformatted,18/06/2026 07:00
+L0084553,date_format,reformatted,18/06/2026 18:43
+L0084749,date_format,reformatted,19/06/2026 10:05
+L0084754,date_format,reformatted,19/06/2026 10:13
+L0085542,date_format,reformatted,21/06/2026 07:02
+L0085634,date_format,reformatted,21/06/2026 09:01
+L0085785,date_format,reformatted,21/06/2026 14:33
+L0086104,date_format,reformatted,22/06/2026 09:48
+L0086255,date_format,reformatted,22/06/2026 17:06
+L0086287,date_format,reformatted,22/06/2026 17:51
+L0086384,date_format,reformatted,22/06/2026 20:16
+L0086393,date_format,reformatted,22/06/2026 21:25
+L0086459,date_format,reformatted,23/06/2026 08:30
+L0086520,date_format,reformatted,23/06/2026 11:53
+L0086562,date_format,reformatted,23/06/2026 13:11
+L0086783,date_format,reformatted,24/06/2026 07:22
+L0086846,date_format,reformatted,24/06/2026 09:43
+L0086901,date_format,reformatted,24/06/2026 12:56
+L0087057,date_format,reformatted,24/06/2026 20:00
+L0087187,date_format,reformatted,25/06/2026 12:19
+L0087571,date_format,reformatted,26/06/2026 11:22
+L0087758,date_format,reformatted,26/06/2026 18:06
+L0088163,date_format,reformatted,27/06/2026 18:37
+L0088232,date_format,reformatted,27/06/2026 19:33
+L0088653,date_format,reformatted,28/06/2026 19:09
+L0088709,date_format,reformatted,29/06/2026 06:59
+L0088710,date_format,reformatted,29/06/2026 06:59
+L0088759,date_format,reformatted,29/06/2026 08:57
+L0088839,date_format,reformatted,29/06/2026 13:41
+L0089298,date_format,reformatted,30/06/2026 19:42
+L0089305,date_format,reformatted,30/06/2026 19:53
+L0089470,date_format,reformatted,01/07/2026 12:19
+L0089596,date_format,reformatted,01/07/2026 17:23
+L0089748,date_format,reformatted,01/07/2026 20:58
+L0089857,date_format,reformatted,02/07/2026 09:25
+L0090073,date_format,reformatted,02/07/2026 17:18
+L0090214,date_format,reformatted,02/07/2026 20:25
+L0090547,date_format,reformatted,03/07/2026 15:38
+L0090661,date_format,reformatted,03/07/2026 18:37
+L0090670,date_format,reformatted,03/07/2026 18:42
+L0090769,date_format,reformatted,03/07/2026 21:07
+L0090982,date_format,reformatted,04/07/2026 10:19
+L0091551,date_format,reformatted,05/07/2026 10:28
+L0091722,date_format,reformatted,05/07/2026 17:03
+L0091760,date_format,reformatted,05/07/2026 17:46
+L0091820,date_format,reformatted,05/07/2026 18:43
+L0091823,date_format,reformatted,05/07/2026 18:43
+L0092059,date_format,reformatted,06/07/2026 08:59
+L0092164,date_format,reformatted,06/07/2026 12:47
+L0092271,date_format,reformatted,06/07/2026 17:17
+L0092294,date_format,reformatted,06/07/2026 17:40
+L0092320,date_format,reformatted,06/07/2026 18:29
+L0092432,date_format,reformatted,07/07/2026 06:43
+L0092530,date_format,reformatted,07/07/2026 10:35
+L0092588,date_format,reformatted,07/07/2026 12:31
+L0092883,date_format,reformatted,08/07/2026 09:01
+L0093078,date_format,reformatted,08/07/2026 16:55
+L0093120,date_format,reformatted,08/07/2026 18:10
+L0093203,date_format,reformatted,09/07/2026 06:30
+L0093284,date_format,reformatted,09/07/2026 09:13
+L0093898,date_format,reformatted,10/07/2026 17:08
+L0094059,date_format,reformatted,11/07/2026 06:37
+L0094156,date_format,reformatted,11/07/2026 08:37
+L0094187,date_format,reformatted,11/07/2026 09:05
+L0094455,date_format,reformatted,11/07/2026 18:33
+L0094519,date_format,reformatted,11/07/2026 20:22
+L0094630,date_format,reformatted,12/07/2026 09:28
+L0094637,date_format,reformatted,12/07/2026 09:38
+L0094826,date_format,reformatted,12/07/2026 16:25
+L0094850,date_format,reformatted,12/07/2026 17:21
+L0094879,date_format,reformatted,12/07/2026 18:15
+L0094987,date_format,reformatted,12/07/2026 20:20
+L0095050,date_format,reformatted,13/07/2026 07:35
+L0095182,date_format,reformatted,13/07/2026 12:17
+L0095344,date_format,reformatted,13/07/2026 18:40
+L0095600,date_format,reformatted,14/07/2026 13:19
+L0096274,date_format,reformatted,16/07/2026 08:53
+L0096275,date_format,reformatted,16/07/2026 08:53
+L0096460,date_format,reformatted,16/07/2026 17:56
+L0096618,date_format,reformatted,17/07/2026 08:36
+L0096688,date_format,reformatted,17/07/2026 10:49
+L0096822,date_format,reformatted,17/07/2026 16:25
+L0097018,date_format,reformatted,18/07/2026 07:28
+L0097047,date_format,reformatted,18/07/2026 08:08
+L0097282,date_format,reformatted,18/07/2026 15:43
+L0097710,date_format,reformatted,19/07/2026 12:27
+L0097809,date_format,reformatted,19/07/2026 17:09
+L0097817,date_format,reformatted,19/07/2026 17:20
+L0097826,date_format,reformatted,19/07/2026 17:32
+L0097901,date_format,reformatted,19/07/2026 19:18
+L0098392,date_format,reformatted,21/07/2026 07:44
+L0098724,date_format,reformatted,21/07/2026 20:36
+L0099147,date_format,reformatted,23/07/2026 08:44
+L0099148,date_format,reformatted,23/07/2026 08:44
+L0099504,date_format,reformatted,24/07/2026 07:38
+L0099659,date_format,reformatted,24/07/2026 13:02
+L0099676,date_format,reformatted,24/07/2026 13:31
+L0099808,date_format,reformatted,24/07/2026 18:55
+L0099881,date_format,reformatted,25/07/2026 07:00
+L0099973,date_format,reformatted,25/07/2026 09:11
+L0100014,date_format,reformatted,25/07/2026 10:49
+L0100047,date_format,reformatted,25/07/2026 12:14
+L0100159,date_format,reformatted,25/07/2026 16:27
+L0100226,date_format,reformatted,25/07/2026 18:33
+L0100341,date_format,reformatted,26/07/2026 07:01
+L0100397,date_format,reformatted,26/07/2026 08:23
+L0100481,date_format,reformatted,26/07/2026 11:50
+L0100484,date_format,reformatted,26/07/2026 11:50
+L0100523,date_format,reformatted,26/07/2026 12:58
+L0100541,date_format,reformatted,26/07/2026 13:59
+L0100633,date_format,reformatted,26/07/2026 17:31
+L0100724,date_format,reformatted,26/07/2026 19:28
+L0100840,date_format,reformatted,27/07/2026 08:46
+L0101276,date_format,reformatted,28/07/2026 12:23
+L0101286,date_format,reformatted,28/07/2026 12:46
+L0101611,date_format,reformatted,29/07/2026 14:34
+L0101748,date_format,reformatted,29/07/2026 19:20
+L0101871,date_format,reformatted,30/07/2026 09:48
+L0102086,date_format,reformatted,30/07/2026 19:10
+L0102210,date_format,reformatted,31/07/2026 08:54
+L0102225,date_format,reformatted,31/07/2026 09:18
+L0102396,date_format,reformatted,31/07/2026 17:59
+L0102759,date_format,reformatted,01/08/2026 12:52
+L0103111,date_format,reformatted,01/08/2026 20:06
+L0103203,date_format,reformatted,02/08/2026 07:45
+L0103305,date_format,reformatted,02/08/2026 11:20
+L0103367,date_format,reformatted,02/08/2026 12:39
+L0103398,date_format,reformatted,02/08/2026 13:15
+L0103629,date_format,reformatted,02/08/2026 19:16
+L0103714,date_format,reformatted,03/08/2026 07:37
+L0103749,date_format,reformatted,03/08/2026 08:10
+L0103864,date_format,reformatted,03/08/2026 12:56
+L0103962,date_format,reformatted,03/08/2026 17:07
+L0104014,date_format,reformatted,03/08/2026 18:25
+L0104121,date_format,reformatted,04/08/2026 06:33
+L0104269,date_format,reformatted,04/08/2026 10:39
+L0104402,date_format,reformatted,04/08/2026 16:51
+L0104405,date_format,reformatted,04/08/2026 16:57
+L0104479,date_format,reformatted,04/08/2026 18:31
+L0105046,date_format,reformatted,06/08/2026 08:04
+L0105243,date_format,reformatted,06/08/2026 15:13
+L0105384,date_format,reformatted,06/08/2026 19:17
+L0105541,date_format,reformatted,07/08/2026 09:17
+L0105589,date_format,reformatted,07/08/2026 11:35
+L0105789,date_format,reformatted,07/08/2026 18:00
+L0105792,date_format,reformatted,07/08/2026 18:01
+L0105869,date_format,reformatted,07/08/2026 19:42
+L0105890,date_format,reformatted,07/08/2026 20:16
+L0106054,date_format,reformatted,08/08/2026 10:35
+L0106055,date_format,reformatted,08/08/2026 10:35
+L0106303,date_format,reformatted,08/08/2026 18:33
+L0106632,date_format,reformatted,09/08/2026 12:31
+L0106801,date_format,reformatted,09/08/2026 17:34
+L0106938,date_format,reformatted,09/08/2026 20:30
+L0106961,date_format,reformatted,09/08/2026 21:12
+L0107050,date_format,reformatted,10/08/2026 08:41
+L0107236,date_format,reformatted,10/08/2026 17:19
+L0107520,date_format,reformatted,11/08/2026 11:15
+L0107581,date_format,reformatted,11/08/2026 13:40
+L0107714,date_format,reformatted,11/08/2026 19:22
+L0107731,date_format,reformatted,11/08/2026 19:45
+L0107937,date_format,reformatted,12/08/2026 16:07
+L0108378,date_format,reformatted,13/08/2026 16:54
+L0108623,date_format,reformatted,14/08/2026 09:50
+L0108628,date_format,reformatted,14/08/2026 10:04
+L0108882,date_format,reformatted,14/08/2026 18:15
+L0108917,date_format,reformatted,14/08/2026 18:56
+L0108933,date_format,reformatted,14/08/2026 19:16
+L0108977,date_format,reformatted,14/08/2026 20:24
+L0109077,date_format,reformatted,15/08/2026 08:09
+L0109101,date_format,reformatted,15/08/2026 08:23
+L0109130,date_format,reformatted,15/08/2026 09:35
+L0109188,date_format,reformatted,15/08/2026 10:59
+L0109643,date_format,reformatted,16/08/2026 10:32
+L0109764,date_format,reformatted,16/08/2026 14:29
+L0111231,date_format,reformatted,20/08/2026 10:06
+L0111450,date_format,reformatted,20/08/2026 18:48
+L0111467,date_format,reformatted,20/08/2026 19:15
+L0111543,date_format,reformatted,21/08/2026 07:24
+L0111649,date_format,reformatted,21/08/2026 11:27
+L0111821,date_format,reformatted,21/08/2026 18:03
+L0111984,date_format,reformatted,22/08/2026 07:04
+L0112048,date_format,reformatted,22/08/2026 08:25
+L0112347,date_format,reformatted,22/08/2026 18:11
+L0112349,date_format,reformatted,22/08/2026 18:18
+L0112358,date_format,reformatted,22/08/2026 18:27
+L0112470,date_format,reformatted,22/08/2026 20:42
+L0112610,date_format,reformatted,23/08/2026 10:08
+L0112650,date_format,reformatted,23/08/2026 12:05
+L0112949,date_format,reformatted,24/08/2026 06:34
+L0113030,date_format,reformatted,24/08/2026 09:24
+L0113194,date_format,reformatted,24/08/2026 16:43
+L0113336,date_format,reformatted,24/08/2026 21:12
+L0113342,date_format,reformatted,25/08/2026 06:31
+L0113443,date_format,reformatted,25/08/2026 12:09
+L0113718,date_format,reformatted,26/08/2026 10:05
+L0113758,date_format,reformatted,26/08/2026 12:29
+L0114201,date_format,reformatted,27/08/2026 17:56
+L0114841,date_format,reformatted,29/08/2026 10:16
+L0114996,date_format,reformatted,29/08/2026 15:31
+L0115123,date_format,reformatted,29/08/2026 18:33
+L0115147,date_format,reformatted,29/08/2026 18:51
+L0115194,date_format,reformatted,29/08/2026 19:46
+L0115337,date_format,reformatted,30/08/2026 10:10
+L0115537,date_format,reformatted,30/08/2026 19:10
+L0115595,date_format,reformatted,30/08/2026 20:49
+L0115621,date_format,reformatted,31/08/2026 07:07
+L0115665,date_format,reformatted,31/08/2026 08:12
+L0115982,date_format,reformatted,01/09/2026 07:06
+L0115999,date_format,reformatted,01/09/2026 07:30
+L0116055,date_format,reformatted,01/09/2026 09:13
+L0116161,date_format,reformatted,01/09/2026 13:52
+L0116532,date_format,reformatted,02/09/2026 12:06
+L0116546,date_format,reformatted,02/09/2026 12:25
+L0116602,date_format,reformatted,02/09/2026 15:03
+L0116904,date_format,reformatted,03/09/2026 09:28
+L0117022,date_format,reformatted,03/09/2026 13:41
+L0117042,date_format,reformatted,03/09/2026 14:18
+L0117251,date_format,reformatted,04/09/2026 06:53
+L0117317,date_format,reformatted,04/09/2026 08:08
+L0118051,date_format,reformatted,05/09/2026 15:28
+L0118055,date_format,reformatted,05/09/2026 15:28
+L0118201,date_format,reformatted,05/09/2026 18:14
+L0118350,date_format,reformatted,06/09/2026 07:09
+L0118403,date_format,reformatted,06/09/2026 08:15
+L0118548,date_format,reformatted,06/09/2026 13:39
+L0118696,date_format,reformatted,06/09/2026 18:20
+L0118885,date_format,reformatted,07/09/2026 08:45
+L0118952,date_format,reformatted,07/09/2026 11:52
+L0118970,date_format,reformatted,07/09/2026 12:52
+L0118972,date_format,reformatted,07/09/2026 12:52
+L0119082,date_format,reformatted,07/09/2026 16:38
+L0119272,date_format,reformatted,08/09/2026 07:16
+L0119286,date_format,reformatted,08/09/2026 07:34
+L0119505,date_format,reformatted,08/09/2026 17:06
+L0119612,date_format,reformatted,08/09/2026 20:08
+L0119682,date_format,reformatted,09/09/2026 07:40
+L0120006,date_format,reformatted,09/09/2026 19:53
+L0120254,date_format,reformatted,10/09/2026 14:05
+L0120604,date_format,reformatted,11/09/2026 11:09
+L0120776,date_format,reformatted,11/09/2026 16:53
+L0121023,date_format,reformatted,12/09/2026 08:25
+L0121242,date_format,reformatted,12/09/2026 14:27
+L0121642,date_format,reformatted,13/09/2026 10:45
+L0121739,date_format,reformatted,13/09/2026 13:18
+L0122101,date_format,reformatted,14/09/2026 11:03
+L0122244,date_format,reformatted,14/09/2026 18:03
+L0122270,date_format,reformatted,14/09/2026 18:26
+L0122453,date_format,reformatted,15/09/2026 10:15
+L0122534,date_format,reformatted,15/09/2026 14:53
+L0122576,date_format,reformatted,15/09/2026 16:40
+L0122662,date_format,reformatted,15/09/2026 19:05
+L0122725,date_format,reformatted,16/09/2026 07:02
+L0122774,date_format,reformatted,16/09/2026 08:02
+L0122780,date_format,reformatted,16/09/2026 08:24
+L0122999,date_format,reformatted,16/09/2026 18:12
+L0123244,date_format,reformatted,17/09/2026 14:09
+L0123755,date_format,reformatted,18/09/2026 17:56
+L0123840,date_format,reformatted,18/09/2026 19:51
+L0124497,date_format,reformatted,20/09/2026 08:15
+L0124657,date_format,reformatted,20/09/2026 15:15
+L0124712,date_format,reformatted,20/09/2026 16:39
+L0124977,date_format,reformatted,21/09/2026 09:26
+L0125005,date_format,reformatted,21/09/2026 10:20
+L0125063,date_format,reformatted,21/09/2026 12:42
+L0125179,date_format,reformatted,21/09/2026 18:00
+L0125271,date_format,reformatted,21/09/2026 21:28
+L0125494,date_format,reformatted,22/09/2026 15:28
+L0125670,date_format,reformatted,23/09/2026 07:28
+L0126023,date_format,reformatted,24/09/2026 08:05
+L0126314,date_format,reformatted,24/09/2026 19:43
+L0126556,date_format,reformatted,25/09/2026 13:49
+L0126647,date_format,reformatted,25/09/2026 18:17
+L0126935,date_format,reformatted,26/09/2026 12:42
+L0127007,date_format,reformatted,26/09/2026 15:26
+L0127206,date_format,reformatted,26/09/2026 20:28
+L0127276,date_format,reformatted,27/09/2026 08:39
+L0127327,date_format,reformatted,27/09/2026 10:31
+L0127511,date_format,reformatted,27/09/2026 17:11
+L0127571,date_format,reformatted,27/09/2026 18:33
+L0127676,date_format,reformatted,28/09/2026 07:33
+L0127935,date_format,reformatted,28/09/2026 18:41
+L0128106,date_format,reformatted,29/09/2026 11:42
+L0128213,date_format,reformatted,29/09/2026 17:14
+L0128260,date_format,reformatted,29/09/2026 19:26
+L0128339,date_format,reformatted,30/09/2026 07:35
+L0128614,date_format,reformatted,30/09/2026 19:52
+L0128701,date_format,reformatted,01/10/2026 08:07
+L0128710,date_format,reformatted,01/10/2026 08:24
+L0128754,date_format,reformatted,01/10/2026 10:04
+L0128770,date_format,reformatted,01/10/2026 10:20
+L0128911,date_format,reformatted,01/10/2026 16:10
+L0128982,date_format,reformatted,01/10/2026 18:12
+L0129035,date_format,reformatted,01/10/2026 19:28
+L0129397,date_format,reformatted,02/10/2026 17:34
+L0129825,date_format,reformatted,03/10/2026 13:26
+L0129989,date_format,reformatted,03/10/2026 18:06
+L0130220,date_format,reformatted,04/10/2026 08:10
+L0130244,date_format,reformatted,04/10/2026 08:51
+L0130345,date_format,reformatted,04/10/2026 12:38
+L0130607,date_format,reformatted,04/10/2026 20:06
+L0130688,date_format,reformatted,05/10/2026 07:54
+L0130811,date_format,reformatted,05/10/2026 12:46
+L0130871,date_format,reformatted,05/10/2026 15:33
+L0130951,date_format,reformatted,05/10/2026 18:07
+L0130964,date_format,reformatted,05/10/2026 18:19
+L0131044,date_format,reformatted,05/10/2026 20:26
+L0131104,date_format,reformatted,06/10/2026 07:38
+L0131486,date_format,reformatted,07/10/2026 07:29
+L0131808,date_format,reformatted,07/10/2026 18:51
+L0132112,date_format,reformatted,08/10/2026 15:51
+L0132138,date_format,reformatted,08/10/2026 16:26
+L0132576,date_format,reformatted,09/10/2026 14:08
+L0132712,date_format,reformatted,09/10/2026 17:50
+L0132914,date_format,reformatted,10/10/2026 07:30
+L0133027,date_format,reformatted,10/10/2026 10:27
+L0133134,date_format,reformatted,10/10/2026 13:19
+L0134009,date_format,reformatted,12/10/2026 08:58
+L0134124,date_format,reformatted,12/10/2026 13:05
+L0134542,date_format,reformatted,13/10/2026 17:18
+L0134673,date_format,reformatted,13/10/2026 19:57
+L0134695,date_format,reformatted,13/10/2026 20:47
+L0134823,date_format,reformatted,14/10/2026 12:28
+L0134872,date_format,reformatted,14/10/2026 15:00
+L0135187,date_format,reformatted,15/10/2026 09:19
+L0135299,date_format,reformatted,15/10/2026 13:41
+L0135370,date_format,reformatted,15/10/2026 17:33
+L0135372,date_format,reformatted,15/10/2026 17:33
+L0135661,date_format,reformatted,16/10/2026 12:24
+L0135917,date_format,reformatted,16/10/2026 19:44
+L0135924,date_format,reformatted,16/10/2026 19:57
+L0135954,date_format,reformatted,16/10/2026 20:47
+L0135986,date_format,reformatted,17/10/2026 07:13
+L0136004,date_format,reformatted,17/10/2026 07:35
+L0136032,date_format,reformatted,17/10/2026 08:25
+L0136037,date_format,reformatted,17/10/2026 08:37
+L0136379,date_format,reformatted,17/10/2026 18:22
+L0136471,date_format,reformatted,17/10/2026 21:03
+L0136619,date_format,reformatted,18/10/2026 11:34
+L0136854,date_format,reformatted,18/10/2026 18:01
+L0136856,date_format,reformatted,18/10/2026 18:14
+L0136862,date_format,reformatted,18/10/2026 18:16
+L0136905,date_format,reformatted,18/10/2026 19:09
+L0137049,date_format,reformatted,19/10/2026 08:39
+L0137089,date_format,reformatted,19/10/2026 10:11
+L0137286,date_format,reformatted,19/10/2026 18:05
+L0137660,date_format,reformatted,20/10/2026 18:04
+L0138120,date_format,reformatted,22/10/2026 07:59
+L0138295,date_format,reformatted,22/10/2026 16:09
+L0138622,date_format,reformatted,23/10/2026 15:29
+L0138673,date_format,reformatted,23/10/2026 17:17
+L0138879,date_format,reformatted,24/10/2026 07:50
+L0138952,date_format,reformatted,24/10/2026 09:55
+L0138975,date_format,reformatted,24/10/2026 10:44
+L0139275,date_format,reformatted,24/10/2026 19:09
+L0139329,date_format,reformatted,24/10/2026 20:04
+L0139580,date_format,reformatted,25/10/2026 14:03
+L0139713,date_format,reformatted,25/10/2026 18:51
+L0140213,date_format,reformatted,27/10/2026 10:55
+L0140684,date_format,reformatted,28/10/2026 17:14
+L0141565,date_format,reformatted,31/10/2026 06:39
+L0141877,date_format,reformatted,31/10/2026 17:13
+L0142092,date_format,reformatted,01/11/2026 07:18
+L0142174,date_format,reformatted,01/11/2026 08:38
+L0142224,date_format,reformatted,01/11/2026 10:33
+L0142257,date_format,reformatted,01/11/2026 11:43
+L0142419,date_format,reformatted,01/11/2026 17:08
+L0142542,date_format,reformatted,01/11/2026 18:55
+L0142592,date_format,reformatted,01/11/2026 19:50
+L0143007,date_format,reformatted,02/11/2026 18:36
+L0143520,date_format,reformatted,03/11/2026 19:51
+L0143526,date_format,reformatted,03/11/2026 19:59
+L0143835,date_format,reformatted,04/11/2026 17:44
+L0144226,date_format,reformatted,05/11/2026 15:25
+L0144786,date_format,reformatted,06/11/2026 18:22
+L0144991,date_format,reformatted,07/11/2026 08:18
+L0145734,date_format,reformatted,08/11/2026 12:38
+L0146220,date_format,reformatted,09/11/2026 15:29
+L0146410,date_format,reformatted,10/11/2026 09:20
+L0146445,date_format,reformatted,10/11/2026 10:49
+L0146758,date_format,reformatted,11/11/2026 07:08
+L0147236,date_format,reformatted,12/11/2026 10:03
+L0147356,date_format,reformatted,12/11/2026 16:12
+L0147392,date_format,reformatted,12/11/2026 17:23
+L0147551,date_format,reformatted,13/11/2026 07:28
+L0147637,date_format,reformatted,13/11/2026 09:35
+L0147730,date_format,reformatted,13/11/2026 13:13
+L0147785,date_format,reformatted,13/11/2026 16:12
+L0147812,date_format,reformatted,13/11/2026 16:53
+L0147867,date_format,reformatted,13/11/2026 18:27
+L0147870,date_format,reformatted,13/11/2026 18:28
+L0148052,date_format,reformatted,14/11/2026 08:05
+L0148073,date_format,reformatted,14/11/2026 08:22
+L0148077,date_format,reformatted,14/11/2026 08:37
+L0148083,date_format,reformatted,14/11/2026 08:41
+L0148245,date_format,reformatted,14/11/2026 12:59
+L0148501,date_format,reformatted,14/11/2026 19:05
+L0148591,date_format,reformatted,15/11/2026 06:43
+L0148696,date_format,reformatted,15/11/2026 10:20
+L0149670,date_format,reformatted,17/11/2026 16:44
+L0149966,date_format,reformatted,18/11/2026 13:32
+L0149975,date_format,reformatted,18/11/2026 13:40
+L0150029,date_format,reformatted,18/11/2026 16:49
+L0150149,date_format,reformatted,18/11/2026 19:48
+L0150202,date_format,reformatted,19/11/2026 08:02
+L0150385,date_format,reformatted,19/11/2026 16:27
+L0150421,date_format,reformatted,19/11/2026 17:44
+L0150655,date_format,reformatted,20/11/2026 09:30
+L0150702,date_format,reformatted,20/11/2026 12:13
+L0150749,date_format,reformatted,20/11/2026 13:45
+L0150998,date_format,reformatted,21/11/2026 06:48
+L0151074,date_format,reformatted,21/11/2026 08:16
+L0151268,date_format,reformatted,21/11/2026 15:05
+L0151615,date_format,reformatted,22/11/2026 08:58
+L0151889,date_format,reformatted,22/11/2026 18:55
+L0152095,date_format,reformatted,23/11/2026 11:12
+L0152415,date_format,reformatted,24/11/2026 07:32
+L0152689,date_format,reformatted,24/11/2026 19:38
+L0152761,date_format,reformatted,25/11/2026 07:41
+L0152961,date_format,reformatted,25/11/2026 17:04
+L0152970,date_format,reformatted,25/11/2026 17:14
+L0153111,date_format,reformatted,26/11/2026 07:16
+L0153377,date_format,reformatted,26/11/2026 18:12
+L0153393,date_format,reformatted,26/11/2026 18:37
+L0153478,date_format,reformatted,27/11/2026 07:15
+L0153743,date_format,reformatted,27/11/2026 18:12
+L0153841,date_format,reformatted,27/11/2026 20:43
+L0000194,missing_sku,filled_from_product_name,Gotukola Bunch
+L0000400,missing_sku,filled_from_product_name,White Sugar (loose)
+L0000841,missing_sku,filled_from_product_name,Wheat Flour 1kg
+L0002738,missing_sku,filled_from_product_name,Dishwash Bar 100g
+L0004158,missing_sku,filled_from_product_name,Coconut
+L0006445,missing_sku,filled_from_product_name,Canned Mackerel 425g
+L0007899,missing_sku,filled_from_product_name,Instant Noodles 70g
+L0008487,missing_sku,filled_from_product_name,Semolina 1kg
+L0008608,missing_sku,filled_from_product_name,Potato (loose)
+L0008886,missing_sku,filled_from_product_name,Red Dhal (loose)
+L0009627,missing_sku,filled_from_product_name,Red Raw Rice (loose)
+L0009905,missing_sku,filled_from_product_name,Tomato (loose)
+L0010725,missing_sku,filled_from_product_name,Samba Rice (loose)
+L0011708,missing_sku,filled_from_product_name,Potato Chips 50g
+L0011994,missing_sku,filled_from_product_name,Soya Meat 90g
+L0012442,missing_sku,filled_from_product_name,Beans (loose)
+L0012743,missing_sku,filled_from_product_name,Garbage Bags 10s
+L0013325,missing_sku,filled_from_product_name,Keeri Samba Rice (loose)
+L0013503,missing_sku,filled_from_product_name,Eggs (each)
+L0016450,missing_sku,filled_from_product_name,Dishwash Liquid 500ml
+L0017744,missing_sku,filled_from_product_name,Coconut Oil 500ml
+L0017987,missing_sku,filled_from_product_name,Ceylon Tea 100g
+L0018505,missing_sku,filled_from_product_name,Yoghurt Cup 80g
+L0018772,missing_sku,filled_from_product_name,Bleach 500ml
+L0020717,missing_sku,filled_from_product_name,Yoghurt Cup 80g
+L0020860,missing_sku,filled_from_product_name,Curd Pot 400ml
+L0020965,missing_sku,filled_from_product_name,Table Salt 1kg
+L0021354,missing_sku,filled_from_product_name,Samba Rice (loose)
+L0022711,missing_sku,filled_from_product_name,Canned Mackerel 425g
+L0023141,missing_sku,filled_from_product_name,Nadu Rice (loose)
+L0024290,missing_sku,filled_from_product_name,Potato Chips 50g
+L0024296,missing_sku,filled_from_product_name,Rolled Oats 400g
+L0025886,missing_sku,filled_from_product_name,Eggs (each)
+L0026060,missing_sku,filled_from_product_name,Canned Tuna 185g
+L0026108,missing_sku,filled_from_product_name,Nadu Rice (loose)
+L0026349,missing_sku,filled_from_product_name,Chocolate Bar 30g
+L0026536,missing_sku,filled_from_product_name,Matches Box
+L0027334,missing_sku,filled_from_product_name,Potato (loose)
+L0027667,missing_sku,filled_from_product_name,Ceylon Tea 400g
+L0028046,missing_sku,filled_from_product_name,Cabbage (loose)
+L0028205,missing_sku,filled_from_product_name,Jaggery 500g
+L0028972,missing_sku,filled_from_product_name,Mustard Seeds 50g
+L0030231,missing_sku,filled_from_product_name,Papaya (loose)
+L0030359,missing_sku,filled_from_product_name,Shampoo Sachet 10ml
+L0030514,missing_sku,filled_from_product_name,Red Raw Rice (loose)
+L0031482,missing_sku,filled_from_product_name,Dishwash Bar 100g
+L0031648,missing_sku,filled_from_product_name,Matches Box
+L0031675,missing_sku,filled_from_product_name,Coconut
+L0032016,missing_sku,filled_from_product_name,Keeri Samba Rice (loose)
+L0032274,missing_sku,filled_from_product_name,Coconut
+L0033513,missing_sku,filled_from_product_name,Red Dhal (loose)
+L0034227,missing_sku,filled_from_product_name,Jaggery 500g
+L0034790,missing_sku,filled_from_product_name,Coconut
+L0036196,missing_sku,filled_from_product_name,Dried Peas (loose)
+L0036323,missing_sku,filled_from_product_name,Chocolate Bar 30g
+L0037148,missing_sku,filled_from_product_name,Cola 500ml
+L0037169,missing_sku,filled_from_product_name,Cola 500ml
+L0037492,missing_sku,filled_from_product_name,Chocolate Bar 30g
+L0037529,missing_sku,filled_from_product_name,Tomato (loose)
+L0037628,missing_sku,filled_from_product_name,Bath Soap 100g
+L0038566,missing_sku,filled_from_product_name,Coconut
+L0039135,missing_sku,filled_from_product_name,Garlic (loose)
+L0039599,missing_sku,filled_from_product_name,Eggs (each)
+L0039952,missing_sku,filled_from_product_name,Ceylon Tea 100g
+L0043016,missing_sku,filled_from_product_name,Maldive Fish 100g
+L0043408,missing_sku,filled_from_product_name,Red Onion (loose)
+L0044412,missing_sku,filled_from_product_name,Chocolate Bar 30g
+L0044948,missing_sku,filled_from_product_name,Milk Powder 1kg
+L0045949,missing_sku,filled_from_product_name,Chocolate Biscuit 100g
+L0046026,missing_sku,filled_from_product_name,Bottled Water 1L
+L0047986,missing_sku,filled_from_product_name,White Sugar (loose)
+L0049792,missing_sku,filled_from_product_name,Banana Ambul (loose)
+L0051071,missing_sku,filled_from_product_name,Lemon Soda 1L
+L0051184,missing_sku,filled_from_product_name,Raw Peanuts (loose)
+L0051339,missing_sku,filled_from_product_name,Coconut
+L0051364,missing_sku,filled_from_product_name,Coconut
+L0051641,missing_sku,filled_from_product_name,Red Dhal (loose)
+L0051955,missing_sku,filled_from_product_name,Samba Rice (loose)
+L0053841,missing_sku,filled_from_product_name,Bread Loaf 450g
+L0054110,missing_sku,filled_from_product_name,Shampoo Sachet 10ml
+L0054887,missing_sku,filled_from_product_name,Vanilla Essence 28ml
+L0055464,missing_sku,filled_from_product_name,Cream Crackers 190g
+L0055612,missing_sku,filled_from_product_name,Nadu Rice (loose)
+L0055634,missing_sku,filled_from_product_name,Potato (loose)
+L0055638,missing_sku,filled_from_product_name,Matches Box
+L0055893,missing_sku,filled_from_product_name,Peanut Butter 340g
+L0057309,missing_sku,filled_from_product_name,Roasted Peanuts 50g
+L0057538,missing_sku,filled_from_product_name,Instant Noodles 70g
+L0058734,missing_sku,filled_from_product_name,Cream Crackers 190g
+L0059786,missing_sku,filled_from_product_name,Red Onion (loose)
+L0060319,missing_sku,filled_from_product_name,Kimbula Bun
+L0060577,missing_sku,filled_from_product_name,Instant Noodles 70g
+L0061623,missing_sku,filled_from_product_name,Bread Loaf 450g
+L0062018,missing_sku,filled_from_product_name,Chickpeas (loose)
+L0062173,missing_sku,filled_from_product_name,Tomato (loose)
+L0062410,missing_sku,filled_from_product_name,Tomato (loose)
+L0062679,missing_sku,filled_from_product_name,Dried Peas (loose)
+L0063772,missing_sku,filled_from_product_name,Plain Bun
+L0063924,missing_sku,filled_from_product_name,Dishwash Liquid 500ml
+L0064823,missing_sku,filled_from_product_name,Fish Bun
+L0065371,missing_sku,filled_from_product_name,Roasted Peanuts 50g
+L0065662,missing_sku,filled_from_product_name,Samba Rice (loose)
+L0065787,missing_sku,filled_from_product_name,White Sugar (loose)
+L0065841,missing_sku,filled_from_product_name,Instant Noodles 70g
+L0065842,missing_sku,filled_from_product_name,Potato (loose)
+L0067894,missing_sku,filled_from_product_name,Dried Peas (loose)
+L0071118,missing_sku,filled_from_product_name,Chocolate Biscuit 100g
+L0071469,missing_sku,filled_from_product_name,Shampoo Sachet 10ml
+L0071739,missing_sku,filled_from_product_name,Instant Noodles 70g
+L0071932,missing_sku,filled_from_product_name,Bottled Water 1L
+L0072780,missing_sku,filled_from_product_name,White Sugar (loose)
+L0073624,missing_sku,filled_from_product_name,Bottled Water 1L
+L0073650,missing_sku,filled_from_product_name,Rice Flour 1kg
+L0074114,missing_sku,filled_from_product_name,Milk Powder 400g
+L0074567,missing_sku,filled_from_product_name,White Sugar (loose)
+L0074702,missing_sku,filled_from_product_name,Instant Noodles 70g
+L0074718,missing_sku,filled_from_product_name,Toilet Paper Roll
+L0076800,missing_sku,filled_from_product_name,Turmeric Powder 50g
+L0077020,missing_sku,filled_from_product_name,Ginger (loose)
+L0077037,missing_sku,filled_from_product_name,Banana Kolikuttu (loose)
+L0078001,missing_sku,filled_from_product_name,Table Salt 1kg
+L0079048,missing_sku,filled_from_product_name,Bread Loaf 450g
+L0079392,missing_sku,filled_from_product_name,Bottled Water 1L
+L0079421,missing_sku,filled_from_product_name,Banana Ambul (loose)
+L0079605,missing_sku,filled_from_product_name,Cola 500ml
+L0080355,missing_sku,filled_from_product_name,Yoghurt Cup 80g
+L0080544,missing_sku,filled_from_product_name,Red Raw Rice (loose)
+L0080687,missing_sku,filled_from_product_name,Chocolate Bar 30g
+L0080688,missing_sku,filled_from_product_name,Marie Biscuits 200g
+L0082412,missing_sku,filled_from_product_name,Bottled Water 1L
+L0083491,missing_sku,filled_from_product_name,White Sugar (loose)
+L0083701,missing_sku,filled_from_product_name,Red Raw Rice (loose)
+L0084430,missing_sku,filled_from_product_name,Cola 500ml
+L0084886,missing_sku,filled_from_product_name,Pumpkin (loose)
+L0085375,missing_sku,filled_from_product_name,Cowpea (loose)
+L0085773,missing_sku,filled_from_product_name,Bottled Water 500ml
+L0086086,missing_sku,filled_from_product_name,Instant Noodles 70g
+L0087125,missing_sku,filled_from_product_name,Big Onion (loose)
+L0088659,missing_sku,filled_from_product_name,Mixture Snack 100g
+L0090564,missing_sku,filled_from_product_name,Bread Loaf 450g
+L0091620,missing_sku,filled_from_product_name,Big Onion (loose)
+L0092312,missing_sku,filled_from_product_name,Coconut Milk Powder 50g
+L0093778,missing_sku,filled_from_product_name,Roasted Curry Powder 100g
+L0094339,missing_sku,filled_from_product_name,Banana Kolikuttu (loose)
+L0094563,missing_sku,filled_from_product_name,Soya Sauce 275ml
+L0095668,missing_sku,filled_from_product_name,Eggs (each)
+L0096242,missing_sku,filled_from_product_name,White Sugar (loose)
+L0096825,missing_sku,filled_from_product_name,Roasted Curry Powder 100g
+L0097321,missing_sku,filled_from_product_name,Red Onion (loose)
+L0098584,missing_sku,filled_from_product_name,Lemon Soda 1L
+L0099561,missing_sku,filled_from_product_name,Fresh Milk 1L
+L0100813,missing_sku,filled_from_product_name,Milk Powder 1kg
+L0101147,missing_sku,filled_from_product_name,Malt Drink Powder 400g
+L0101887,missing_sku,filled_from_product_name,Tamarind 100g
+L0101992,missing_sku,filled_from_product_name,Bottled Water 1L
+L0103269,missing_sku,filled_from_product_name,Chocolate Bar 30g
+L0104705,missing_sku,filled_from_product_name,Samba Rice (loose)
+L0105043,missing_sku,filled_from_product_name,Cheese Crackers 80g
+L0106188,missing_sku,filled_from_product_name,Cola 1.5L
+L0106236,missing_sku,filled_from_product_name,Big Onion (loose)
+L0106555,missing_sku,filled_from_product_name,Fish Bun
+L0107541,missing_sku,filled_from_product_name,Eggs (each)
+L0107552,missing_sku,filled_from_product_name,Cream Crackers 190g
+L0109510,missing_sku,filled_from_product_name,Red Raw Rice (loose)
+L0111688,missing_sku,filled_from_product_name,Cola 500ml
+L0111923,missing_sku,filled_from_product_name,Shampoo Sachet 10ml
+L0111963,missing_sku,filled_from_product_name,Kimbula Bun
+L0112504,missing_sku,filled_from_product_name,Cake Slice
+L0113356,missing_sku,filled_from_product_name,Banana Ambul (loose)
+L0114436,missing_sku,filled_from_product_name,Eggs (each)
+L0114752,missing_sku,filled_from_product_name,Big Onion (loose)
+L0115540,missing_sku,filled_from_product_name,Orange Cordial 700ml
+L0115734,missing_sku,filled_from_product_name,Yoghurt Cup 80g
+L0116990,missing_sku,filled_from_product_name,Garlic (loose)
+L0117023,missing_sku,filled_from_product_name,Marie Biscuits 200g
+L0117057,missing_sku,filled_from_product_name,Jam Sandwich Biscuits 100g
+L0117223,missing_sku,filled_from_product_name,Eggs (each)
+L0117375,missing_sku,filled_from_product_name,Potato Chips 50g
+L0118646,missing_sku,filled_from_product_name,Wheat Flour 1kg
+L0119284,missing_sku,filled_from_product_name,Mixture Snack 100g
+L0119899,missing_sku,filled_from_product_name,White Sugar (loose)
+L0120084,missing_sku,filled_from_product_name,Shampoo Sachet 10ml
+L0120178,missing_sku,filled_from_product_name,Kithul Treacle 375ml
+L0120973,missing_sku,filled_from_product_name,Brinjal (loose)
+L0121050,missing_sku,filled_from_product_name,Cream Crackers 190g
+L0121348,missing_sku,filled_from_product_name,Nadu Rice (loose)
+L0123033,missing_sku,filled_from_product_name,Coconut
+L0123179,missing_sku,filled_from_product_name,Coconut Oil 1L
+L0124070,missing_sku,filled_from_product_name,White Sugar (loose)
+L0125925,missing_sku,filled_from_product_name,Red Onion (loose)
+L0125942,missing_sku,filled_from_product_name,Potato Chips 50g
+L0126206,missing_sku,filled_from_product_name,Brown Sugar (loose)
+L0126548,missing_sku,filled_from_product_name,Eggs (each)
+L0126924,missing_sku,filled_from_product_name,Banana Ambul (loose)
+L0127424,missing_sku,filled_from_product_name,Wafer Rolls 50g
+L0127756,missing_sku,filled_from_product_name,Bottled Water 500ml
+L0128396,missing_sku,filled_from_product_name,Chocolate Biscuit 100g
+L0129333,missing_sku,filled_from_product_name,Milk Powder 200g
+L0129855,missing_sku,filled_from_product_name,Potato (loose)
+L0131404,missing_sku,filled_from_product_name,Green Chilli (loose)
+L0132597,missing_sku,filled_from_product_name,Potato (loose)
+L0133368,missing_sku,filled_from_product_name,Red Onion (loose)
+L0133702,missing_sku,filled_from_product_name,Tomato (loose)
+L0133866,missing_sku,filled_from_product_name,Wheat Flour 1kg
+L0133998,missing_sku,filled_from_product_name,Milk Powder 200g
+L0134065,missing_sku,filled_from_product_name,Dried Peas (loose)
+L0135625,missing_sku,filled_from_product_name,Family Biscuit Pack 400g
+L0136187,missing_sku,filled_from_product_name,Roast Paan 250g
+L0136836,missing_sku,filled_from_product_name,Ginger Beer 400ml
+L0137148,missing_sku,filled_from_product_name,Big Onion (loose)
+L0137314,missing_sku,filled_from_product_name,Roasted Curry Powder 100g
+L0137480,missing_sku,filled_from_product_name,Corn Flour 250g
+L0139383,missing_sku,filled_from_product_name,Plain Bun
+L0139660,missing_sku,filled_from_product_name,Curd Pot 400ml
+L0140111,missing_sku,filled_from_product_name,Soya Meat 90g
+L0140437,missing_sku,filled_from_product_name,Marie Biscuits 200g
+L0141152,missing_sku,filled_from_product_name,Canned Mackerel 425g
+L0141929,missing_sku,filled_from_product_name,Shampoo Sachet 10ml
+L0142312,missing_sku,filled_from_product_name,Canned Mackerel 425g
+L0143322,missing_sku,filled_from_product_name,Cream Crackers 190g
+L0144083,missing_sku,filled_from_product_name,Chilli Powder 100g
+L0144662,missing_sku,filled_from_product_name,Bread Loaf 450g
+L0145657,missing_sku,filled_from_product_name,Carrot (loose)
+L0146014,missing_sku,filled_from_product_name,Toothbrush
+L0146774,missing_sku,filled_from_product_name,Wheat Flour 1kg
+L0150341,missing_sku,filled_from_product_name,Big Onion (loose)
+L0150673,missing_sku,filled_from_product_name,Samba Rice (loose)
+L0152191,missing_sku,filled_from_product_name,Red Onion (loose)
+L0152261,missing_sku,filled_from_product_name,Raw Peanuts (loose)
+L0153936,duplicate_line,removed,INV000014 TB-0003
+L0154188,duplicate_line,removed,INV000164 VF-0017
+L0154176,duplicate_line,removed,INV000224 VF-0003
+L0154447,duplicate_line,removed,INV000357 BK-0006
+L0153867,duplicate_line,removed,INV000424 CP-0008
+L0154111,duplicate_line,removed,INV000496 SW-0001
+L0154406,duplicate_line,removed,INV000532 BK-0002
+L0153962,duplicate_line,removed,INV000568 OS-0016
+L0154327,duplicate_line,removed,INV000650 SW-0001
+L0154351,duplicate_line,removed,INV000689 BS-0004
+L0154094,duplicate_line,removed,INV000770 TB-0005
+L0154360,duplicate_line,removed,INV000882 PD-0001
+L0153992,duplicate_line,removed,INV000893 SW-0005
+L0154352,duplicate_line,removed,INV001011 OS-0019
+L0154152,duplicate_line,removed,INV001028 OS-0005
+L0154185,duplicate_line,removed,INV001132 VF-0001
+L0153904,duplicate_line,removed,INV001159 VF-0017
+L0153912,duplicate_line,removed,INV001217 BS-0001
+L0154443,duplicate_line,removed,INV001298 DE-0003
+L0154314,duplicate_line,removed,INV001314 BS-0006
+L0153932,duplicate_line,removed,INV001317 VF-0009
+L0154289,duplicate_line,removed,INV001517 BK-0002
+L0154465,duplicate_line,removed,INV001594 VF-0006
+L0154207,duplicate_line,removed,INV001894 BK-0001
+L0153914,duplicate_line,removed,INV001934 FB-0001
+L0154274,duplicate_line,removed,INV002048 BK-0002
+L0154143,duplicate_line,removed,INV002111 HH-0003
+L0154035,duplicate_line,removed,INV002127 VF-0019
+L0154249,duplicate_line,removed,INV002268 BK-0003
+L0154466,duplicate_line,removed,INV002343 BK-0007
+L0154459,duplicate_line,removed,INV002343 RG-0001
+L0154106,duplicate_line,removed,INV002408 HH-0012
+L0154070,duplicate_line,removed,INV002424 VF-0016
+L0154198,duplicate_line,removed,INV002441 VF-0012
+L0154450,duplicate_line,removed,INV002486 OS-0004
+L0154011,duplicate_line,removed,INV002505 CP-0015
+L0154107,duplicate_line,removed,INV002703 VF-0007
+L0153927,duplicate_line,removed,INV002734 VF-0019
+L0154039,duplicate_line,removed,INV002750 FB-0001
+L0153975,duplicate_line,removed,INV002845 DE-0001
+L0154256,duplicate_line,removed,INV002975 BK-0007
+L0153955,duplicate_line,removed,INV003084 BS-0012
+L0154237,duplicate_line,removed,INV003186 BK-0002
+L0154016,duplicate_line,removed,INV003204 PD-0002
+L0154284,duplicate_line,removed,INV003237 RG-0002
+L0154206,duplicate_line,removed,INV003368 SW-0001
+L0154391,duplicate_line,removed,INV003400 BK-0003
+L0154253,duplicate_line,removed,INV003419 VF-0021
+L0154092,duplicate_line,removed,INV003518 VF-0003
+L0154389,duplicate_line,removed,INV003648 CP-0009
+L0153890,duplicate_line,removed,INV003976 RG-0006
+L0154260,duplicate_line,removed,INV004010 FB-0003
+L0154018,duplicate_line,removed,INV004013 DE-0005
+L0153960,duplicate_line,removed,INV004060 VF-0019
+L0154258,duplicate_line,removed,INV004200 CP-0006
+L0154124,duplicate_line,removed,INV004220 SW-0001
+L0154291,duplicate_line,removed,INV004285 RG-0001
+L0154381,duplicate_line,removed,INV004587 BS-0009
+L0153967,duplicate_line,removed,INV004652 HH-0012
+L0154245,duplicate_line,removed,INV004709 BS-0012
+L0154263,duplicate_line,removed,INV004756 BK-0004
+L0154090,duplicate_line,removed,INV004766 BS-0001
+L0154038,duplicate_line,removed,INV004866 BK-0007
+L0154184,duplicate_line,removed,INV004913 VF-0020
+L0154128,duplicate_line,removed,INV005217 BK-0004
+L0154424,duplicate_line,removed,INV005241 CP-0010
+L0154103,duplicate_line,removed,INV005273 PD-0006
+L0153985,duplicate_line,removed,INV005330 TB-0006
+L0154370,duplicate_line,removed,INV005356 HH-0012
+L0154412,duplicate_line,removed,INV005841 VF-0008
+L0154277,duplicate_line,removed,INV005918 BS-0006
+L0154302,duplicate_line,removed,INV005960 DE-0001
+L0153942,duplicate_line,removed,INV006068 BK-0001
+L0153925,duplicate_line,removed,INV006184 RG-0001
+L0153913,duplicate_line,removed,INV006281 BS-0007
+L0154115,duplicate_line,removed,INV006344 TB-0006
+L0154369,duplicate_line,removed,INV006393 BS-0004
+L0154418,duplicate_line,removed,INV006488 TB-0011
+L0154299,duplicate_line,removed,INV006500 BK-0005
+L0153903,duplicate_line,removed,INV006775 VF-0015
+L0154303,duplicate_line,removed,INV006920 BS-0004
+L0153974,duplicate_line,removed,INV007054 VF-0011
+L0154160,duplicate_line,removed,INV007377 CP-0006
+L0154144,duplicate_line,removed,INV007604 BS-0001
+L0153988,duplicate_line,removed,INV007635 BS-0002
+L0153921,duplicate_line,removed,INV007868 TB-0002
+L0154000,duplicate_line,removed,INV007882 VF-0019
+L0153888,duplicate_line,removed,INV007938 RG-0002
+L0154421,duplicate_line,removed,INV007967 VF-0019
+L0154354,duplicate_line,removed,INV007989 BK-0001
+L0154304,duplicate_line,removed,INV007999 HH-0001
+L0153898,duplicate_line,removed,INV008127 VF-0007
+L0154252,duplicate_line,removed,INV008244 RG-0001
+L0153866,duplicate_line,removed,INV008251 BS-0007
+L0154118,duplicate_line,removed,INV008529 VF-0003
+L0154131,duplicate_line,removed,INV008644 HH-0006
+L0154331,duplicate_line,removed,INV008696 TB-0010
+L0154273,duplicate_line,removed,INV008918 VF-0019
+L0153981,duplicate_line,removed,INV008934 RG-0002
+L0154083,duplicate_line,removed,INV009029 HH-0012
+L0154130,duplicate_line,removed,INV009038 VF-0003
+L0154027,duplicate_line,removed,INV009068 VF-0016
+L0154332,duplicate_line,removed,INV009109 BS-0006
+L0154204,duplicate_line,removed,INV009185 RG-0002
+L0154361,duplicate_line,removed,INV009262 VF-0001
+L0154235,duplicate_line,removed,INV009300 BK-0005
+L0154178,duplicate_line,removed,INV009349 BK-0007
+L0154227,duplicate_line,removed,INV009407 VF-0019
+L0153869,duplicate_line,removed,INV009489 CP-0003
+L0154242,duplicate_line,removed,INV009590 SW-0005
+L0154019,duplicate_line,removed,INV009726 TB-0006
+L0154030,duplicate_line,removed,INV009919 OS-0009
+L0154203,duplicate_line,removed,INV010118 BS-0004
+L0154078,duplicate_line,removed,INV010124 BS-0001
+L0154339,duplicate_line,removed,INV010179 DE-0001
+L0153923,duplicate_line,removed,INV010228 CP-0004
+L0154347,duplicate_line,removed,INV010271 DE-0001
+L0153990,duplicate_line,removed,INV010320 CP-0011
+L0154345,duplicate_line,removed,INV010349 HH-0012
+L0153875,duplicate_line,removed,INV010771 BK-0004
+L0154464,duplicate_line,removed,INV010785 RG-0002
+L0154452,duplicate_line,removed,INV010794 OS-0009
+L0154456,duplicate_line,removed,INV010799 BS-0009
+L0154422,duplicate_line,removed,INV010989 BK-0001
+L0153920,duplicate_line,removed,INV011100 HH-0009
+L0153889,duplicate_line,removed,INV011145 VF-0003
+L0154377,duplicate_line,removed,INV011492 RG-0003
+L0154223,duplicate_line,removed,INV011556 BS-0007
+L0154232,duplicate_line,removed,INV011583 CP-0009
+L0153876,duplicate_line,removed,INV011589 VF-0005
+L0154164,duplicate_line,removed,INV011688 BS-0003
+L0154423,duplicate_line,removed,INV011691 VF-0001
+L0153884,duplicate_line,removed,INV011823 VF-0003
+L0154066,duplicate_line,removed,INV011908 CP-0011
+L0154073,duplicate_line,removed,INV011996 TB-0002
+L0154159,duplicate_line,removed,INV012559 BK-0007
+L0154294,duplicate_line,removed,INV012674 FB-0008
+L0154231,duplicate_line,removed,INV012829 BS-0007
+L0154431,duplicate_line,removed,INV012888 BK-0001
+L0154467,duplicate_line,removed,INV012925 VF-0007
+L0154240,duplicate_line,removed,INV013103 VF-0019
+L0153944,duplicate_line,removed,INV013130 TB-0005
+L0154010,duplicate_line,removed,INV013218 VF-0003
+L0153979,duplicate_line,removed,INV013230 DE-0010
+L0154098,duplicate_line,removed,INV013325 HH-0012
+L0154455,duplicate_line,removed,INV013419 DE-0004
+L0153919,duplicate_line,removed,INV013551 RG-0003
+L0154129,duplicate_line,removed,INV013672 OS-0014
+L0154336,duplicate_line,removed,INV013677 OS-0005
+L0154046,duplicate_line,removed,INV013696 BS-0001
+L0154468,duplicate_line,removed,INV013851 DE-0003
+L0153961,duplicate_line,removed,INV013856 DE-0010
+L0153861,duplicate_line,removed,INV013958 BK-0002
+L0154395,duplicate_line,removed,INV014008 BS-0003
+L0154006,duplicate_line,removed,INV014029 PD-0006
+L0154430,duplicate_line,removed,INV014059 PD-0007
+L0153986,duplicate_line,removed,INV014436 DE-0003
+L0153929,duplicate_line,removed,INV014442 VF-0003
+L0154442,duplicate_line,removed,INV014654 TB-0009
+L0154278,duplicate_line,removed,INV014705 DE-0005
+L0154329,duplicate_line,removed,INV014949 CP-0007
+L0153997,duplicate_line,removed,INV014960 BK-0001
+L0154362,duplicate_line,removed,INV015037 RG-0008
+L0154411,duplicate_line,removed,INV015047 FB-0001
+L0154169,duplicate_line,removed,INV015141 DE-0001
+L0154075,duplicate_line,removed,INV015288 DE-0002
+L0154292,duplicate_line,removed,INV015556 BS-0002
+L0154348,duplicate_line,removed,INV015626 VF-0003
+L0154174,duplicate_line,removed,INV015637 PD-0001
+L0154165,duplicate_line,removed,INV015702 VF-0008
+L0154312,duplicate_line,removed,INV015777 PD-0006
+L0154058,duplicate_line,removed,INV015793 TB-0010
+L0154341,duplicate_line,removed,INV015851 RG-0002
+L0154154,duplicate_line,removed,INV016161 BK-0001
+L0154186,duplicate_line,removed,INV016199 VF-0003
+L0154047,duplicate_line,removed,INV016199 CP-0008
+L0153865,duplicate_line,removed,INV016259 VF-0001
+L0154387,duplicate_line,removed,INV016307 FB-0002
+L0154088,duplicate_line,removed,INV016348 VF-0014
+L0154441,duplicate_line,removed,INV016354 HH-0012
+L0154085,duplicate_line,removed,INV016370 RG-0002
+L0154197,duplicate_line,removed,INV016458 OS-0006
+L0153885,duplicate_line,removed,INV016501 BS-0010
+L0153871,duplicate_line,removed,INV016541 BK-0004
+L0153995,duplicate_line,removed,INV016670 HH-0012
+L0154163,duplicate_line,removed,INV016703 CP-0012
+L0154137,duplicate_line,removed,INV016713 VF-0017
+L0153922,duplicate_line,removed,INV016722 SW-0001
+L0153987,duplicate_line,removed,INV016749 RG-0002
+L0153951,duplicate_line,removed,INV016801 VF-0002
+L0154228,duplicate_line,removed,INV016851 TB-0001
+L0154359,duplicate_line,removed,INV017020 OS-0007
+L0154403,duplicate_line,removed,INV017056 HH-0007
+L0154161,duplicate_line,removed,INV017247 HH-0001
+L0153954,duplicate_line,removed,INV017304 DE-0002
+L0154214,duplicate_line,removed,INV017593 VF-0003
+L0154243,duplicate_line,removed,INV017652 VF-0001
+L0154102,duplicate_line,removed,INV017972 VF-0002
+L0154055,duplicate_line,removed,INV018080 OS-0004
+L0154439,duplicate_line,removed,INV018142 BS-0009
+L0153900,duplicate_line,removed,INV018150 RG-0002
+L0154155,duplicate_line,removed,INV018283 VF-0002
+L0154285,duplicate_line,removed,INV018301 DE-0008
+L0154319,duplicate_line,removed,INV018313 HH-0007
+L0154296,duplicate_line,removed,INV018400 PD-0002
+L0154067,duplicate_line,removed,INV018422 OS-0001
+L0154248,duplicate_line,removed,INV018557 HH-0007
+L0154041,duplicate_line,removed,INV018627 BS-0009
+L0153930,duplicate_line,removed,INV018848 RG-0001
+L0153878,duplicate_line,removed,INV018905 VF-0019
+L0154295,duplicate_line,removed,INV018930 CP-0004
+L0154236,duplicate_line,removed,INV018948 SW-0005
+L0154290,duplicate_line,removed,INV019065 VF-0013
+L0154283,duplicate_line,removed,INV019142 FB-0009
+L0154068,duplicate_line,removed,INV019219 VF-0004
+L0154037,duplicate_line,removed,INV019249 RG-0003
+L0154181,duplicate_line,removed,INV019327 HH-0002
+L0154036,duplicate_line,removed,INV019356 SW-0001
+L0154031,duplicate_line,removed,INV019439 BK-0006
+L0154148,duplicate_line,removed,INV019564 RG-0002
+L0153915,duplicate_line,removed,INV019793 PD-0001
+L0154440,duplicate_line,removed,INV019916 TB-0009
+L0154325,duplicate_line,removed,INV020298 BS-0003
+L0154132,duplicate_line,removed,INV020389 CP-0002
+L0154462,duplicate_line,removed,INV020566 VF-0003
+L0154390,duplicate_line,removed,INV020690 TB-0010
+L0154250,duplicate_line,removed,INV020773 CP-0001
+L0154191,duplicate_line,removed,INV020826 TB-0010
+L0154175,duplicate_line,removed,INV021025 VF-0003
+L0154340,duplicate_line,removed,INV021033 PD-0001
+L0154425,duplicate_line,removed,INV021325 RG-0002
+L0154433,duplicate_line,removed,INV021418 SW-0001
+L0153968,duplicate_line,removed,INV021439 PD-0008
+L0154158,duplicate_line,removed,INV021491 BS-0001
+L0153978,duplicate_line,removed,INV021560 VF-0001
+L0154326,duplicate_line,removed,INV021627 VF-0019
+L0154267,duplicate_line,removed,INV021651 SW-0001
+L0154357,duplicate_line,removed,INV021652 BK-0001
+L0154084,duplicate_line,removed,INV021715 TB-0010
+L0154142,duplicate_line,removed,INV021724 HH-0004
+L0154100,duplicate_line,removed,INV021848 BS-0001
+L0154324,duplicate_line,removed,INV021963 PD-0001
+L0154435,duplicate_line,removed,INV022109 RG-0001
+L0153886,duplicate_line,removed,INV022121 HH-0013
+L0154334,duplicate_line,removed,INV022171 VF-0001
+L0154344,duplicate_line,removed,INV022255 BS-0008
+L0154328,duplicate_line,removed,INV022322 FB-0001
+L0154008,duplicate_line,removed,INV022591 OS-0004
+L0153958,duplicate_line,removed,INV022854 VF-0019
+L0154330,duplicate_line,removed,INV023017 VF-0001
+L0154229,duplicate_line,removed,INV023056 RG-0001
+L0154116,duplicate_line,removed,INV023078 DE-0003
+L0153881,duplicate_line,removed,INV023134 CP-0003
+L0154162,duplicate_line,removed,INV023193 DE-0004
+L0154071,duplicate_line,removed,INV023246 VF-0010
+L0154426,duplicate_line,removed,INV023445 RG-0006
+L0154139,duplicate_line,removed,INV023479 FB-0001
+L0154205,duplicate_line,removed,INV023533 BS-0007
+L0154122,duplicate_line,removed,INV023592 TB-0009
+L0153891,duplicate_line,removed,INV023630 BS-0008
+L0154323,duplicate_line,removed,INV023870 BS-0008
+L0153909,duplicate_line,removed,INV023891 PD-0001
+L0154050,duplicate_line,removed,INV023926 OS-0015
+L0154342,duplicate_line,removed,INV023927 VF-0001
+L0154177,duplicate_line,removed,INV024108 FB-0003
+L0154156,duplicate_line,removed,INV024139 VF-0001
+L0154405,duplicate_line,removed,INV024141 RG-0004
+L0154211,duplicate_line,removed,INV024316 DE-0005
+L0154104,duplicate_line,removed,INV024317 VF-0005
+L0154200,duplicate_line,removed,INV024481 VF-0022
+L0153862,duplicate_line,removed,INV024515 CP-0001
+L0154272,duplicate_line,removed,INV024585 BK-0001
+L0154202,duplicate_line,removed,INV024617 DE-0004
+L0154150,duplicate_line,removed,INV024669 BK-0001
+L0154080,duplicate_line,removed,INV024687 HH-0010
+L0154052,duplicate_line,removed,INV024796 OS-0007
+L0154317,duplicate_line,removed,INV024830 FB-0008
+L0154268,duplicate_line,removed,INV024839 VF-0003
+L0154364,duplicate_line,removed,INV025137 BS-0004
+L0153980,duplicate_line,removed,INV025199 HH-0012
+L0153880,duplicate_line,removed,INV025204 TB-0004
+L0154108,duplicate_line,removed,INV025356 VF-0005
+L0154033,duplicate_line,removed,INV025366 BS-0006
+L0153917,duplicate_line,removed,INV025389 RG-0002
+L0154170,duplicate_line,removed,INV025416 TB-0007
+L0154125,duplicate_line,removed,INV025642 BK-0001
+L0154436,duplicate_line,removed,INV025766 HH-0012
+L0154022,duplicate_line,removed,INV025838 OS-0006
+L0154404,duplicate_line,removed,INV025864 BS-0001
+L0154109,duplicate_line,removed,INV025938 RG-0004
+L0153965,duplicate_line,removed,INV026046 PD-0001
+L0154151,duplicate_line,removed,INV026083 CP-0004
+L0153883,duplicate_line,removed,INV026273 VF-0001
+L0154168,duplicate_line,removed,INV026375 BK-0004
+L0154153,duplicate_line,removed,INV026382 TB-0001
+L0153899,duplicate_line,removed,INV026438 SW-0001
+L0154064,duplicate_line,removed,INV026530 VF-0019
+L0153983,duplicate_line,removed,INV026692 BK-0002
+L0154225,duplicate_line,removed,INV026929 BK-0004
+L0153956,duplicate_line,removed,INV026937 DE-0001
+L0154194,duplicate_line,removed,INV026985 BS-0007
+L0154270,duplicate_line,removed,INV027028 SW-0001
+L0154097,duplicate_line,removed,INV027040 VF-0003
+L0154262,duplicate_line,removed,INV027333 BK-0001
+L0154266,duplicate_line,removed,INV027364 BS-0001
+L0154410,duplicate_line,removed,INV027455 BS-0001
+L0153994,duplicate_line,removed,INV027574 VF-0003
+L0154062,duplicate_line,removed,INV027856 OS-0007
+L0154024,duplicate_line,removed,INV027877 DE-0010
+L0154378,duplicate_line,removed,INV027882 VF-0001
+L0154166,duplicate_line,removed,INV028064 BS-0001
+L0154140,duplicate_line,removed,INV028107 BS-0001
+L0153877,duplicate_line,removed,INV028180 SW-0005
+L0154093,duplicate_line,removed,INV028199 BK-0001
+L0154126,duplicate_line,removed,INV028247 FB-0001
+L0154382,duplicate_line,removed,INV028295 DE-0009
+L0153977,duplicate_line,removed,INV028451 DE-0010
+L0154244,duplicate_line,removed,INV028531 RG-0002
+L0154003,duplicate_line,removed,INV028567 HH-0004
+L0154193,duplicate_line,removed,INV028605 TB-0003
+L0154315,duplicate_line,removed,INV028674 VF-0008
+L0153945,duplicate_line,removed,INV028675 CP-0015
+L0154434,duplicate_line,removed,INV028922 RG-0001
+L0154212,duplicate_line,removed,INV028951 VF-0019
+L0154020,duplicate_line,removed,INV029001 BS-0003
+L0154113,duplicate_line,removed,INV029008 CP-0007
+L0153916,duplicate_line,removed,INV029047 VF-0019
+L0154255,duplicate_line,removed,INV029086 RG-0002
+L0153882,duplicate_line,removed,INV029230 RG-0003
+L0154136,duplicate_line,removed,INV029292 FB-0002
+L0154322,duplicate_line,removed,INV029297 BS-0004
+L0154286,duplicate_line,removed,INV029453 VF-0003
+L0153873,duplicate_line,removed,INV029485 SW-0001
+L0154157,duplicate_line,removed,INV029491 DE-0004
+L0154353,duplicate_line,removed,INV029636 VF-0022
+L0154065,duplicate_line,removed,INV029704 BS-0003
+L0154247,duplicate_line,removed,INV029721 VF-0002
+L0154005,duplicate_line,removed,INV029842 VF-0010
+L0153989,duplicate_line,removed,INV030015 RG-0001
+L0154074,duplicate_line,removed,INV030131 VF-0019
+L0154335,duplicate_line,removed,INV030137 VF-0003
+L0154393,duplicate_line,removed,INV030259 RG-0002
+L0153943,duplicate_line,removed,INV030621 RG-0007
+L0153872,duplicate_line,removed,INV030789 BK-0001
+L0154042,duplicate_line,removed,INV030791 DE-0010
+L0154230,duplicate_line,removed,INV030833 VF-0001
+L0154201,duplicate_line,removed,INV030863 RG-0006
+L0154316,duplicate_line,removed,INV031116 BS-0003
+L0154054,duplicate_line,removed,INV031121 BS-0012
+L0154089,duplicate_line,removed,INV031156 SW-0001
+L0154087,duplicate_line,removed,INV031263 TB-0007
+L0153864,duplicate_line,removed,INV031308 VF-0023
+L0154025,duplicate_line,removed,INV031577 CP-0004
+L0154261,duplicate_line,removed,INV031677 HH-0017
+L0153934,duplicate_line,removed,INV031761 VF-0019
+L0154399,duplicate_line,removed,INV031824 HH-0002
+L0154280,duplicate_line,removed,INV032105 RG-0001
+L0154183,duplicate_line,removed,INV032211 TB-0010
+L0154276,duplicate_line,removed,INV032414 VF-0001
+L0154002,duplicate_line,removed,INV032499 DE-0005
+L0154454,duplicate_line,removed,INV032656 TB-0002
+L0154401,duplicate_line,removed,INV032727 SW-0005
+L0154297,duplicate_line,removed,INV032821 HH-0010
+L0154457,duplicate_line,removed,INV032823 HH-0007
+L0154028,duplicate_line,removed,INV032850 OS-0008
+L0154407,duplicate_line,removed,INV032936 CP-0007
+L0154396,duplicate_line,removed,INV033049 VF-0001
+L0153926,duplicate_line,removed,INV033147 OS-0001
+L0154472,duplicate_line,removed,INV033193 SW-0002
+L0154216,duplicate_line,removed,INV033399 DE-0003
+L0153863,duplicate_line,removed,INV033407 SW-0005
+L0154218,duplicate_line,removed,INV033436 VF-0012
+L0154034,duplicate_line,removed,INV033493 FB-0001
+L0154138,duplicate_line,removed,INV033538 VF-0009
+L0154379,duplicate_line,removed,INV033798 VF-0005
+L0154471,duplicate_line,removed,INV033840 DE-0010
+L0154226,duplicate_line,removed,INV033933 TB-0007
+L0154063,duplicate_line,removed,INV033934 VF-0003
+L0154366,duplicate_line,removed,INV033942 TB-0005
+L0153973,duplicate_line,removed,INV033980 RG-0001
+L0154114,duplicate_line,removed,INV034048 CP-0010
+L0154384,duplicate_line,removed,INV034151 OS-0015
+L0154376,duplicate_line,removed,INV034276 RG-0002
+L0154463,duplicate_line,removed,INV034457 BS-0006
+L0154117,duplicate_line,removed,INV034470 VF-0006
+L0154311,duplicate_line,removed,INV034577 DE-0003
+L0154048,duplicate_line,removed,INV034590 BK-0001
+L0153964,duplicate_line,removed,INV034685 RG-0001
+L0154043,duplicate_line,removed,INV034782 TB-0011
+L0153976,duplicate_line,removed,INV034946 BK-0002
+L0153940,duplicate_line,removed,INV034990 PD-0006
+L0153941,duplicate_line,removed,INV035070 TB-0009
+L0154320,duplicate_line,removed,INV035243 RG-0001
+L0153946,duplicate_line,removed,INV035291 VF-0015
+L0154134,duplicate_line,removed,INV035308 FB-0009
+L0154187,duplicate_line,removed,INV035318 BS-0012
+L0153982,duplicate_line,removed,INV035333 VF-0019
+L0154373,duplicate_line,removed,INV035334 HH-0001
+L0154409,duplicate_line,removed,INV035424 TB-0002
+L0154265,duplicate_line,removed,INV035435 HH-0005
+L0154367,duplicate_line,removed,INV035559 VF-0001
+L0153910,duplicate_line,removed,INV035611 BK-0002
+L0153933,duplicate_line,removed,INV035647 HH-0018
+L0154337,duplicate_line,removed,INV035671 HH-0013
+L0154133,duplicate_line,removed,INV035703 VF-0022
+L0153938,duplicate_line,removed,INV035718 SW-0001
+L0154105,duplicate_line,removed,INV035816 HH-0010
+L0153895,duplicate_line,removed,INV035852 FB-0001
+L0154192,duplicate_line,removed,INV035920 VF-0002
+L0154196,duplicate_line,removed,INV036145 VF-0018
+L0154209,duplicate_line,removed,INV036174 VF-0002
+L0154350,duplicate_line,removed,INV036435 TB-0002
+L0154343,duplicate_line,removed,INV036450 BS-0009
+L0154469,duplicate_line,removed,INV036472 TB-0003
+L0154146,duplicate_line,removed,INV036476 TB-0006
+L0154429,duplicate_line,removed,INV036482 RG-0001
+L0154460,duplicate_line,removed,INV036492 VF-0002
+L0154086,duplicate_line,removed,INV036517 RG-0003
+L0154428,duplicate_line,removed,INV036526 VF-0002
+L0154307,duplicate_line,removed,INV036535 BS-0002
+L0153901,duplicate_line,removed,INV036752 OS-0004
+L0154400,duplicate_line,removed,INV036900 PD-0001
+L0153902,duplicate_line,removed,INV037080 PD-0006
+L0153937,duplicate_line,removed,INV037107 VF-0001
+L0154279,duplicate_line,removed,INV037130 VF-0002
+L0154091,duplicate_line,removed,INV037288 VF-0015
+L0154448,duplicate_line,removed,INV037327 RG-0003
+L0154082,duplicate_line,removed,INV037417 TB-0011
+L0154305,duplicate_line,removed,INV037458 HH-0005
+L0154308,duplicate_line,removed,INV037476 DE-0004
+L0154375,duplicate_line,removed,INV037493 VF-0016
+L0154060,duplicate_line,removed,INV037493 OS-0006
+L0154076,duplicate_line,removed,INV037507 TB-0003
+L0154380,duplicate_line,removed,INV037524 DE-0010
+L0154271,duplicate_line,removed,INV037541 HH-0006
+L0154309,duplicate_line,removed,INV037748 SW-0001
+L0154099,duplicate_line,removed,INV037770 SW-0002
+L0154081,duplicate_line,removed,INV037808 CP-0006
+L0154101,duplicate_line,removed,INV037984 TB-0002
+L0154040,duplicate_line,removed,INV038194 VF-0004
+L0154444,duplicate_line,removed,INV038217 VF-0002
+L0154368,duplicate_line,removed,INV038307 OS-0006
+L0154397,duplicate_line,removed,INV038404 VF-0015
+L0154009,duplicate_line,removed,INV038415 TB-0002
+L0154119,duplicate_line,removed,INV038517 BS-0012
+L0154021,duplicate_line,removed,INV038720 CP-0004
+L0154219,duplicate_line,removed,INV038876 VF-0019
+L0154363,duplicate_line,removed,INV038910 RG-0003
+L0154301,duplicate_line,removed,INV038952 HH-0008
+L0153928,duplicate_line,removed,INV038968 DE-0001
+L0154195,duplicate_line,removed,INV038981 OS-0005
+L0154398,duplicate_line,removed,INV039086 BK-0003
+L0153984,duplicate_line,removed,INV039357 OS-0008
+L0154385,duplicate_line,removed,INV039721 VF-0001
+L0154420,duplicate_line,removed,INV039876 RG-0003
+L0154222,duplicate_line,removed,INV040068 DE-0005
+L0154288,duplicate_line,removed,INV040128 HH-0006
+L0154333,duplicate_line,removed,INV040144 VF-0008
+L0154224,duplicate_line,removed,INV040222 RG-0001
+L0153918,duplicate_line,removed,INV040228 CP-0007
+L0153908,duplicate_line,removed,INV040248 VF-0004
+L0153870,duplicate_line,removed,INV040324 OS-0001
+L0153874,duplicate_line,removed,INV040336 HH-0012
+L0154069,duplicate_line,removed,INV040366 VF-0012
+L0154015,duplicate_line,removed,INV040376 PD-0008
+L0154238,duplicate_line,removed,INV040377 DE-0003
+L0153996,duplicate_line,removed,INV040388 SW-0002
+L0154419,duplicate_line,removed,INV040411 SW-0002
+L0154004,duplicate_line,removed,INV040439 CP-0009
+L0154079,duplicate_line,removed,INV040474 FB-0004
+L0154095,duplicate_line,removed,INV040545 VF-0019
+L0154408,duplicate_line,removed,INV040688 VF-0022
+L0154145,duplicate_line,removed,INV040760 BS-0003
+L0153970,duplicate_line,removed,INV040787 RG-0003
+L0154306,duplicate_line,removed,INV040831 HH-0010
+L0153939,duplicate_line,removed,INV040890 VF-0015
+L0154172,duplicate_line,removed,INV040895 BK-0002
+L0154213,duplicate_line,removed,INV040955 VF-0003
+L0154072,duplicate_line,removed,INV041034 BS-0001
+L0153949,duplicate_line,removed,INV041298 RG-0003
+L0154372,duplicate_line,removed,INV041317 DE-0009
+L0154338,duplicate_line,removed,INV041476 BK-0001
+L0154417,duplicate_line,removed,INV041483 OS-0018
+L0154402,duplicate_line,removed,INV041501 BK-0001
+L0154017,duplicate_line,removed,INV041702 RG-0006
+L0154458,duplicate_line,removed,INV041921 VF-0003
+L0153969,duplicate_line,removed,INV042012 BS-0003
+L0154269,duplicate_line,removed,INV042233 TB-0006
+L0154215,duplicate_line,removed,INV042577 BK-0005
+L0153887,duplicate_line,removed,INV042654 PD-0005
+L0154220,duplicate_line,removed,INV042985 VF-0018
+L0154059,duplicate_line,removed,INV043110 BS-0007
+L0153897,duplicate_line,removed,INV043523 HH-0004
+L0154208,duplicate_line,removed,INV043576 BS-0007
+L0154190,duplicate_line,removed,INV043735 CP-0004
+L0153952,duplicate_line,removed,INV043863 TB-0002
+L0154254,duplicate_line,removed,INV043869 HH-0001
+L0154415,duplicate_line,removed,INV043917 OS-0009
+L0154141,duplicate_line,removed,INV043994 VF-0002
+L0153911,duplicate_line,removed,INV044048 BK-0001
+L0153998,duplicate_line,removed,INV044064 RG-0001
+L0153931,duplicate_line,removed,INV044099 CP-0004
+L0154045,duplicate_line,removed,INV044118 BS-0001
+L0154365,duplicate_line,removed,INV044319 DE-0001
+L0154023,duplicate_line,removed,INV044395 RG-0002
+L0154259,duplicate_line,removed,INV044433 VF-0020
+L0154221,duplicate_line,removed,INV044557 DE-0010
+L0153971,duplicate_line,removed,INV044594 VF-0004
+L0153868,duplicate_line,removed,INV044645 VF-0003
+L0154449,duplicate_line,removed,INV044826 SW-0002
+L0154386,duplicate_line,removed,INV045015 VF-0001
+L0154061,duplicate_line,removed,INV045030 VF-0016
+L0154355,duplicate_line,removed,INV045093 HH-0003
+L0154281,duplicate_line,removed,INV045102 RG-0004
+L0154210,duplicate_line,removed,INV045242 VF-0003
+L0154298,duplicate_line,removed,INV045376 TB-0001
+L0154147,duplicate_line,removed,INV045442 RG-0004
+L0154241,duplicate_line,removed,INV045478 VF-0002
+L0154251,duplicate_line,removed,INV045505 TB-0001
+L0154217,duplicate_line,removed,INV045611 VF-0005
+L0154437,duplicate_line,removed,INV045651 VF-0019
+L0154321,duplicate_line,removed,INV045712 OS-0015
+L0154149,duplicate_line,removed,INV045721 CP-0006
+L0153924,duplicate_line,removed,INV045752 BS-0012
+L0153959,duplicate_line,removed,INV045822 TB-0009
+L0154461,duplicate_line,removed,INV045849 RG-0002
+L0154264,duplicate_line,removed,INV045857 BS-0005
+L0154388,duplicate_line,removed,INV045861 TB-0007
+L0153963,duplicate_line,removed,INV045880 BK-0007
+L0154446,duplicate_line,removed,INV045901 VF-0015
+L0153906,duplicate_line,removed,INV046018 BK-0004
+L0154112,duplicate_line,removed,INV046187 BK-0001
+L0153991,duplicate_line,removed,INV046295 DE-0001
+L0154287,duplicate_line,removed,INV046476 RG-0002
+L0154413,duplicate_line,removed,INV046547 VF-0005
+L0154123,duplicate_line,removed,INV046608 VF-0004
+L0154414,duplicate_line,removed,INV046781 BS-0006
+L0153948,duplicate_line,removed,INV046878 VF-0003
+L0154044,duplicate_line,removed,INV046921 VF-0002
+L0154001,duplicate_line,removed,INV046965 SW-0001
+L0154234,duplicate_line,removed,INV046970 SW-0001
+L0154013,duplicate_line,removed,INV047040 RG-0001
+L0154110,duplicate_line,removed,INV047270 HH-0005
+L0154300,duplicate_line,removed,INV047281 PD-0001
+L0154032,duplicate_line,removed,INV047283 RG-0004
+L0154394,duplicate_line,removed,INV047297 TB-0008
+L0153953,duplicate_line,removed,INV047302 BS-0011
+L0153993,duplicate_line,removed,INV047305 RG-0002
+L0154167,duplicate_line,removed,INV047418 OS-0006
+L0154182,duplicate_line,removed,INV047439 BS-0008
+L0154135,duplicate_line,removed,INV047485 DE-0001
+L0153999,duplicate_line,removed,INV047545 BK-0006
+L0154233,duplicate_line,removed,INV047643 CP-0002
+L0154438,duplicate_line,removed,INV047765 VF-0012
+L0154451,duplicate_line,removed,INV047813 VF-0004
+L0154057,duplicate_line,removed,INV047822 VF-0001
+L0154179,duplicate_line,removed,INV047867 VF-0017
+L0154173,duplicate_line,removed,INV048000 VF-0019
+L0154127,duplicate_line,removed,INV048094 HH-0013
+L0154121,duplicate_line,removed,INV048128 BK-0002
+L0154077,duplicate_line,removed,INV048130 BS-0001
+L0154120,duplicate_line,removed,INV048430 TB-0010
+L0154392,duplicate_line,removed,INV048479 CP-0015
+L0154374,duplicate_line,removed,INV048508 VF-0001
+L0154371,duplicate_line,removed,INV048564 RG-0001
+L0154318,duplicate_line,removed,INV048629 RG-0001
+L0154180,duplicate_line,removed,INV048635 OS-0004
+L0154012,duplicate_line,removed,INV048895 CP-0006
+L0153879,duplicate_line,removed,INV048912 HH-0007
+L0154346,duplicate_line,removed,INV048943 RG-0007
+L0153957,duplicate_line,removed,INV049070 TB-0002
+L0154239,duplicate_line,removed,INV049202 DE-0010
+L0153935,duplicate_line,removed,INV049491 VF-0007
+L0154453,duplicate_line,removed,INV049662 BS-0007
+L0153907,duplicate_line,removed,INV049674 BS-0010
+L0153966,duplicate_line,removed,INV049685 BS-0012
+L0153892,duplicate_line,removed,INV049707 RG-0004
+L0154029,duplicate_line,removed,INV049767 VF-0019
+L0154383,duplicate_line,removed,INV049853 BS-0003
+L0154356,duplicate_line,removed,INV049990 VF-0009
+L0153947,duplicate_line,removed,INV050086 DE-0010
+L0154282,duplicate_line,removed,INV050102 CP-0004
+L0154432,duplicate_line,removed,INV050343 SW-0001
+L0154026,duplicate_line,removed,INV050356 BS-0006
+L0153893,duplicate_line,removed,INV050414 PD-0005
+L0154056,duplicate_line,removed,INV050509 SW-0005
+L0154014,duplicate_line,removed,INV050542 FB-0002
+L0154096,duplicate_line,removed,INV050724 VF-0012
+L0154416,duplicate_line,removed,INV050838 TB-0009
+L0153950,duplicate_line,removed,INV050845 DE-0010
+L0154445,duplicate_line,removed,INV050929 DE-0010
+L0154427,duplicate_line,removed,INV050963 FB-0001
+L0154257,duplicate_line,removed,INV051050 HH-0002
+L0154199,duplicate_line,removed,INV051051 BS-0008
+L0153896,duplicate_line,removed,INV051141 FB-0006
+L0154470,duplicate_line,removed,INV051157 PD-0001
+L0154275,duplicate_line,removed,INV051201 HH-0002
+L0154358,duplicate_line,removed,INV051231 FB-0003
+L0154349,duplicate_line,removed,INV051391 RG-0004
+L0154007,duplicate_line,removed,INV051507 VF-0015
+L0154313,duplicate_line,removed,INV051525 FB-0001
+L0154310,duplicate_line,removed,INV051627 DE-0010
+L0154189,duplicate_line,removed,INV051716 RG-0001
+L0154053,duplicate_line,removed,INV051728 DE-0007
+L0153972,duplicate_line,removed,INV051772 BS-0001
+L0154293,duplicate_line,removed,INV051789 DE-0010
+L0154246,duplicate_line,removed,INV051859 DE-0010
+L0153905,duplicate_line,removed,INV051884 PD-0002
+L0154171,duplicate_line,removed,INV052078 OS-0004
+L0154051,duplicate_line,removed,INV052090 CP-0003
+L0153894,duplicate_line,removed,INV052266 BK-0004
+L0154049,duplicate_line,removed,INV052401 PD-0006
+L0000134,missing_unit_price,filled_from_price_history,600.0
+L0000326,missing_unit_price,filled_from_price_history,320.0
+L0001246,missing_unit_price,filled_from_price_history,160.0
+L0002044,missing_unit_price,filled_from_price_history,310.0
+L0002392,missing_unit_price,filled_from_price_history,115.0
+L0002767,missing_unit_price,filled_from_price_history,255.0
+L0002791,missing_unit_price,filled_from_price_history,320.0
+L0003148,missing_unit_price,filled_from_price_history,150.0
+L0004018,missing_unit_price,filled_from_price_history,150.0
+L0004065,missing_unit_price,filled_from_price_history,190.0
+L0004456,missing_unit_price,filled_from_price_history,220.0
+L0004802,missing_unit_price,filled_from_price_history,250.0
+L0005374,missing_unit_price,filled_from_price_history,120.0
+L0005680,missing_unit_price,filled_from_price_history,40.0
+L0005810,missing_unit_price,filled_from_price_history,450.0
+L0006115,missing_unit_price,filled_from_price_history,45.0
+L0006607,missing_unit_price,filled_from_price_history,320.0
+L0006702,missing_unit_price,filled_from_price_history,310.0
+L0006964,missing_unit_price,filled_from_price_history,160.0
+L0007172,missing_unit_price,filled_from_price_history,190.0
+L0007588,missing_unit_price,filled_from_price_history,230.0
+L0007748,missing_unit_price,filled_from_price_history,160.0
+L0007817,missing_unit_price,filled_from_price_history,600.0
+L0008057,missing_unit_price,filled_from_price_history,130.0
+L0008179,missing_unit_price,filled_from_price_history,245.0
+L0008263,missing_unit_price,filled_from_price_history,140.0
+L0008635,missing_unit_price,filled_from_price_history,850.0
+L0009083,missing_unit_price,filled_from_price_history,220.0
+L0009593,missing_unit_price,filled_from_price_history,160.0
+L0009660,missing_unit_price,filled_from_price_history,310.0
+L0009907,missing_unit_price,filled_from_price_history,220.0
+L0010392,missing_unit_price,filled_from_price_history,90.0
+L0010853,missing_unit_price,filled_from_price_history,150.0
+L0011535,missing_unit_price,filled_from_price_history,230.0
+L0011659,missing_unit_price,filled_from_price_history,960.0
+L0011861,missing_unit_price,filled_from_price_history,400.0
+L0011997,missing_unit_price,filled_from_price_history,190.0
+L0012146,missing_unit_price,filled_from_price_history,410.0
+L0012375,missing_unit_price,filled_from_price_history,595.0
+L0012868,missing_unit_price,filled_from_price_history,310.0
+L0014650,missing_unit_price,filled_from_price_history,140.0
+L0014858,missing_unit_price,filled_from_price_history,70.0
+L0015022,missing_unit_price,filled_from_price_history,160.0
+L0015670,missing_unit_price,filled_from_price_history,540.0
+L0015765,missing_unit_price,filled_from_price_history,500.0
+L0015789,missing_unit_price,filled_from_price_history,160.0
+L0016576,missing_unit_price,filled_from_price_history,265.0
+L0016667,missing_unit_price,filled_from_price_history,150.0
+L0016915,missing_unit_price,filled_from_price_history,120.0
+L0017315,missing_unit_price,filled_from_price_history,230.0
+L0018415,missing_unit_price,filled_from_price_history,290.0
+L0019393,missing_unit_price,filled_from_price_history,270.0
+L0020510,missing_unit_price,filled_from_price_history,410.0
+L0020670,missing_unit_price,filled_from_price_history,310.0
+L0021149,missing_unit_price,filled_from_price_history,230.0
+L0021535,missing_unit_price,filled_from_price_history,220.0
+L0021786,missing_unit_price,filled_from_price_history,305.0
+L0021945,missing_unit_price,filled_from_price_history,330.0
+L0022500,missing_unit_price,filled_from_price_history,355.0
+L0023096,missing_unit_price,filled_from_price_history,235.0
+L0024046,missing_unit_price,filled_from_price_history,1180.0
+L0024228,missing_unit_price,filled_from_price_history,190.0
+L0024309,missing_unit_price,filled_from_price_history,175.0
+L0024930,missing_unit_price,filled_from_price_history,295.0
+L0025476,missing_unit_price,filled_from_price_history,40.0
+L0025757,missing_unit_price,filled_from_price_history,160.0
+L0025776,missing_unit_price,filled_from_price_history,310.0
+L0026007,missing_unit_price,filled_from_price_history,235.0
+L0026748,missing_unit_price,filled_from_price_history,245.0
+L0026791,missing_unit_price,filled_from_price_history,255.0
+L0026804,missing_unit_price,filled_from_price_history,160.0
+L0027721,missing_unit_price,filled_from_price_history,320.0
+L0027849,missing_unit_price,filled_from_price_history,230.0
+L0027938,missing_unit_price,filled_from_price_history,180.0
+L0028098,missing_unit_price,filled_from_price_history,16.0
+L0028314,missing_unit_price,filled_from_price_history,160.0
+L0028393,missing_unit_price,filled_from_price_history,320.0
+L0028880,missing_unit_price,filled_from_price_history,115.0
+L0029129,missing_unit_price,filled_from_price_history,490.0
+L0029296,missing_unit_price,filled_from_price_history,245.0
+L0029722,missing_unit_price,filled_from_price_history,255.0
+L0029838,missing_unit_price,filled_from_price_history,230.0
+L0030326,missing_unit_price,filled_from_price_history,190.0
+L0030426,missing_unit_price,filled_from_price_history,340.0
+L0030484,missing_unit_price,filled_from_price_history,305.0
+L0031397,missing_unit_price,filled_from_price_history,330.0
+L0031703,missing_unit_price,filled_from_price_history,220.0
+L0032013,missing_unit_price,filled_from_price_history,45.0
+L0032632,missing_unit_price,filled_from_price_history,2850.0
+L0032775,missing_unit_price,filled_from_price_history,200.0
+L0033922,missing_unit_price,filled_from_price_history,110.0
+L0033942,missing_unit_price,filled_from_price_history,155.0
+L0033978,missing_unit_price,filled_from_price_history,315.0
+L0034200,missing_unit_price,filled_from_price_history,740.0
+L0034745,missing_unit_price,filled_from_price_history,160.0
+L0034878,missing_unit_price,filled_from_price_history,200.0
+L0035480,missing_unit_price,filled_from_price_history,18.0
+L0037585,missing_unit_price,filled_from_price_history,130.0
+L0037801,missing_unit_price,filled_from_price_history,255.0
+L0037856,missing_unit_price,filled_from_price_history,305.0
+L0038183,missing_unit_price,filled_from_price_history,230.0
+L0038266,missing_unit_price,filled_from_price_history,120.0
+L0038643,missing_unit_price,filled_from_price_history,90.0
+L0038942,missing_unit_price,filled_from_price_history,255.0
+L0039191,missing_unit_price,filled_from_price_history,230.0
+L0039637,missing_unit_price,filled_from_price_history,200.0
+L0040282,missing_unit_price,filled_from_price_history,140.0
+L0040989,missing_unit_price,filled_from_price_history,90.0
+L0041141,missing_unit_price,filled_from_price_history,450.0
+L0041719,missing_unit_price,filled_from_price_history,110.0
+L0041984,missing_unit_price,filled_from_price_history,16.0
+L0042977,missing_unit_price,filled_from_price_history,85.0
+L0043047,missing_unit_price,filled_from_price_history,320.0
+L0043594,missing_unit_price,filled_from_price_history,160.0
+L0044555,missing_unit_price,filled_from_price_history,160.0
+L0045016,missing_unit_price,filled_from_price_history,480.0
+L0045036,missing_unit_price,filled_from_price_history,19.0
+L0045323,missing_unit_price,filled_from_price_history,440.0
+L0046253,missing_unit_price,filled_from_price_history,225.0
+L0046271,missing_unit_price,filled_from_price_history,740.0
+L0046274,missing_unit_price,filled_from_price_history,525.0
+L0046580,missing_unit_price,filled_from_price_history,120.0
+L0046624,missing_unit_price,filled_from_price_history,305.0
+L0046878,missing_unit_price,filled_from_price_history,440.0
+L0047599,missing_unit_price,filled_from_price_history,345.0
+L0047669,missing_unit_price,filled_from_price_history,750.0
+L0047704,missing_unit_price,filled_from_price_history,280.0
+L0048026,missing_unit_price,filled_from_price_history,19.0
+L0048313,missing_unit_price,filled_from_price_history,16.0
+L0048355,missing_unit_price,filled_from_price_history,160.0
+L0048544,missing_unit_price,filled_from_price_history,320.0
+L0048664,missing_unit_price,filled_from_price_history,45.0
+L0048912,missing_unit_price,filled_from_price_history,340.0
+L0049162,missing_unit_price,filled_from_price_history,150.0
+L0049611,missing_unit_price,filled_from_price_history,90.0
+L0049718,missing_unit_price,filled_from_price_history,120.0
+L0049724,missing_unit_price,filled_from_price_history,255.0
+L0051725,missing_unit_price,filled_from_price_history,45.0
+L0051847,missing_unit_price,filled_from_price_history,190.0
+L0052128,missing_unit_price,filled_from_price_history,1230.0
+L0053540,missing_unit_price,filled_from_price_history,610.0
+L0053692,missing_unit_price,filled_from_price_history,1230.0
+L0054691,missing_unit_price,filled_from_price_history,45.0
+L0054785,missing_unit_price,filled_from_price_history,90.0
+L0054909,missing_unit_price,filled_from_price_history,225.0
+L0055123,missing_unit_price,filled_from_price_history,120.0
+L0055237,missing_unit_price,filled_from_price_history,750.0
+L0055411,missing_unit_price,filled_from_price_history,155.0
+L0055829,missing_unit_price,filled_from_price_history,320.0
+L0056218,missing_unit_price,filled_from_price_history,320.0
+L0056331,missing_unit_price,filled_from_price_history,1040.0
+L0056924,missing_unit_price,filled_from_price_history,255.0
+L0057601,missing_unit_price,filled_from_price_history,140.0
+L0058057,missing_unit_price,filled_from_price_history,325.0
+L0058496,missing_unit_price,filled_from_price_history,125.0
+L0058630,missing_unit_price,filled_from_price_history,450.0
+L0058688,missing_unit_price,filled_from_price_history,320.0
+L0058699,missing_unit_price,filled_from_price_history,110.0
+L0059129,missing_unit_price,filled_from_price_history,245.0
+L0060120,missing_unit_price,filled_from_price_history,200.0
+L0060417,missing_unit_price,filled_from_price_history,110.0
+L0060561,missing_unit_price,filled_from_price_history,45.0
+L0061690,missing_unit_price,filled_from_price_history,115.0
+L0062070,missing_unit_price,filled_from_price_history,110.0
+L0062904,missing_unit_price,filled_from_price_history,200.0
+L0063361,missing_unit_price,filled_from_price_history,250.0
+L0064413,missing_unit_price,filled_from_price_history,290.0
+L0064816,missing_unit_price,filled_from_price_history,70.0
+L0065045,missing_unit_price,filled_from_price_history,330.0
+L0066169,missing_unit_price,filled_from_price_history,45.0
+L0066782,missing_unit_price,filled_from_price_history,70.0
+L0066832,missing_unit_price,filled_from_price_history,16.0
+L0066904,missing_unit_price,filled_from_price_history,45.0
+L0067676,missing_unit_price,filled_from_price_history,360.0
+L0067766,missing_unit_price,filled_from_price_history,345.0
+L0068113,missing_unit_price,filled_from_price_history,340.0
+L0068552,missing_unit_price,filled_from_price_history,125.0
+L0068934,missing_unit_price,filled_from_price_history,125.0
+L0069136,missing_unit_price,filled_from_price_history,320.0
+L0069383,missing_unit_price,filled_from_price_history,270.0
+L0069612,missing_unit_price,filled_from_price_history,320.0
+L0069830,missing_unit_price,filled_from_price_history,320.0
+L0070830,missing_unit_price,filled_from_price_history,600.0
+L0070854,missing_unit_price,filled_from_price_history,245.0
+L0071795,missing_unit_price,filled_from_price_history,1230.0
+L0072036,missing_unit_price,filled_from_price_history,230.0
+L0072219,missing_unit_price,filled_from_price_history,350.0
+L0072919,missing_unit_price,filled_from_price_history,320.0
+L0073392,missing_unit_price,filled_from_price_history,120.0
+L0073431,missing_unit_price,filled_from_price_history,160.0
+L0074051,missing_unit_price,filled_from_price_history,120.0
+L0074356,missing_unit_price,filled_from_price_history,120.0
+L0075436,missing_unit_price,filled_from_price_history,320.0
+L0075629,missing_unit_price,filled_from_price_history,250.0
+L0076112,missing_unit_price,filled_from_price_history,200.0
+L0076549,missing_unit_price,filled_from_price_history,170.0
+L0076965,missing_unit_price,filled_from_price_history,160.0
+L0077374,missing_unit_price,filled_from_price_history,90.0
+L0077569,missing_unit_price,filled_from_price_history,245.0
+L0078240,missing_unit_price,filled_from_price_history,355.0
+L0078318,missing_unit_price,filled_from_price_history,225.0
+L0078676,missing_unit_price,filled_from_price_history,225.0
+L0080229,missing_unit_price,filled_from_price_history,350.0
+L0081052,missing_unit_price,filled_from_price_history,110.0
+L0081067,missing_unit_price,filled_from_price_history,340.0
+L0081069,missing_unit_price,filled_from_price_history,200.0
+L0081585,missing_unit_price,filled_from_price_history,750.0
+L0082150,missing_unit_price,filled_from_price_history,340.0
+L0082449,missing_unit_price,filled_from_price_history,42.0
+L0082650,missing_unit_price,filled_from_price_history,120.0
+L0083102,missing_unit_price,filled_from_price_history,200.0
+L0083177,missing_unit_price,filled_from_price_history,155.0
+L0083404,missing_unit_price,filled_from_price_history,340.0
+L0083633,missing_unit_price,filled_from_price_history,280.0
+L0083885,missing_unit_price,filled_from_price_history,340.0
+L0084090,missing_unit_price,filled_from_price_history,16.0
+L0084154,missing_unit_price,filled_from_price_history,260.0
+L0084177,missing_unit_price,filled_from_price_history,110.0
+L0085085,missing_unit_price,filled_from_price_history,140.0
+L0085124,missing_unit_price,filled_from_price_history,225.0
+L0086031,missing_unit_price,filled_from_price_history,44.0
+L0086312,missing_unit_price,filled_from_price_history,820.0
+L0086609,missing_unit_price,filled_from_price_history,320.0
+L0086632,missing_unit_price,filled_from_price_history,16.0
+L0087107,missing_unit_price,filled_from_price_history,160.0
+L0087109,missing_unit_price,filled_from_price_history,235.0
+L0087468,missing_unit_price,filled_from_price_history,110.0
+L0087521,missing_unit_price,filled_from_price_history,105.0
+L0087926,missing_unit_price,filled_from_price_history,235.0
+L0087978,missing_unit_price,filled_from_price_history,230.0
+L0088109,missing_unit_price,filled_from_price_history,155.0
+L0088667,missing_unit_price,filled_from_price_history,610.0
+L0089155,missing_unit_price,filled_from_price_history,350.0
+L0089197,missing_unit_price,filled_from_price_history,195.0
+L0089219,missing_unit_price,filled_from_price_history,440.0
+L0089977,missing_unit_price,filled_from_price_history,295.0
+L0090173,missing_unit_price,filled_from_price_history,750.0
+L0090592,missing_unit_price,filled_from_price_history,295.0
+L0091782,missing_unit_price,filled_from_price_history,765.0
+L0092965,missing_unit_price,filled_from_price_history,1230.0
+L0094035,missing_unit_price,filled_from_price_history,160.0
+L0094378,missing_unit_price,filled_from_price_history,540.0
+L0094425,missing_unit_price,filled_from_price_history,405.0
+L0094454,missing_unit_price,filled_from_price_history,360.0
+L0096091,missing_unit_price,filled_from_price_history,200.0
+L0096252,missing_unit_price,filled_from_price_history,340.0
+L0097855,missing_unit_price,filled_from_price_history,3000.0
+L0098378,missing_unit_price,filled_from_price_history,120.0
+L0099100,missing_unit_price,filled_from_price_history,110.0
+L0099218,missing_unit_price,filled_from_price_history,160.0
+L0099252,missing_unit_price,filled_from_price_history,285.0
+L0099414,missing_unit_price,filled_from_price_history,275.0
+L0099717,missing_unit_price,filled_from_price_history,500.0
+L0100765,missing_unit_price,filled_from_price_history,415.0
+L0100771,missing_unit_price,filled_from_price_history,45.0
+L0100970,missing_unit_price,filled_from_price_history,450.0
+L0101178,missing_unit_price,filled_from_price_history,600.0
+L0101220,missing_unit_price,filled_from_price_history,230.0
+L0101343,missing_unit_price,filled_from_price_history,175.0
+L0101423,missing_unit_price,filled_from_price_history,115.0
+L0101763,missing_unit_price,filled_from_price_history,210.0
+L0102285,missing_unit_price,filled_from_price_history,320.0
+L0102424,missing_unit_price,filled_from_price_history,500.0
+L0102567,missing_unit_price,filled_from_price_history,225.0
+L0102638,missing_unit_price,filled_from_price_history,320.0
+L0103189,missing_unit_price,filled_from_price_history,95.0
+L0104504,missing_unit_price,filled_from_price_history,95.0
+L0105272,missing_unit_price,filled_from_price_history,320.0
+L0105578,missing_unit_price,filled_from_price_history,500.0
+L0105933,missing_unit_price,filled_from_price_history,140.0
+L0106336,missing_unit_price,filled_from_price_history,480.0
+L0106712,missing_unit_price,filled_from_price_history,200.0
+L0106866,missing_unit_price,filled_from_price_history,250.0
+L0107064,missing_unit_price,filled_from_price_history,135.0
+L0107492,missing_unit_price,filled_from_price_history,135.0
+L0107602,missing_unit_price,filled_from_price_history,500.0
+L0107841,missing_unit_price,filled_from_price_history,110.0
+L0108479,missing_unit_price,filled_from_price_history,320.0
+L0109208,missing_unit_price,filled_from_price_history,135.0
+L0109484,missing_unit_price,filled_from_price_history,3000.0
+L0110024,missing_unit_price,filled_from_price_history,34.0
+L0110396,missing_unit_price,filled_from_price_history,340.0
+L0110624,missing_unit_price,filled_from_price_history,480.0
+L0112241,missing_unit_price,filled_from_price_history,750.0
+L0112377,missing_unit_price,filled_from_price_history,16.0
+L0113609,missing_unit_price,filled_from_price_history,625.0
+L0113842,missing_unit_price,filled_from_price_history,290.0
+L0113854,missing_unit_price,filled_from_price_history,750.0
+L0114814,missing_unit_price,filled_from_price_history,280.0
+L0115359,missing_unit_price,filled_from_price_history,375.0
+L0115507,missing_unit_price,filled_from_price_history,160.0
+L0115666,missing_unit_price,filled_from_price_history,340.0
+L0115714,missing_unit_price,filled_from_price_history,160.0
+L0116052,missing_unit_price,filled_from_price_history,40.0
+L0117085,missing_unit_price,filled_from_price_history,190.0
+L0117279,missing_unit_price,filled_from_price_history,70.0
+L0117626,missing_unit_price,filled_from_price_history,1230.0
+L0117851,missing_unit_price,filled_from_price_history,115.0
+L0117941,missing_unit_price,filled_from_price_history,44.0
+L0118135,missing_unit_price,filled_from_price_history,125.0
+L0118818,missing_unit_price,filled_from_price_history,420.0
+L0119522,missing_unit_price,filled_from_price_history,410.0
+L0119920,missing_unit_price,filled_from_price_history,285.0
+L0121128,missing_unit_price,filled_from_price_history,90.0
+L0121434,missing_unit_price,filled_from_price_history,160.0
+L0121779,missing_unit_price,filled_from_price_history,140.0
+L0122403,missing_unit_price,filled_from_price_history,105.0
+L0122531,missing_unit_price,filled_from_price_history,160.0
+L0123372,missing_unit_price,filled_from_price_history,330.0
+L0124078,missing_unit_price,filled_from_price_history,44.0
+L0124965,missing_unit_price,filled_from_price_history,265.0
+L0125003,missing_unit_price,filled_from_price_history,520.0
+L0125403,missing_unit_price,filled_from_price_history,175.0
+L0125445,missing_unit_price,filled_from_price_history,130.0
+L0126309,missing_unit_price,filled_from_price_history,125.0
+L0127772,missing_unit_price,filled_from_price_history,160.0
+L0127809,missing_unit_price,filled_from_price_history,850.0
+L0128121,missing_unit_price,filled_from_price_history,290.0
+L0128487,missing_unit_price,filled_from_price_history,54.0
+L0130544,missing_unit_price,filled_from_price_history,1170.0
+L0130928,missing_unit_price,filled_from_price_history,180.0
+L0131028,missing_unit_price,filled_from_price_history,120.0
+L0131151,missing_unit_price,filled_from_price_history,160.0
+L0131781,missing_unit_price,filled_from_price_history,90.0
+L0132117,missing_unit_price,filled_from_price_history,145.0
+L0132226,missing_unit_price,filled_from_price_history,175.0
+L0132316,missing_unit_price,filled_from_price_history,340.0
+L0133313,missing_unit_price,filled_from_price_history,360.0
+L0133530,missing_unit_price,filled_from_price_history,160.0
+L0133649,missing_unit_price,filled_from_price_history,360.0
+L0133855,missing_unit_price,filled_from_price_history,245.0
+L0133962,missing_unit_price,filled_from_price_history,120.0
+L0134373,missing_unit_price,filled_from_price_history,140.0
+L0134561,missing_unit_price,filled_from_price_history,575.0
+L0134670,missing_unit_price,filled_from_price_history,280.0
+L0134770,missing_unit_price,filled_from_price_history,120.0
+L0134860,missing_unit_price,filled_from_price_history,120.0
+L0135409,missing_unit_price,filled_from_price_history,320.0
+L0136133,missing_unit_price,filled_from_price_history,230.0
+L0138277,missing_unit_price,filled_from_price_history,140.0
+L0138397,missing_unit_price,filled_from_price_history,200.0
+L0138738,missing_unit_price,filled_from_price_history,44.0
+L0138937,missing_unit_price,filled_from_price_history,225.0
+L0139138,missing_unit_price,filled_from_price_history,295.0
+L0139928,missing_unit_price,filled_from_price_history,280.0
+L0140499,missing_unit_price,filled_from_price_history,110.0
+L0140755,missing_unit_price,filled_from_price_history,45.0
+L0141057,missing_unit_price,filled_from_price_history,420.0
+L0141291,missing_unit_price,filled_from_price_history,160.0
+L0141934,missing_unit_price,filled_from_price_history,230.0
+L0141964,missing_unit_price,filled_from_price_history,140.0
+L0142059,missing_unit_price,filled_from_price_history,770.0
+L0142090,missing_unit_price,filled_from_price_history,130.0
+L0142556,missing_unit_price,filled_from_price_history,44.0
+L0143054,missing_unit_price,filled_from_price_history,295.0
+L0143228,missing_unit_price,filled_from_price_history,105.0
+L0143323,missing_unit_price,filled_from_price_history,42.0
+L0144603,missing_unit_price,filled_from_price_history,160.0
+L0144759,missing_unit_price,filled_from_price_history,235.0
+L0145193,missing_unit_price,filled_from_price_history,175.0
+L0145542,missing_unit_price,filled_from_price_history,590.0
+L0145686,missing_unit_price,filled_from_price_history,44.0
+L0146015,missing_unit_price,filled_from_price_history,280.0
+L0146504,missing_unit_price,filled_from_price_history,205.0
+L0147325,missing_unit_price,filled_from_price_history,250.0
+L0147557,missing_unit_price,filled_from_price_history,235.0
+L0148391,missing_unit_price,filled_from_price_history,960.0
+L0148809,missing_unit_price,filled_from_price_history,200.0
+L0149176,missing_unit_price,filled_from_price_history,260.0
+L0149205,missing_unit_price,filled_from_price_history,170.0
+L0149671,missing_unit_price,filled_from_price_history,44.0
+L0150006,missing_unit_price,filled_from_price_history,330.0
+L0150141,missing_unit_price,filled_from_price_history,650.0
+L0150342,missing_unit_price,filled_from_price_history,165.0
+L0150387,missing_unit_price,filled_from_price_history,590.0
+L0150717,missing_unit_price,filled_from_price_history,320.0
+L0150890,missing_unit_price,filled_from_price_history,750.0
+L0151108,missing_unit_price,filled_from_price_history,155.0
+L0151640,missing_unit_price,filled_from_price_history,340.0
+L0152216,missing_unit_price,filled_from_price_history,410.0
+L0152802,missing_unit_price,filled_from_price_history,460.0
+L0153500,missing_unit_price,filled_from_price_history,210.0
+L0104615,price_mismatch,corrected_to_price_history,recorded 118.0 vs list 1230.0
+L0104812,price_mismatch,corrected_to_price_history,recorded 118.0 vs list 1230.0
+L0000056,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0002140,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0003561,quantity_typo_x10,corrected_by_stock_ledger,120.0 -> 12.0
+L0004415,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0005456,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0005695,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0006996,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0008390,quantity_typo_x10,corrected_by_stock_ledger,60.0 -> 6.0
+L0011702,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0012554,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0012968,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0017010,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0018655,quantity_typo_x10,corrected_by_stock_ledger,2.5 -> 0.25
+L0019146,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0021860,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0022600,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0025073,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0027396,quantity_typo_x10,corrected_by_stock_ledger,70.0 -> 7.0
+L0028636,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0029030,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0030735,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0033046,quantity_typo_x10,corrected_by_stock_ledger,40.0 -> 4.0
+L0034257,quantity_typo_x10,corrected_by_stock_ledger,50.0 -> 5.0
+L0034251,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0034870,quantity_typo_x10,corrected_by_stock_ledger,60.0 -> 6.0
+L0036257,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0036903,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0036667,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0041313,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0044481,quantity_typo_x10,corrected_by_stock_ledger,7.5 -> 0.75
+L0044544,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0045460,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0046235,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0046507,quantity_typo_x10,corrected_by_stock_ledger,40.0 -> 4.0
+L0047163,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0048141,quantity_typo_x10,corrected_by_stock_ledger,120.0 -> 12.0
+L0048261,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0048861,quantity_typo_x10,corrected_by_stock_ledger,40.0 -> 4.0
+L0049592,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0051094,quantity_typo_x10,corrected_by_stock_ledger,60.0 -> 6.0
+L0051279,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0051703,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0053431,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0054438,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0054747,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0055757,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0056162,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0061396,quantity_typo_x10,corrected_by_stock_ledger,15.0 -> 1.5
+L0061839,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0063363,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0066100,quantity_typo_x10,corrected_by_stock_ledger,100.0 -> 10.0
+L0067006,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0067597,quantity_typo_x10,corrected_by_stock_ledger,25.0 -> 2.5
+L0069961,quantity_typo_x10,corrected_by_stock_ledger,15.0 -> 1.5
+L0071381,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0071987,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0074123,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0074147,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0074860,quantity_typo_x10,corrected_by_stock_ledger,15.0 -> 1.5
+L0075263,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0076491,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0076835,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0082505,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0083870,quantity_typo_x10,corrected_by_stock_ledger,60.0 -> 6.0
+L0084121,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0085061,quantity_typo_x10,corrected_by_stock_ledger,60.0 -> 6.0
+L0086032,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0086774,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0088797,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0089631,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0090067,quantity_typo_x10,corrected_by_stock_ledger,40.0 -> 4.0
+L0091396,quantity_typo_x10,corrected_by_stock_ledger,15.0 -> 1.5
+L0091373,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0093743,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0095626,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0096057,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0096540,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0096357,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0098251,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0100769,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0102392,quantity_typo_x10,corrected_by_stock_ledger,2.5 -> 0.25
+L0102736,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0105741,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0106351,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0107340,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0107758,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0109996,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0111574,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0111895,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0117001,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0118567,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0118657,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0118932,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0119546,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0120198,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0122323,quantity_typo_x10,corrected_by_stock_ledger,40.0 -> 4.0
+L0123700,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0125431,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0126237,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0128950,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0130079,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0130469,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0131531,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0132841,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0133294,quantity_typo_x10,corrected_by_stock_ledger,15.0 -> 1.5
+L0134777,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0138205,quantity_typo_x10,corrected_by_stock_ledger,60.0 -> 6.0
+L0141131,quantity_typo_x10,corrected_by_stock_ledger,20.0 -> 2.0
+L0143411,quantity_typo_x10,corrected_by_stock_ledger,40.0 -> 4.0
+L0143224,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0145161,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0
+L0146080,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0146486,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0148908,quantity_typo_x10,corrected_by_stock_ledger,5.0 -> 0.5
+L0151492,quantity_typo_x10,corrected_by_stock_ledger,10.0 -> 1.0
+L0000005,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0000970,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0001274,zero_quantity,quantity_restored_by_stock_ledger,0 -> 6.0
+L0001550,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0002336,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0002507,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0002962,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0003624,negative_quantity,sign_restored_by_stock_ledger,-1.5
+L0004287,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0004039,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0004702,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0005523,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0005764,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0007009,negative_quantity,sign_restored_by_stock_ledger,-2.5
+L0007001,zero_quantity,quantity_restored_by_stock_ledger,0 -> 3.0
+L0008985,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0011384,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0011265,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0013927,negative_quantity,sign_restored_by_stock_ledger,-1.5
+L0016148,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0017823,zero_quantity,quantity_restored_by_stock_ledger,0 -> 0.25
+L0018081,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0019629,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0020339,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0020142,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0021379,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0022079,zero_quantity,quantity_restored_by_stock_ledger,0 -> 0.5
+L0022565,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0023213,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0024156,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0024461,negative_quantity,sign_restored_by_stock_ledger,-10.0
+L0025247,negative_quantity,sign_restored_by_stock_ledger,-5.0
+L0025785,negative_quantity,sign_restored_by_stock_ledger,-1.5
+L0026628,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0027751,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0027632,zero_quantity,quantity_restored_by_stock_ledger,0 -> 10.0
+L0028453,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0030077,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0030108,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0030310,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0031302,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0032231,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0032652,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0033183,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0033625,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0033638,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0034063,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0034760,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0034896,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0035031,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0035441,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0035680,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0038125,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0039073,negative_quantity,sign_restored_by_stock_ledger,-6.0
+L0039055,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.5
+L0039661,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0040069,zero_quantity,quantity_restored_by_stock_ledger,0 -> 0.5
+L0040073,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0040435,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0040700,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0041063,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0042831,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0042846,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0043203,zero_quantity,quantity_restored_by_stock_ledger,0 -> 3.0
+L0043614,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0046080,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0046334,zero_quantity,quantity_restored_by_stock_ledger,0 -> 5.0
+L0046618,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0046427,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0047239,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0046905,negative_quantity,sign_restored_by_stock_ledger,-0.25
+L0047481,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0048303,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0048601,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0048586,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0049185,negative_quantity,sign_restored_by_stock_ledger,-0.25
+L0051109,negative_quantity,sign_restored_by_stock_ledger,-12.0
+L0051309,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0051783,negative_quantity,sign_restored_by_stock_ledger,-1.5
+L0051662,negative_quantity,sign_restored_by_stock_ledger,-4.0
+L0053189,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0053725,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0053861,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0055548,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0055481,negative_quantity,sign_restored_by_stock_ledger,-5.0
+L0055278,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0057315,negative_quantity,sign_restored_by_stock_ledger,-12.0
+L0057219,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0057530,zero_quantity,quantity_restored_by_stock_ledger,0 -> 3.0
+L0058861,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0060070,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0062031,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0062010,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0062683,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0063530,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0064469,zero_quantity,quantity_restored_by_stock_ledger,0 -> 3.0
+L0064326,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0065401,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0066644,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0066860,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0067524,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0067446,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0067840,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0068219,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0070384,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0070817,zero_quantity,quantity_restored_by_stock_ledger,0 -> 3.0
+L0071319,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0073333,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0074734,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0074947,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0075861,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0075842,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0076319,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0076356,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0076784,negative_quantity,sign_restored_by_stock_ledger,-0.25
+L0076385,negative_quantity,sign_restored_by_stock_ledger,-4.0
+L0076620,negative_quantity,sign_restored_by_stock_ledger,-4.0
+L0077638,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0079449,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0079667,negative_quantity,sign_restored_by_stock_ledger,-0.25
+L0079751,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0079943,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0079753,negative_quantity,sign_restored_by_stock_ledger,-4.0
+L0080117,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0080301,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0080710,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0081235,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0081320,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0081443,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0082147,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0081917,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0083034,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0083728,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0084046,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0084665,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0085316,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0085915,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0087253,zero_quantity,quantity_restored_by_stock_ledger,0 -> 0.5
+L0089324,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0089829,zero_quantity,quantity_restored_by_stock_ledger,0 -> 3.0
+L0091266,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0093382,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0094986,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0095742,zero_quantity,quantity_restored_by_stock_ledger,0 -> 7.0
+L0097184,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0099721,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0100291,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0100398,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0101435,zero_quantity,quantity_restored_by_stock_ledger,0 -> 4.0
+L0102391,zero_quantity,quantity_restored_by_stock_ledger,0 -> 3.0
+L0102982,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0105765,negative_quantity,sign_restored_by_stock_ledger,-12.0
+L0112473,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0113955,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0113944,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0115120,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0115513,zero_quantity,quantity_restored_by_stock_ledger,0 -> 4.0
+L0115599,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.5
+L0115612,negative_quantity,sign_restored_by_stock_ledger,-6.0
+L0116228,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0116822,negative_quantity,sign_restored_by_stock_ledger,-1.5
+L0117798,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0120206,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0120894,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0120929,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.5
+L0120519,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0121862,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0122519,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0122804,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0122942,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0123188,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0124577,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0124702,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0125177,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0125042,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.5
+L0126341,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0127903,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0128407,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0128437,zero_quantity,quantity_restored_by_stock_ledger,0 -> 4.0
+L0128891,zero_quantity,quantity_restored_by_stock_ledger,0 -> 3.0
+L0129198,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0129852,negative_quantity,sign_restored_by_stock_ledger,-4.0
+L0130594,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0131036,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0131361,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0133033,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0133445,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0134227,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0136077,negative_quantity,sign_restored_by_stock_ledger,-12.0
+L0136652,negative_quantity,sign_restored_by_stock_ledger,-0.5
+L0137761,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0139270,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0140191,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0140752,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0141037,negative_quantity,sign_restored_by_stock_ledger,-4.0
+L0140880,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.5
+L0141264,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0143424,zero_quantity,quantity_restored_by_stock_ledger,0 -> 0.25
+L0144030,zero_quantity,quantity_restored_by_stock_ledger,0 -> 2.0
+L0144829,negative_quantity,sign_restored_by_stock_ledger,-4.0
+L0145344,zero_quantity,quantity_restored_by_stock_ledger,0 -> 10.0
+L0145930,negative_quantity,sign_restored_by_stock_ledger,-4.0
+L0146509,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0146574,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0147109,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0147902,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0148640,negative_quantity,sign_restored_by_stock_ledger,-3.0
+L0149729,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0153227,zero_quantity,quantity_restored_by_stock_ledger,0 -> 1.0
+L0153683,negative_quantity,sign_restored_by_stock_ledger,-2.0
+L0035127,quantity_typo_x10,corrected_by_stock_ledger,120.0 -> 12.0 (two defects same product-day)
+L0034983,negative_quantity,sign_restored_by_stock_ledger,-1.0
+L0106550,quantity_typo_x10,corrected_by_stock_ledger,30.0 -> 3.0 (two defects same product-day)
+L0106537,negative_quantity,sign_restored_by_stock_ledger,-4.0
+L0094323,invalid_quantity,removed_unconfirmed,0.0
+L0102037,invalid_quantity,removed_unconfirmed,-2.5
+,unresolved_discrepancy,ledger_used_for_daily_product_sales,2025-12-24 PD-0001 sales 34.0 ledger 25.0
+,unresolved_discrepancy,ledger_used_for_daily_product_sales,2026-02-13 DE-0010 sales 102.0 ledger 93.0
+,unresolved_discrepancy,ledger_used_for_daily_product_sales,2026-07-11 VF-0019 sales 32.0 ledger 28.0
+,unresolved_discrepancy,ledger_used_for_daily_product_sales,2026-07-30 RG-0001 sales 35.25 ledger 33.25
+,unresolved_discrepancy,ledger_used_for_daily_product_sales,2026-09-01 RG-0002 sales 38.25 ledger 29.25

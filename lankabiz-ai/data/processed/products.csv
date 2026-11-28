@@ -1,0 +1,148 @@
+product_id,product_name,category,unit,cost_price_lkr,selling_price_lkr,reorder_level
+RICE001,Nadu Rice (loose),Rice & Grains,kg,210.0,235.0,124
+RICE002,Samba Rice (loose),Rice & Grains,kg,250.0,285.0,102
+RICE003,Keeri Samba Rice (loose),Rice & Grains,kg,285.0,320.0,71
+RICE004,Red Raw Rice (loose),Rice & Grains,kg,220.0,250.0,38
+RICE005,Basmati Rice 1kg,Rice & Grains,packet,570.0,645.0,9
+RICE006,Rice Flour 1kg,Rice & Grains,packet,240.0,280.0,19
+RICE007,Kurakkan Flour 500g,Rice & Grains,packet,205.0,250.0,6
+RICE008,Rolled Oats 400g,Rice & Grains,packet,550.0,635.0,6
+PULS001,Red Dhal (loose),Pulses,kg,320.0,365.0,64
+PULS002,Green Gram (loose),Pulses,kg,450.0,510.0,18
+PULS003,Chickpeas (loose),Pulses,kg,520.0,590.0,13
+PULS004,Cowpea (loose),Pulses,kg,640.0,720.0,10
+PULS005,Black Gram Urad (loose),Pulses,kg,750.0,845.0,6
+PULS006,Soya Meat 90g,Pulses,packet,135.0,165.0,28
+PULS007,Dried Peas (loose),Pulses,kg,295.0,350.0,10
+PULS008,Raw Peanuts (loose),Pulses,kg,665.0,770.0,10
+FLOU001,Wheat Flour 1kg,Flour & Baking,packet,215.0,245.0,47
+FLOU002,Baking Powder 100g,Flour & Baking,packet,170.0,210.0,7
+FLOU003,Dry Yeast 11g,Flour & Baking,packet,55.0,70.0,15
+FLOU004,Semolina 1kg,Flour & Baking,packet,260.0,310.0,9
+FLOU005,Corn Flour 250g,Flour & Baking,packet,150.0,190.0,12
+FLOU006,Vanilla Essence 28ml,Flour & Baking,packet,185.0,230.0,8
+FLOU007,Cocoa Powder 100g,Flour & Baking,packet,300.0,365.0,6
+FLOU008,Custard Powder 100g,Flour & Baking,packet,150.0,190.0,12
+FLOU009,Sultanas 100g,Flour & Baking,packet,210.0,260.0,11
+SUGR001,White Sugar (loose),Sugar & Salt,kg,280.0,320.0,96
+SUGR002,Brown Sugar (loose),Sugar & Salt,kg,310.0,355.0,25
+SUGR003,Jaggery 500g,Sugar & Salt,packet,380.0,440.0,11
+SUGR004,Kithul Treacle 375ml,Sugar & Salt,packet,845.0,965.0,5
+SUGR005,Table Salt 1kg,Sugar & Salt,packet,85.0,105.0,74
+BEVR001,Ceylon Tea 400g,Tea & Beverages,packet,565.0,650.0,31
+BEVR002,Ceylon Tea 100g,Tea & Beverages,packet,185.0,225.0,41
+BEVR003,Instant Coffee 50g,Tea & Beverages,packet,590.0,690.0,9
+BEVR004,Malt Drink Powder 400g,Tea & Beverages,packet,970.0,1090.0,14
+BEVR005,Cola 1.5L,Tea & Beverages,packet,360.0,420.0,30
+BEVR006,Cola 500ml,Tea & Beverages,packet,140.0,170.0,48
+BEVR007,Lemon Soda 1L,Tea & Beverages,packet,240.0,295.0,14
+BEVR008,Orange Cordial 700ml,Tea & Beverages,packet,605.0,695.0,10
+BEVR009,Bottled Water 1L,Tea & Beverages,packet,90.0,110.0,57
+BEVR010,Bottled Water 500ml,Tea & Beverages,packet,55.0,70.0,41
+BEVR011,Ginger Beer 400ml,Tea & Beverages,packet,145.0,175.0,15
+BEVR012,Fruit Juice 1L,Tea & Beverages,packet,445.0,520.0,12
+DAIR001,Milk Powder 400g,Dairy & Eggs,packet,1120.0,1230.0,39
+DAIR002,Milk Powder 1kg,Dairy & Eggs,packet,2790.0,3000.0,13
+DAIR003,Milk Powder 200g,Dairy & Eggs,packet,595.0,660.0,26
+DAIR004,Fresh Milk 1L,Dairy & Eggs,packet,410.0,460.0,23
+DAIR005,Yoghurt Cup 80g,Dairy & Eggs,packet,95.0,120.0,39
+DAIR006,Curd Pot 400ml,Dairy & Eggs,packet,275.0,330.0,13
+DAIR007,Cheese Slices 200g,Dairy & Eggs,packet,855.0,975.0,6
+DAIR008,Butter 200g,Dairy & Eggs,packet,1050.0,1180.0,6
+DAIR009,Sweetened Condensed Milk 390g,Dairy & Eggs,packet,480.0,540.0,13
+DAIR010,Eggs (each),Dairy & Eggs,each,38.0,45.0,209
+SPIC001,Coconut Oil 1L,Oils & Spices,packet,870.0,960.0,29
+SPIC002,Coconut Oil 500ml,Oils & Spices,packet,450.0,500.0,23
+SPIC003,Vegetable Oil 1L,Oils & Spices,packet,740.0,820.0,15
+SPIC004,Chilli Powder 100g,Oils & Spices,packet,190.0,230.0,26
+SPIC005,Chilli Pieces 100g,Oils & Spices,packet,210.0,250.0,15
+SPIC006,Turmeric Powder 50g,Oils & Spices,packet,125.0,155.0,18
+SPIC007,Curry Powder 100g,Oils & Spices,packet,170.0,210.0,35
+SPIC008,Roasted Curry Powder 100g,Oils & Spices,packet,200.0,250.0,31
+SPIC009,Pepper Powder 50g,Oils & Spices,packet,275.0,340.0,12
+SPIC010,Cinnamon Sticks 50g,Oils & Spices,packet,220.0,280.0,7
+SPIC011,Cardamom 25g,Oils & Spices,packet,530.0,655.0,5
+SPIC012,Cloves 25g,Oils & Spices,packet,335.0,420.0,6
+SPIC013,Mustard Seeds 50g,Oils & Spices,packet,90.0,120.0,9
+SPIC014,Fenugreek Seeds 100g,Oils & Spices,packet,100.0,130.0,12
+SPIC015,Cumin Seeds 50g,Oils & Spices,packet,260.0,330.0,11
+SPIC016,Fennel Seeds 50g,Oils & Spices,packet,165.0,205.0,12
+SPIC017,Maldive Fish 100g,Oils & Spices,packet,595.0,700.0,7
+SPIC018,Goraka (Garcinia) 100g,Oils & Spices,packet,145.0,185.0,7
+SPIC019,Tamarind 100g,Oils & Spices,packet,135.0,175.0,13
+CANN001,Canned Mackerel 425g,Canned & Packaged,packet,665.0,750.0,54
+CANN002,Canned Tuna 185g,Canned & Packaged,packet,620.0,700.0,11
+CANN003,Dried Sprats 100g,Canned & Packaged,packet,270.0,330.0,16
+CANN004,Instant Noodles 70g,Canned & Packaged,packet,100.0,125.0,88
+CANN005,Spaghetti 400g,Canned & Packaged,packet,380.0,450.0,16
+CANN006,Coconut Milk Powder 50g,Canned & Packaged,packet,90.0,120.0,32
+CANN007,Coconut Milk Tin 400ml,Canned & Packaged,packet,200.0,240.0,16
+CANN008,Tomato Sauce 400g,Canned & Packaged,packet,335.0,400.0,19
+CANN009,Chilli Sauce 350g,Canned & Packaged,packet,350.0,410.0,13
+CANN010,Soya Sauce 275ml,Canned & Packaged,packet,165.0,205.0,12
+CANN011,Mixed Fruit Jam 450g,Canned & Packaged,packet,490.0,575.0,9
+CANN012,Peanut Butter 340g,Canned & Packaged,packet,845.0,960.0,6
+CANN013,Corn Flakes 300g,Canned & Packaged,packet,750.0,850.0,8
+CANN014,Chocolate Spread 350g,Canned & Packaged,packet,1000.0,1150.0,3
+CANN015,Lime Pickle 350g,Canned & Packaged,packet,470.0,560.0,6
+CANN016,Baked Beans 400g,Canned & Packaged,packet,490.0,570.0,6
+SNCK001,Cream Crackers 190g,Biscuits & Snacks,packet,195.0,225.0,64
+SNCK002,Marie Biscuits 200g,Biscuits & Snacks,packet,165.0,200.0,37
+SNCK003,Chocolate Biscuit 100g,Biscuits & Snacks,packet,125.0,160.0,49
+SNCK004,Jam Sandwich Biscuits 100g,Biscuits & Snacks,packet,110.0,140.0,35
+SNCK005,Wafer Rolls 50g,Biscuits & Snacks,packet,70.0,90.0,33
+SNCK006,Chocolate Bar 30g,Biscuits & Snacks,packet,150.0,190.0,28
+SNCK007,Mixture Snack 100g,Biscuits & Snacks,packet,110.0,140.0,35
+SNCK008,Potato Chips 50g,Biscuits & Snacks,packet,170.0,210.0,40
+SNCK009,Fruit Toffee 100g,Biscuits & Snacks,packet,95.0,125.0,27
+SNCK010,Family Biscuit Pack 400g,Biscuits & Snacks,packet,355.0,420.0,13
+SNCK011,Cheese Crackers 80g,Biscuits & Snacks,packet,130.0,160.0,15
+SNCK012,Roasted Peanuts 50g,Biscuits & Snacks,packet,70.0,90.0,26
+BAKE001,Bread Loaf 450g,Bakery,each,140.0,160.0,79
+BAKE002,Plain Bun,Bakery,each,33.0,44.0,59
+BAKE003,Fish Bun,Bakery,each,58.0,75.0,17
+BAKE004,Kimbula Bun,Bakery,each,31.0,42.0,35
+BAKE005,Seeni Sambol Bun,Bakery,each,49.0,65.0,12
+BAKE006,Cake Slice,Bakery,each,75.0,95.0,12
+BAKE007,Roast Paan 250g,Bakery,each,90.0,110.0,23
+VEGE001,Red Onion (loose),Vegetables & Fruits,kg,265.0,290.0,53
+VEGE002,Big Onion (loose),Vegetables & Fruits,kg,270.0,315.0,29
+VEGE003,Potato (loose),Vegetables & Fruits,kg,260.0,305.0,43
+VEGE004,Carrot (loose),Vegetables & Fruits,kg,400.0,550.0,16
+VEGE005,Tomato (loose),Vegetables & Fruits,kg,315.0,395.0,20
+VEGE006,Green Chilli (loose),Vegetables & Fruits,kg,355.0,440.0,7
+VEGE007,Brinjal (loose),Vegetables & Fruits,kg,355.0,435.0,9
+VEGE008,Beans (loose),Vegetables & Fruits,kg,550.0,745.0,7
+VEGE009,Pumpkin (loose),Vegetables & Fruits,kg,220.0,295.0,8
+VEGE010,Cabbage (loose),Vegetables & Fruits,kg,275.0,330.0,7
+VEGE011,Leeks (loose),Vegetables & Fruits,kg,465.0,570.0,5
+VEGE012,Garlic (loose),Vegetables & Fruits,kg,615.0,790.0,10
+VEGE013,Ginger (loose),Vegetables & Fruits,kg,945.0,1090.0,5
+VEGE014,Lime (loose),Vegetables & Fruits,kg,645.0,770.0,4
+VEGE015,Banana Ambul (loose),Vegetables & Fruits,kg,235.0,280.0,15
+VEGE016,Banana Kolikuttu (loose),Vegetables & Fruits,kg,320.0,420.0,10
+VEGE017,Papaya (loose),Vegetables & Fruits,kg,220.0,245.0,5
+VEGE018,Pineapple,Vegetables & Fruits,each,200.0,270.0,4
+VEGE019,Coconut,Vegetables & Fruits,each,100.0,115.0,108
+VEGE020,Curry Leaves Bunch,Vegetables & Fruits,each,18.0,26.0,16
+VEGE021,Gotukola Bunch,Vegetables & Fruits,each,30.0,42.0,8
+VEGE022,Cassava (loose),Vegetables & Fruits,kg,185.0,220.0,7
+VEGE023,Okra (loose),Vegetables & Fruits,kg,460.0,525.0,8
+HOME001,Laundry Detergent 1kg,Household & Personal Care,packet,520.0,610.0,16
+HOME002,Bath Soap 100g,Household & Personal Care,packet,95.0,120.0,46
+HOME003,Dishwash Liquid 500ml,Household & Personal Care,packet,240.0,290.0,21
+HOME004,Dishwash Bar 100g,Household & Personal Care,packet,65.0,85.0,26
+HOME005,Toothpaste 120g,Household & Personal Care,packet,360.0,425.0,24
+HOME006,Toothbrush,Household & Personal Care,packet,120.0,160.0,14
+HOME007,Shampoo Sachet 10ml,Household & Personal Care,each,12.0,16.0,112
+HOME008,Shampoo 180ml,Household & Personal Care,packet,575.0,685.0,10
+HOME009,Sanitary Pads 8s,Household & Personal Care,packet,285.0,345.0,14
+HOME010,Toilet Paper Roll,Household & Personal Care,each,90.0,115.0,24
+HOME011,Tissue Box,Household & Personal Care,packet,155.0,195.0,15
+HOME012,Matches Box,Household & Personal Care,each,13.0,20.0,71
+HOME013,Mosquito Coils 10s,Household & Personal Care,packet,160.0,200.0,15
+HOME014,Battery AA 2pc,Household & Personal Care,packet,195.0,265.0,9
+HOME015,Garbage Bags 10s,Household & Personal Care,packet,140.0,180.0,10
+HOME016,Bleach 500ml,Household & Personal Care,packet,220.0,280.0,9
+HOME017,Floor Cleaner 500ml,Household & Personal Care,packet,290.0,355.0,9
+HOME018,Hand Wash 250ml,Household & Personal Care,packet,290.0,350.0,14

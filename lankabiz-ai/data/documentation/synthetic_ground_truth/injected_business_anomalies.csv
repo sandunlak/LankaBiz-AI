@@ -1,0 +1,18 @@
+type,date_from,date_to,sku,description
+bulk_purchase,2026-02-14,2026-02-14,RG-0001,Event/wedding order of 40.0 kg
+bulk_purchase,2026-02-14,2026-02-14,PD-0001,Event/wedding order of 10.0 kg
+bulk_purchase,2026-02-14,2026-02-14,SW-0001,Event/wedding order of 20.0 kg
+bulk_purchase,2026-02-14,2026-02-14,DE-0010,Event/wedding order of 120.0 each
+bulk_purchase,2026-02-14,2026-02-14,OS-0001,Event/wedding order of 6.0 pack
+bulk_purchase,2026-02-14,2026-02-14,VF-0001,Event/wedding order of 15.0 kg
+bulk_purchase,2026-02-14,2026-02-14,VF-0003,Event/wedding order of 12.0 kg
+bulk_purchase,2026-02-14,2026-02-14,VF-0019,Event/wedding order of 40.0 each
+wastage_spike,2026-06-18,2026-06-18,DE-0004,Fridge failure: all fresh dairy stock written off
+wastage_spike,2026-06-18,2026-06-18,DE-0005,Fridge failure: all fresh dairy stock written off
+wastage_spike,2026-06-18,2026-06-18,DE-0006,Fridge failure: all fresh dairy stock written off
+repeated_loss,2026-07-05,2026-08-30,BS-0006,Weekly Sunday stock loss of 3 units
+price_error,2026-08-05,2026-08-05,DE-0001,INV035649: unit price recorded as 118 instead of ~1180
+price_error,2026-08-05,2026-08-05,DE-0001,INV035718: unit price recorded as 118 instead of ~1180
+return_spike,2026-09-08,2026-09-21,BS-0001,Unusually high 'damaged' returns (bad batch)
+missing_sales_days,2026-03-09,2026-03-09,ALL,POS export missing this whole day (stock file still has sales)
+missing_sales_days,2026-07-22,2026-07-22,ALL,POS export missing this whole day (stock file still has sales)
