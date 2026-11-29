@@ -42,3 +42,37 @@ have not started.
 
 See [backend/README.md](./backend/README.md) for setup instructions and a
 description of important foundation files.
+
+## Frontend foundation
+
+**Status:** Application shell, login layout, and dashboard structure complete;
+waiting for user review before implementing further frontend features.
+
+### Implemented
+
+- Scaffolded React, TypeScript, and Vite; installed Tailwind CSS, React
+  Router, Lucide icons, and Vitest/Testing Library.
+- Added responsive application shell with navigation for all requested
+  workspaces and preview-only navigation filtering for owner, manager,
+  cashier, and inventory-manager roles.
+- Added an accessible login layout with client-side field validation. Sign-in
+  is explicitly not connected; credentials are not sent or persisted.
+- Added dashboard structure with unavailable/no-data states instead of
+  invented business metrics.
+- Added scaffold routes for the remaining workspaces without implementing
+  their business flows.
+- Added a typed API client for `/api/v1` with optional in-memory bearer token,
+  cookie omission, and typed HTTP errors.
+- Documented component responsibilities and local setup in
+  [frontend/README.md](./frontend/README.md).
+
+### Validation and limitations
+
+- `npm test`: 11 tests passed.
+- `npm run build`: TypeScript check and Vite production build passed.
+- `npm run lint`: passed.
+- Browser smoke checks verified login, dashboard, mobile navigation, role
+  filtering, and no horizontal overflow at a 390px viewport.
+- Authentication, business APIs, real dashboard data, and full workspace
+  features are not implemented. Navigation filtering is presentation-only;
+  server authorization remains required.
