@@ -70,6 +70,16 @@ web_modules/
 .env.*
 !.env.example
 
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+backend/.alembic/
+
 # parcel-bundler cache (https://parceljs.org/)
 .cache
 .parcel-cache
