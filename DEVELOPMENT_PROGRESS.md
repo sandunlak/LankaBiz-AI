@@ -1,78 +1,113 @@
 # LankaBiz AI — Development Progress
 
-## Backend foundation
+## Dataset investigation and design
 
-**Status:** Foundation complete; business modules and database migrations
-have not started.
+- Documented the processed CSVs, their quality findings, and their limits in
+  [`docs/DATASET_OVERVIEW.md`](./docs/DATASET_OVERVIEW.md).
+- Designed the PostgreSQL entities and field dictionary in
+  [`docs/DATABASE_DESIGN.md`](./docs/DATABASE_DESIGN.md),
+  [`docs/ER_DIAGRAM.md`](./docs/ER_DIAGRAM.md), and
+  [`docs/DATA_DICTIONARY.md`](./docs/DATA_DICTIONARY.md).
+- Documented service ownership, Cognito/AuthZ, and API boundaries in
+  [`docs/SYSTEM_ARCHITECTURE.md`](./docs/SYSTEM_ARCHITECTURE.md),
+  [`docs/API_DESIGN.md`](./docs/API_DESIGN.md), and
+  [`docs/TECHNOLOGY_DECISIONS.md`](./docs/TECHNOLOGY_DECISIONS.md).
+- The processed data is explicitly synthetic. It is not evidence about the
+  user's shop, and supplier names/prices are fictional. No processed data was
+  seeded or imported into the operational services.
 
-### Implemented
+## Backend foundation and Product/Supplier APIs
 
-- Created a Python backend package in `backend/` using Python 3.12+.
-- Created the local virtual environment with Python 3.13 and installed the
-  project dependencies from `backend/pyproject.toml`.
-- Added the initial independently deployable Catalog service foundation
-  following the approved microservice architecture.
-- Added separated API, service, repository, schema, model, configuration,
-  database, migration, and test locations.
-- Configured FastAPI with OpenAPI, Swagger UI, and ReDoc.
-- Added liveness and PostgreSQL readiness endpoints.
-- Added Pydantic Settings support for `CATALOG_*` environment values and
-  `.env`; the database URL is held as a secret and production rejects the
-  example credential.
-- Added SQLAlchemy 2 engine setup for PostgreSQL using Psycopg 3.
-- Added Alembic configuration bound to Catalog metadata.
-- Added standard-library application logging.
-- Added focused tests for health checks, settings validation, secret
-  redaction, and PostgreSQL engine configuration.
-
-### Validation and limitations
-
-- All 11 tests pass with `python -m pytest` from `backend/`.
-- Uvicorn smoke checks returned 200 for liveness, `/docs`, and `/openapi.json`;
-  readiness correctly returned 503 because no Catalog database credentials
-  were configured.
-- Alembic history and offline SQL generation completed without connecting to
-  or changing a database.
-- No database credentials were supplied. PostgreSQL connection readiness
-  and migration execution have not been tested against a live database.
-- No database, schema, tables, domain models, or migration revisions were
-  created. Existing design tables remain pending service-ownership review.
-- Authentication, Authorization Service integration, business routes,
-  RabbitMQ, Redis, Docker, and Kubernetes deployment are not implemented.
-
-See [backend/README.md](./backend/README.md) for setup instructions and a
-description of important foundation files.
-
-## Frontend foundation
-
-**Status:** Application shell, login layout, and dashboard structure complete;
-waiting for user review before implementing further frontend features.
+**Status:** Catalog and Retail Operations business APIs implemented; waiting
+for review. PostgreSQL execution and external identity/gateway integration
+remain deployment prerequisites.
 
 ### Implemented
 
-- Scaffolded React, TypeScript, and Vite; installed Tailwind CSS, React
-  Router, Lucide icons, and Vitest/Testing Library.
-- Added responsive application shell with navigation for all requested
-  workspaces and preview-only navigation filtering for owner, manager,
-  cashier, and inventory-manager roles.
-- Added an accessible login layout with client-side field validation. Sign-in
-  is explicitly not connected; credentials are not sent or persisted.
-- Added dashboard structure with unavailable/no-data states instead of
-  invented business metrics.
-- Added scaffold routes for the remaining workspaces without implementing
-  their business flows.
-- Added a typed API client for `/api/v1` with optional in-memory bearer token,
-  cookie omission, and typed HTTP errors.
-- Documented component responsibilities and local setup in
-  [frontend/README.md](./frontend/README.md).
+- Retained the Catalog FastAPI foundation and added service-owned Catalog
+  models for categories, products, effective-dated prices, and audit records.
+- Added Catalog APIs for category create/rename/list and product
+  create/update/search/filter/read, active/deactivate, price create, and
+  price history.
+- Product SKU is immutable through the API. Product prices are numeric,
+  effective-dated rows and are never overwritten.
+- Added a separate Retail Operations FastAPI application with its own
+  settings, SQLAlchemy metadata, database session, health endpoints, and
+  Alembic history.
+- Added supplier create/update/search/read and derived supplier purchase
+  history/product SKUs. The purchase-line SKU is an external text reference,
+  not a Catalog database foreign key.
+- Supplier purchase history uses stable cursor pagination, with a frontend
+  action to load older pages.
+- No preferred-supplier association or supplier contact fields were added:
+  the design supports purchase history only and the source files do not
+  provide verified contact details.
+- Both services write actor, action, entity, before/after values and optional
+  request ID to a service-local audit table in the same transaction as each
+  write.
+- Added shared fail-closed RS256 permission-context validation. Routes check
+  `catalog:read`, `catalog:manage`, `suppliers:read`,
+  `suppliers:manage`, or `purchases:read`; services reject missing/invalid
+  tokens and insufficient permissions. Contexts are limited to five minutes,
+  and resource IDs are serialized as strings at the API boundary.
+- Added separate initial Alembic migrations for Catalog and Retail
+  Operations. They deliberately omit cross-service import-batch foreign keys
+  until the Analytics/Import Service owns that contract.
+- Backend tests use SQLite and generated test-only keys. PostgreSQL
+  credentials were not supplied; no database was created and neither
+  migration was applied.
 
-### Validation and limitations
+### External integration limits
 
-- `npm test`: 11 tests passed.
-- `npm run build`: TypeScript check and Vite production build passed.
-- `npm run lint`: passed.
-- Browser smoke checks verified login, dashboard, mobile navigation, role
-  filtering, and no horizontal overflow at a 390px viewport.
-- Authentication, business APIs, real dashboard data, and full workspace
-  features are not implemented. Navigation filtering is presentation-only;
-  server authorization remains required.
+- The React client now supports Cognito Authorization Code + PKCE, with the
+  access token held in memory. Configure the Cognito hosted-UI authority and
+  public SPA client ID using `frontend/.env`.
+- The Authorization Service, API Gateway, Cognito user pool, and
+  `GET /api/v1/me` are not provisioned/implemented in this repository. The
+  frontend expects `/me` to return the authenticated subject, display name,
+  roles, and effective permissions. The gateway must exchange the Cognito
+  access token for the RS256 service-audience permission context; services
+  do not accept Cognito tokens directly.
+- The service APIs return 503 for valid-looking requests if permission
+  verification configuration is missing, by design. The web app cannot
+  complete sign-in or live browser API calls until the external components
+  and deployment environment are configured.
+- The Retail Operations purchase-history tables start empty. The Analytics
+  import/receipt workflow is not part of this task. Synthetic purchase data
+  was deliberately not inserted into a real operational database.
+- Product reorder levels are stored/editable, but the owner confirmation
+  described in the approved design is still needed before automated
+  inventory actions rely on those thresholds.
+
+## Frontend foundation and Product/Supplier screens
+
+**Status:** Product, Category, and Supplier screens are implemented and
+tested; remaining workspaces remain previews.
+
+### Implemented
+
+- Added product search, category assignment/management, selling/cost price
+  entry and history, reorder-level editing, and activation/deactivation.
+- Added supplier creation/update/search, active-state management, received
+  purchase history, and product SKUs derived from recorded purchases.
+- Added server-permission-gated write actions, responsive tables, accessible
+  form labels, validation feedback, loading/error/empty states, and a typed
+  API integration layer.
+- Replaced the prototype email/password form with Cognito PKCE redirect
+  sign-in; no password is collected or persisted by this application.
+- Kept a separate, read-only preview mode with no live business actions.
+
+## Validation
+
+- Backend: `python -m pytest` — all 20 tests pass.
+- Catalog and Retail Operations Alembic `upgrade head --sql` — both initial
+  PostgreSQL migration scripts render offline; no database was contacted.
+- Frontend: `npm test`, `npm run build`, and `npm run lint` pass.
+- SQLite API tests cover signed-token validation, permissions, create/update,
+  search/filters, duplicate conflicts, price history, supplier history,
+  derived SKU relations, and audit-backed business writes.
+- Real PostgreSQL migrations, Cognito hosted UI, `/me`, gateway permission
+  exchange, and production role-to-permission assignments remain unverified.
+
+See [`backend/README.md`](./backend/README.md) and
+[`frontend/README.md`](./frontend/README.md) for setup and operating notes.

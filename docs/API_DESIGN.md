@@ -36,6 +36,19 @@ X-Request-ID: <optional client correlation id>
 Idempotency-Key: <required for retry-sensitive creates>
 ```
 
+The browser sends its short-lived Cognito access token only to the API
+Gateway. The gateway/Authorization Service resolves application permissions
+and forwards a separate short-lived RS256-signed permission-context JWT to
+each owning service. Services accept only that context, never Cognito tokens
+or unsigned identity/role headers. It must include `iss`, service-specific
+`aud`, `sub`, `permissions` (a string array), `iat`, and `exp`. Catalog and
+Retail Operations use audiences `lankabiz-catalog` and
+`lankabiz-retail-operations`, respectively. Each service validates signature,
+issuer, audience, required claims and expiry, then checks the exact permission
+for the endpoint. Permission contexts may live for no more than five minutes.
+The verification public key is mounted as a file; private
+signing keys are not stored in these services or the repository.
+
 The gateway validates an incoming request ID or creates one, then forwards
 the correlation ID to services and includes it in responses. Services
 authorize every operation; do not treat a gateway route or request ID as an
@@ -86,10 +99,56 @@ identity, `403` insufficient permission, `404` resource absent,
 fields, `429` rate limit, and `5xx` unexpected server failure. Return field
 errors as structured details without sensitive internals.
 
-## 3. API surface (proposed)
+## 3. Implemented product and supplier APIs
 
-The routes below are a contract sketch, not implemented endpoints. Exact
-fields and policies must be confirmed before coding.
+The following service endpoints are implemented under `/api/v1`. The edge
+gateway/AuthZ service is still external to this repository; it must perform
+the Cognito-to-permission-context exchange before these routes can be used
+from the browser.
+
+| Method and path | Owner | Required permission | Behavior |
+|---|---|---|---|
+| `GET /categories` | Catalog | `catalog:read` | List normalized categories |
+| `POST /categories` | Catalog | `catalog:manage` | Create category |
+| `PATCH /categories/{category_id}` | Catalog | `catalog:manage` | Rename category |
+| `GET /products` | Catalog | `catalog:read` | Search by SKU/name; filter category, active state; bounded limit/offset |
+| `POST /products` | Catalog | `catalog:manage` | Create product with its initial effective-dated price |
+| `GET /products/{product_id}` | Catalog | `catalog:read` | Read product and currently effective price |
+| `PATCH /products/{product_id}` | Catalog | `catalog:manage` | Update name/category/unit/reorder level/active state; SKU is immutable |
+| `GET /products/{product_id}/prices` | Catalog | `catalog:read` | Read append-only price history |
+| `POST /products/{product_id}/prices` | Catalog | `catalog:manage` | Add an effective-dated selling/cost price |
+| `GET /suppliers` | Retail Operations | `suppliers:read` | Search code/name; filter active state; bounded limit/offset |
+| `POST /suppliers` | Retail Operations | `suppliers:manage` | Create supplier using only supported fields |
+| `GET /suppliers/{supplier_id}` | Retail Operations | `suppliers:read` | Read supplier |
+| `PATCH /suppliers/{supplier_id}` | Retail Operations | `suppliers:manage` | Update name/lead time/active state; code is immutable |
+| `GET /suppliers/{supplier_id}/purchases` | Retail Operations | `purchases:read` | Read received purchase history with stable cursor pagination |
+| `GET /suppliers/{supplier_id}/products` | Retail Operations | `purchases:read` | Derive related product SKUs and totals from received purchase lines |
+
+Permission names are deliberately enforced by each service. The Authorization
+Service must map owner/manager/cashier/inventory-manager role grants to these
+permissions; a role-to-permission matrix is not silently hard-coded in the
+Catalog or Retail Operations services. Every create/update and price change
+writes an audit row in the same service database transaction.
+
+Supplier/product association is historical only: `/suppliers/{id}/products`
+groups `purchase_items` by external `product_sku`. There is no
+`product_suppliers` table or preferred-vendor workflow. Purchase history
+returns an empty list until an approved receipt/import workflow writes those
+rows. The supplied processed datasets were not imported because their source
+documentation identifies the names/prices as synthetic and fictional.
+The purchase-history endpoint returns a `next_cursor` when another page is
+available; the frontend's “Load older purchases” action requests subsequent
+pages without offset-based skips when new receipts arrive.
+
+The frontend expects the Gateway's authenticated `GET /api/v1/me` response to
+contain `sub`, `display_name`, optional `email`, `roles` (known LankaBiz role
+names), and effective `permissions`. That route belongs to the not-yet-built
+Authorization Service and is not implemented by either business service.
+
+## 4. Remaining API surface (proposed)
+
+Other routes below remain a contract sketch; exact fields and policies must
+be confirmed before implementation.
 
 | Public route | Owner | Intent | Access |
 |---|---|---|
@@ -149,7 +208,7 @@ database schema must be partitioned and reviewed for service ownership before
 implementation; cross-service foreign keys and shared-table reads are not
 part of this API design.
 
-## 4. Important write contracts
+## 5. Important write contracts
 
 ### Create a sale
 
@@ -212,7 +271,7 @@ is checked for duplication; retry behavior uses an idempotency key.
 - Rejections such as unknown products or invalid amounts return explicit
   errors; do not default invalid/missing quantities to zero.
 
-## 5. Asynchronous API flow
+## 6. Asynchronous API flow
 
 ```mermaid
 sequenceDiagram

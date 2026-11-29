@@ -1,10 +1,30 @@
 # LankaBiz AI — Proposed Database Data Dictionary
 
 This dictionary describes the proposed PostgreSQL schema in
-[`DATABASE_DESIGN.md`](./DATABASE_DESIGN.md). No tables or migrations have
-been created. Unless noted otherwise, timestamps for audit/creation metadata
-are `timestamptz`; source business timestamps are local wall-clock timestamps
-without an assumed timezone.
+[`DATABASE_DESIGN.md`](./DATABASE_DESIGN.md). Catalog and Retail Operations
+initial migrations now implement a service-owned subset; they have not been
+applied to a database. Unless noted otherwise, timestamps for audit/creation
+metadata are `timestamptz`; source business timestamps are local wall-clock
+timestamps without an assumed timezone.
+
+## Implemented physical-schema notes
+
+The table details below describe the approved logical model. The first
+implementation has the following explicit service-owned differences:
+
+- Catalog owns `categories`, `products`, `product_prices`, and its own
+  `audit_log`. It has no import-batch foreign keys yet. Its prices are
+  `NUMERIC(14,2)`, keyed by `(product_id, valid_from)`.
+- Retail Operations owns `suppliers`, `purchases`, `purchase_items`, and a
+  separate `audit_log`. Purchase lines store `product_sku` as text, with no
+  Catalog database foreign key. No supplier contact information is modeled.
+- Each audit log stores `actor_subject`, action, entity type/key,
+  before/after JSON, optional request ID, and creation time. The subject is
+  the verified external identity; there is no cross-service user foreign key.
+- `source_import_batch_id` and `source_row_number` are intentionally absent
+  from the first service migrations pending an Analytics/Import-owned batch
+  contract. See [`DATABASE_DESIGN.md`](./DATABASE_DESIGN.md) for the complete
+  partition rationale.
 
 ## Common conventions
 

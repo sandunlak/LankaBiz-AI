@@ -2,9 +2,10 @@
 
 ## Purpose and scope
 
-This is a proposed logical/physical schema for a **single-shop** retail
-management system. It does not create a database, run DDL, or execute a
-migration.
+This is the logical/physical schema for a **single-shop** retail management
+system. Service-owned Catalog and Retail Operations migrations now define the
+product, supplier and purchase-history tables described in the implementation
+note below. No database was created and neither migration has been applied.
 
 The approved dataset overview profiles the ten CSVs under
 `lankabiz-ai/data/processed/`. The cleaning and source documentation adds
@@ -52,6 +53,35 @@ decisions below.
 7. **Never infer an unverified relationship.** Returns keep their original
    invoice number; the link to `sale_items` is nullable until matched. The
    source profile does not validate every return invoice reference.
+
+## Implemented service-owned schema partition
+
+The first business-module implementation partitions the approved relational
+design without sharing tables or creating cross-service foreign keys:
+
+| Service | Implemented tables | Notes |
+|---|---|---|
+| Catalog | `categories`, `products`, `product_prices`, `audit_log` | Category/product/price IDs and constraints follow the approved model. Product SKU is immutable through the API. Price rows are effective-dated and append-only. |
+| Retail Operations | `suppliers`, `purchases`, `purchase_items`, `audit_log` | Supplier/purchase tables live in Operations' own database. `purchase_items.product_sku` is a stable external Catalog identifier, not a foreign key. |
+
+These initial migrations omit `source_import_batch_id` and
+`source_row_number`: the Analytics and Import Service and its batch ownership
+are not implemented yet, and a cross-database foreign key would violate the
+service boundary. Audit entries store the verified external `actor_subject`
+and before/after business values locally; they do not depend on a shared
+`app_users` table.
+
+No persistent `product_suppliers` association is created. The supplier-to-
+product relation shown in the UI is derived from received purchase lines and
+therefore represents recorded purchase history, not an approved preferred-
+vendor contract. The initial purchase-history tables are empty until an
+approved import/receipt workflow populates them.
+
+The processed CSVs are explicitly documented as fictional synthetic demo
+data, so they were not loaded as live shop records. Product reorder levels
+remain editable configuration values; the earlier design still requires the
+shop owner to confirm their operational meaning before inventory automation
+uses them.
 
 ## Entities and relationships
 

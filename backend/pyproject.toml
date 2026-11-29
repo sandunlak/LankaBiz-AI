@@ -3,13 +3,14 @@ requires = ["setuptools>=75"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "lankabiz-catalog-service"
+name = "lankabiz-backend"
 version = "0.1.0"
-description = "Catalog microservice foundation for LankaBiz AI"
+description = "Backend services for LankaBiz AI"
 requires-python = ">=3.12,<3.14"
 dependencies = [
     "alembic>=1.15,<2",
     "fastapi>=0.115,<1",
+    "PyJWT[crypto]>=2.10,<3",
     "psycopg[binary]>=3.2,<4",
     "pydantic-settings>=2.7,<3",
     "sqlalchemy>=2.0,<3",
@@ -24,7 +25,7 @@ dev = [
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["services*"]
+include = ["services*", "shared*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

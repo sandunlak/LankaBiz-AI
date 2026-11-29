@@ -1,14 +1,13 @@
-from functools import lru_cache
+from fastapi import Request
 
-from services.catalog.app.core.config import Settings, get_settings
+from services.catalog.app.core.config import Settings
 from services.catalog.app.db.session import get_engine
 from services.catalog.app.repositories.health import DatabaseHealthRepository
 from services.catalog.app.services.health import HealthService
 
 
-@lru_cache
-def get_health_service() -> HealthService:
-    settings: Settings = get_settings()
+def get_health_service(request: Request) -> HealthService:
+    settings: Settings = request.app.state.settings
     return HealthService(
         database=DatabaseHealthRepository(get_engine(settings.database_url))
     )

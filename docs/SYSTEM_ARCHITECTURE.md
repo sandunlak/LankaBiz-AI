@@ -167,6 +167,26 @@ PostgreSQL database/schema. A shared PostgreSQL cluster may host separate
 databases initially, but service credentials must not read or write another
 service's tables. Only the owning service changes its data.
 
+### Product/Supplier implementation partition
+
+The implemented module follows that ownership boundary: Catalog owns
+categories, products, prices, and a local audit log. Retail Operations owns
+suppliers, received-purchase headers/lines, and a separate local audit log.
+Purchase lines refer to Catalog products by external SKU text only; there is
+no cross-service database foreign key. Supplier/product history is derived
+from received purchase lines; no preferred-supplier association is stored.
+Import-batch/source-row references are deferred until the Analytics and
+Import Service owns and exposes that contract.
+
+Each FastAPI service validates a short-lived RS256 permission-context JWT
+provided by the API Gateway. Its issuer, audience, public-key file, and exact
+required permission are configured per service. The browser uses Cognito
+Authorization Code + PKCE, keeps its access token in memory, and sends it to
+the gateway; services do not accept that Cognito token directly. The
+Authorization Service and gateway exchange are not implemented here, so
+production sign-in requires those infrastructure components and a `/me`
+response containing the current user roles and effective permissions.
+
 | Service | Owns and writes | Reads/communicates through |
 |---|---|---|
 | Catalog | `categories`, `products`, `product_prices` | Public/gateway API and versioned product/price events |

@@ -22,6 +22,9 @@ class Settings(BaseSettings):
     database_url: SecretStr = SecretStr(
         "postgresql+psycopg://lankabiz:change-me@localhost:5432/lankabiz_catalog"
     )
+    permission_context_issuer: str | None = None
+    permission_context_audience: str = "lankabiz-catalog"
+    permission_context_public_key_path: Path | None = None
 
     @field_validator("database_url")
     @classmethod

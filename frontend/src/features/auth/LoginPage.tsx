@@ -1,53 +1,24 @@
-import { useState, type FormEvent } from 'react'
-import { ArrowRight, Eye, EyeOff, Leaf, LockKeyhole, ShieldCheck } from 'lucide-react'
+import { useState } from 'react'
+import { ArrowRight, Leaf, LockKeyhole, ShieldCheck } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { useAuth } from '../../auth/useAuth'
+import { isCognitoConfigured } from '../../auth/cognito'
 import { Brand } from '../../components/Brand'
 
-interface LoginErrors {
-  email?: string
-  password?: string
-}
-
-function validateCredentials(email: string, password: string): LoginErrors {
-  const errors: LoginErrors = {}
-  const normalizedEmail = email.trim()
-
-  if (!normalizedEmail) {
-    errors.email = 'Enter your work email.'
-  } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(normalizedEmail)) {
-    errors.email = 'Enter a valid email address.'
-  }
-
-  if (!password) {
-    errors.password = 'Enter your password.'
-  } else if (password.length < 8) {
-    errors.password = 'Password must be at least 8 characters.'
-  }
-
-  return errors
-}
-
 export function LoginPage() {
-  const [email, setEmail] = useState('')
-  const [password, setPassword] = useState('')
-  const [showPassword, setShowPassword] = useState(false)
-  const [errors, setErrors] = useState<LoginErrors>({})
-  const [notice, setNotice] = useState('')
+  const { signIn, status, error: authError } = useAuth()
+  const [signInError, setSignInError] = useState('')
+  const configured = isCognitoConfigured()
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault()
-    const validationErrors = validateCredentials(email, password)
-    setErrors(validationErrors)
-    setNotice('')
-
-    if (Object.keys(validationErrors).length > 0) {
-      return
+  async function handleSignIn() {
+    setSignInError('')
+    try {
+      await signIn('/dashboard')
+    } catch (error) {
+      setSignInError(
+        error instanceof Error ? error.message : 'Could not start secure sign-in.',
+      )
     }
-
-    setPassword('')
-    setNotice(
-      'Sign-in is not connected yet. No credentials were sent. Authentication will use the approved identity provider.',
-    )
   }
 
   return (
@@ -100,101 +71,39 @@ export function LoginPage() {
                 Sign in to your store
               </h2>
               <p className="mt-2 text-sm leading-6 text-muted">
-                Use your approved team account to access the retail workspace.
+                Continue through your shop’s secure identity provider.
               </p>
             </div>
 
-            <form className="space-y-5" noValidate onSubmit={handleSubmit}>
-              <div>
-                <label className="mb-2 block text-sm font-medium text-[#34443a]" htmlFor="email">
-                  Work email
-                </label>
-                <input
-                  aria-describedby={errors.email ? 'email-error' : undefined}
-                  aria-invalid={Boolean(errors.email)}
-                  autoComplete="email"
-                  className="field-control px-3.5 py-3 text-sm"
-                  id="email"
-                  name="email"
-                  onChange={(event) => {
-                    setEmail(event.target.value)
-                    if (errors.email) setErrors((current) => ({ ...current, email: undefined }))
-                    setNotice('')
-                  }}
-                  placeholder="you@yourstore.com"
-                  type="email"
-                  value={email}
-                />
-                {errors.email && (
-                  <p aria-live="polite" className="mt-1.5 text-xs font-medium text-alert" id="email-error" role="alert">
-                    {errors.email}
-                  </p>
-                )}
-              </div>
+            <button
+              className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-leaf px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-leaf-dark focus-visible:outline-offset-4 disabled:cursor-not-allowed disabled:opacity-55"
+              disabled={!configured || status === 'loading'}
+              onClick={() => void handleSignIn()}
+              type="button"
+            >
+              {status === 'loading' ? 'Verifying account…' : 'Continue with secure sign-in'}
+              <ArrowRight aria-hidden="true" size={17} />
+            </button>
 
-              <div>
-                <label className="mb-2 block text-sm font-medium text-[#34443a]" htmlFor="password">
-                  Password
-                </label>
-                <div className="relative">
-                  <input
-                    aria-describedby={errors.password ? 'password-error' : undefined}
-                    aria-invalid={Boolean(errors.password)}
-                    autoComplete="current-password"
-                    className="field-control py-3 pr-12 pl-3.5 text-sm"
-                    id="password"
-                    name="password"
-                    onChange={(event) => {
-                      setPassword(event.target.value)
-                      if (errors.password) setErrors((current) => ({ ...current, password: undefined }))
-                      setNotice('')
-                    }}
-                    placeholder="Enter your password"
-                    type={showPassword ? 'text' : 'password'}
-                    value={password}
-                  />
-                  <button
-                    aria-label={showPassword ? 'Hide password' : 'Show password'}
-                    className="absolute inset-y-0 right-0 grid w-11 place-items-center rounded-r-xl text-muted hover:text-ink focus-visible:relative"
-                    onClick={() => setShowPassword((visible) => !visible)}
-                    type="button"
-                  >
-                    {showPassword ? (
-                      <EyeOff aria-hidden="true" size={18} />
-                    ) : (
-                      <Eye aria-hidden="true" size={18} />
-                    )}
-                  </button>
-                </div>
-                {errors.password && (
-                  <p aria-live="polite" className="mt-1.5 text-xs font-medium text-alert" id="password-error" role="alert">
-                    {errors.password}
-                  </p>
-                )}
-              </div>
-
-              <button
-                className="flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-leaf px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-leaf-dark focus-visible:outline-offset-4"
-                type="submit"
-              >
-                Continue
-                <ArrowRight aria-hidden="true" size={17} />
-              </button>
-
-              {notice && (
-                <p
-                  aria-live="polite"
-                  className="rounded-xl border border-[#dceade] bg-[#f1f8f2] px-3.5 py-3 text-sm leading-6 text-[#44634f]"
-                  role="status"
-                >
-                  {notice}
-                </p>
-              )}
-            </form>
+            {!configured && (
+              <p className="mt-3 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-3 text-sm leading-6 text-amber-900" role="status">
+                Sign-in is not configured in this environment. Set the Cognito authority and app client in the frontend environment file.
+              </p>
+            )}
+            {signInError && (
+              <p aria-live="polite" className="mt-3 rounded-xl bg-rose-50 px-3.5 py-3 text-sm leading-6 text-alert" role="alert">
+                {signInError}
+              </p>
+            )}
+            {authError && !signInError && (
+              <p aria-live="polite" className="mt-3 rounded-xl bg-rose-50 px-3.5 py-3 text-sm leading-6 text-alert" role="alert">
+                {authError}
+              </p>
+            )}
 
             <div className="my-7 flex items-center gap-3 text-[0.68rem] font-medium tracking-[0.06em] text-muted/80 uppercase">
               <span className="h-px flex-1 bg-line" />
-              Prototype
+              Safe preview
               <span className="h-px flex-1 bg-line" />
             </div>
 
@@ -209,7 +118,7 @@ export function LoginPage() {
             <div className="mt-6 flex items-start gap-2.5 rounded-xl bg-[#f7f8f6] p-3.5">
               <ShieldCheck aria-hidden="true" className="mt-0.5 shrink-0 text-[#6b8a73]" size={17} />
               <p className="text-xs leading-5 text-muted">
-                Authentication is not connected yet. Preview access does not sign you in or grant business permissions.
+                Preview mode contains no live business actions. Product and supplier pages require an authenticated account and server permissions.
               </p>
             </div>
           </div>

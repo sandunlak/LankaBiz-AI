@@ -5,7 +5,7 @@ export interface ApiRequestOptions extends Omit<RequestInit, 'headers'> {
 
 interface ProblemDetails {
   title?: string
-  detail?: string
+  detail?: unknown
   code?: string
   request_id?: string
 }
@@ -38,10 +38,27 @@ function readProblemDetails(value: unknown): ProblemDetails {
 
   return {
     title: typeof value.title === 'string' ? value.title : undefined,
-    detail: typeof value.detail === 'string' ? value.detail : undefined,
+    detail: value.detail,
     code: typeof value.code === 'string' ? value.code : undefined,
     request_id: typeof value.request_id === 'string' ? value.request_id : undefined,
   }
+}
+
+function formatDetail(value: unknown): string | undefined {
+  if (typeof value === 'string') return value
+  if (!Array.isArray(value)) return undefined
+
+  const messages = value.flatMap((entry) => {
+    if (!isRecord(entry) || typeof entry.msg !== 'string') return []
+    const location = Array.isArray(entry.loc)
+      ? entry.loc.filter((part): part is string | number =>
+          typeof part === 'string' || typeof part === 'number',
+        )
+      : []
+    const field = location.length > 1 ? `${location.slice(1).join('.')}: ` : ''
+    return [`${field}${entry.msg}`]
+  })
+  return messages.length > 0 ? messages.join(' ') : undefined
 }
 
 const apiBaseUrl = (import.meta.env.VITE_API_BASE_URL || '/api/v1').replace(/\/+$/, '')
@@ -79,7 +96,9 @@ export async function apiRequest<T>(
     }
     const problem = readProblemDetails(responseBody)
     throw new ApiError(
-      problem.detail || problem.title || `Request failed with status ${response.status}.`,
+      formatDetail(problem.detail) ||
+        problem.title ||
+        `Request failed with status ${response.status}.`,
       response.status,
       problem.code,
       problem.request_id,

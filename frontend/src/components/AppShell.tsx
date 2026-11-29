@@ -9,6 +9,7 @@ import {
 import { NavLink, useLocation } from 'react-router-dom'
 import {
   getNavigationForRole,
+  getNavigationForRoles,
   roleLabels,
   type UserRole,
 } from '../navigation/navigation'
@@ -18,14 +19,28 @@ interface AppShellProps {
   role: UserRole
   onRoleChange: (role: UserRole) => void
   children: ReactNode
+  authenticated?: boolean
+  userRoles?: UserRole[]
+  displayName?: string
+  onSignOut?: () => void
 }
 
 const roles = Object.entries(roleLabels) as [UserRole, string][]
 
-export function AppShell({ role, onRoleChange, children }: AppShellProps) {
+export function AppShell({
+  role,
+  onRoleChange,
+  children,
+  authenticated = false,
+  userRoles = [role],
+  displayName = 'Preview account',
+  onSignOut,
+}: AppShellProps) {
   const [mobileNavigationOpen, setMobileNavigationOpen] = useState(false)
   const location = useLocation()
-  const groups = getNavigationForRole(role)
+  const groups = authenticated
+    ? getNavigationForRoles(userRoles)
+    : getNavigationForRole(role)
 
   return (
     <div className="min-h-screen bg-canvas lg:flex">
@@ -102,7 +117,7 @@ export function AppShell({ role, onRoleChange, children }: AppShellProps) {
           ))}
         </nav>
 
-        <label className="mx-3 mb-3 block sm:hidden">
+        {!authenticated && <label className="mx-3 mb-3 block sm:hidden">
           <span className="mb-1.5 block text-xs font-medium text-muted">
             Preview navigation as
           </span>
@@ -118,7 +133,7 @@ export function AppShell({ role, onRoleChange, children }: AppShellProps) {
               </option>
             ))}
           </select>
-        </label>
+        </label>}
 
         <div className="m-3 rounded-xl bg-[#f3f7f2] p-3.5">
           <div className="flex items-center gap-2 text-[0.73rem] font-semibold text-[#486452]">
@@ -126,7 +141,9 @@ export function AppShell({ role, onRoleChange, children }: AppShellProps) {
             <span>Role-aware workspace</span>
           </div>
           <p className="mt-1.5 text-xs leading-5 text-muted">
-            Preview navigation only. The API will enforce permissions.
+            {authenticated
+              ? 'API permissions are enforced for every request.'
+              : 'Preview navigation only. The API will enforce permissions.'}
           </p>
         </div>
       </aside>
@@ -146,15 +163,19 @@ export function AppShell({ role, onRoleChange, children }: AppShellProps) {
             </button>
             <div className="hidden sm:block">
               <p className="text-sm font-semibold text-ink">Store workspace</p>
-              <p className="mt-0.5 text-xs text-muted">Prototype preview</p>
+              <p className="mt-0.5 text-xs text-muted">
+                {authenticated ? 'Authenticated workspace' : 'Prototype preview'}
+              </p>
             </div>
-            <span className="rounded-full border border-[#dceade] bg-[#f1f8f2] px-2.5 py-1 text-[0.68rem] font-semibold text-leaf-dark sm:hidden">
-              Preview
-            </span>
+            {!authenticated && (
+              <span className="rounded-full border border-[#dceade] bg-[#f1f8f2] px-2.5 py-1 text-[0.68rem] font-semibold text-leaf-dark sm:hidden">
+                Preview
+              </span>
+            )}
           </div>
 
           <div className="flex items-center gap-2.5 sm:gap-4">
-            <label className="hidden items-center gap-2 sm:flex">
+            {!authenticated && <label className="hidden items-center gap-2 sm:flex">
               <span className="text-xs font-medium text-muted">Preview as</span>
               <span className="relative">
                 <select
@@ -175,7 +196,7 @@ export function AppShell({ role, onRoleChange, children }: AppShellProps) {
                   size={15}
                 />
               </span>
-            </label>
+            </label>}
             <span aria-hidden="true" className="hidden h-8 w-px bg-line sm:block" />
             <button
               aria-label="Notifications are not connected"
@@ -191,15 +212,26 @@ export function AppShell({ role, onRoleChange, children }: AppShellProps) {
                 P
               </span>
               <span className="hidden leading-tight md:block">
-                <span className="block text-xs font-semibold text-ink">Preview account</span>
-                <span className="mt-1 block text-[0.68rem] text-muted">{roleLabels[role]}</span>
+                <span className="block text-xs font-semibold text-ink">{displayName}</span>
+                <span className="mt-1 block text-[0.68rem] text-muted">
+                  {authenticated ? userRoles.map((item) => roleLabels[item]).join(', ') : roleLabels[role]}
+                </span>
               </span>
             </div>
+            {authenticated && onSignOut && (
+              <button
+                className="rounded-lg border border-line px-3 py-2 text-xs font-semibold text-ink hover:bg-canvas"
+                onClick={onSignOut}
+                type="button"
+              >
+                Sign out
+              </button>
+            )}
           </div>
         </header>
 
         <main className="mx-auto w-full max-w-[1480px] px-4 py-6 sm:px-7 sm:py-8 lg:px-9">
-          <div className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-[#dceade] bg-[#f0f7f0] px-4 py-3">
+          {!authenticated && <div className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-[#dceade] bg-[#f0f7f0] px-4 py-3">
             <p className="text-xs leading-5 text-[#44634f] sm:text-sm">
               <strong className="font-semibold">Prototype preview.</strong>{' '}
               Not signed in; business data and actions are not connected.
@@ -207,7 +239,7 @@ export function AppShell({ role, onRoleChange, children }: AppShellProps) {
             <span className="hidden shrink-0 rounded-full bg-white px-2.5 py-1 text-[0.67rem] font-semibold text-[#567560] sm:inline-flex">
               {roleLabels[role]} view
             </span>
-          </div>
+          </div>}
           {children}
         </main>
       </div>

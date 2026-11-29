@@ -165,10 +165,17 @@ export const navigationGroups: NavigationGroup[] = [
 ]
 
 export function getNavigationForRole(role: UserRole): NavigationGroup[] {
+  return getNavigationForRoles([role])
+}
+
+export function getNavigationForRoles(roles: UserRole[]): NavigationGroup[] {
+  const allowedRoles = new Set(roles)
   return navigationGroups
     .map((group) => ({
       ...group,
-      items: group.items.filter((item) => item.roles.includes(role)),
+      items: group.items.filter((item) =>
+        item.roles.some((role) => allowedRoles.has(role)),
+      ),
     }))
     .filter((group) => group.items.length > 0)
 }
